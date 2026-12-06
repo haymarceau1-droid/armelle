@@ -1,0 +1,46 @@
+title: À quoi ressemblera ta vie dans 10 ans ?
+category: Art de vivre & Avenir
+@ Une maison chaleureuse pleine de vie | Dans dix ans, tes journées sont remplies des gens que tu aimes, d'une cuisine qui sent bon et de pièces qui te ressemblent. Ta réussite se mesure en liens. | Tes dix prochaines années penchent vers la famille, l'amitié et les racines. Garde un projet personnel vivant, rien que pour toi.
+@ Une carrière florissante | Dans dix ans, tu as bâti quelque chose de respecté. Ton agenda est plein, ta réputation solide et ton travail te donne un vrai élan. | Tes dix prochaines années penchent vers l'ambition et la maîtrise. Planifie ton repos aussi sérieusement que tes réunions.
+@ Une vie créative à toi | Dans dix ans, tu passes tes journées à créer, dans un atelier, sur une scène ou sur une page. Ta vie est souple et ne ressemble qu'à toi. | Tes dix prochaines années penchent vers l'expression et l'indépendance. Construis des revenus réguliers autour de ton art.
+@ Une vie sans frontières | Dans dix ans, tu as vécu dans plus d'un pays, tu parles plus d'une langue et tu te sens chez toi dans plusieurs endroits. | Tes dix prochaines années penchent vers l'aventure et l'ouverture. Garde quelques relations profondément enracinées.
+Q Ta scène préférée dans dix ans ? | un long dîner à la maison | une conférence où je parle | un vernissage | un nouveau tampon sur le passeport
+Q Ta journée ? | l'école et la cuisine | réunions et décisions | des heures à l'atelier | pratiquer une langue
+Q Tes amis ? | les voisins et la famille | collègues et mentors | des artistes | des gens partout
+Q Ton but principal ? | la proximité | la réussite | l'expression | la découverte
+S J'imagine mon avenir avec une maison pleine.
+Q Ta maison ? | un jardin et une grande table | un appartement épuré | un loft | une valise et un studio
+Q Tes revenus ? | stables | élevés | variables mais épanouissants | flexibles et à distance
+Q Ton dimanche ? | déjeuner en famille | planifier | créer | explorer
+Q Tes loisirs ? | la cuisine | la stratégie | l'art | les langues
+S Je veux que mon nom compte dans mon domaine.
+Q Tu détesterais… | la solitude | stagner | les compromis | la routine
+Q Ta bande-son quotidienne ? | les bavardages en famille | des podcasts | des vinyles | la radio locale
+Q Ta voiture ? | une voiture familiale | une voiture de fonction | aucune, je fais du vélo | aucune, je prends l'avion
+Q Ton espace de travail ? | la maison | un bureau | un atelier | un café, n'importe où
+S J'échangerais la stabilité contre la liberté créative.
+Q Ton partenaire du futur ? | un co-parent aimant | un duo de choc | une muse inspirante | un compagnon de voyage
+Q Ton stress ? | gérer tout le monde | la pression | l'incertitude | la distance
+Q Ta plus belle journée ? | une étape en famille | une grande victoire | une œuvre terminée | une nouvelle ville
+Q Tes vacances ? | avec tout le monde | efficaces et luxueuses | en résidence d'artiste | du voyage lent
+S Je me vois parler une autre langue tous les jours.
+Q Tes priorités ? | l'appartenance | l'impact | ma voix | la liberté
+Q Tes animaux ? | un chien | aucun, trop occupée | un chat d'atelier | aucun
+Q Ta richesse ? | suffisante | importante | irrégulière | modeste
+Q Ton école ? | l'école de l'amour | l'école du leadership | l'école du métier | l'école du monde
+S Les dîners de famille, c'est mon idée de la réussite.
+Q Tes ambitions ? | une vie douillette | une promotion | une exposition | une base dans le monde entier
+I Choisis l'image de ta vie dans dix ans. | une maison avec jardin | un grand bureau | un atelier d'artiste | une côte lointaine
+Q La densité de ton agenda ? | modérée | dense | libre | variable
+Q Tes cheveux ? | faciles | impeccables | ludiques | ce qui est pratique
+S J'aime avoir des objectifs mesurables.
+Q Ton message à une amie ? | « Dîner chez moi. » | « On cale une date. » | « Viens voir ça. » | « Je suis à Lisbonne ! »
+Q Ton plat signature ? | un mijoté | un déjeuner d'affaires | un festin improvisé | de la street food
+Q Ta voix intérieure ? | « Sois là. » | « Continue de grimper. » | « Crée-le. » | « Pars. »
+Q Ton cadeau de fêtes ? | un cadeau fait main | un bel outil | du matériel d'art | un billet d'avion
+S Je veux créer des choses qui sont à moi.
+Q Ton objectif à cinq ans ? | une maison | une promotion | une exposition | partir vivre à l'étranger
+Q Ta meilleure habitude ? | recevoir | planifier | dessiner | voyager léger
+S Rester au même endroit pour toujours me fait peur.
+Q Pour finir : ta vie est… | un tableau | une ligne d'horizon | une toile | une carte
+Q Encore une : tu as besoin… | de racines | de reconnaissance | d'espace | de routes
