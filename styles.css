@@ -38,3 +38,10 @@ footer{background:var(--deep);color:var(--cream);flex-direction:column;gap:12px;
 .arch{position:relative;overflow:hidden;color:var(--cream);background:var(--ox) center/cover no-repeat;min-height:320px;display:flex;flex-direction:column;justify-content:flex-end}
 .arch::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,#2B0A0Bdd)}
 .arch>*{position:relative}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.about-img{width:100%;max-width:420px;justify-self:end;border-radius:240px 240px 0 0;object-fit:cover;aspect-ratio:3/4}
+@media(max-width:760px){.about{grid-template-columns:1fr}.about-img{justify-self:center}header,section{padding-left:24px;padding-right:24px}.hero{padding:120px 24px 80px}}
+.res-img{display:block;width:220px;aspect-ratio:3/4;object-fit:cover;border-radius:140px 140px 0 0;margin:0 0 24px;border:1px solid #EFEAD855}
+.quiz-intro-img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:32px;opacity:.9}
+.arches{grid-template-columns:repeat(4,1fr)}
+@media(max-width:760px){.arches{grid-template-columns:repeat(2,1fr)}}
