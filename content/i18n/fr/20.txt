@@ -1,0 +1,46 @@
+title: Quelle est la force de ton raisonnement logique ?
+category: Esprit & Personnalité
+@ L'Intuition d'abord | Tu t'appuies plus sur l'instinct que sur la structure, ce qui est une vraie force dans les situations humaines. Les énigmes logiques sont une compétence qui progresse avec la pratique. | Essaie une énigme de logique par jour pendant deux semaines, puis refais ce quiz. La plupart des gens progressent vite.
+@ La Raisonneuse solide | Tu gères bien la logique du quotidien et tu repères la plupart des schémas, même si quelques pièges classiques fonctionnent encore sur toi. | Ralentis sur les réponses « évidentes » ; la plupart des questions pièges sont conçues pour exploiter la vitesse.
+@ L'Esprit affûté | Tu repères les schémas, tu résistes aux pièges courants et tu raisonnes étape par étape. On te demande sûrement de vérifier les raisonnements des autres. | Mets-toi au défi avec des énigmes de probabilités et de démonstration pour passer au niveau suivant.
+@ La Reine de la logique | Tu es rigoureuse, rapide et rarement piégée par les classiques. La structure est ta langue naturelle. | Enseigne-la à quelqu'un ; expliquer la logique est la meilleure façon de l'approfondir.
+Q Quelle est la suite : 2, 4, 8, 16, ? | 32 | 24 | 30 | 20
+Q Quelle est la suite : 1, 1, 2, 3, 5, 8, ? | 13 | 11 | 12 | 10
+Q Une batte et une balle coûtent 1,10 €. La batte coûte 1 € de plus que la balle. Combien coûte la balle ? | 5 centimes | 10 centimes | 1 centime | 15 centimes
+Q 5 machines fabriquent 5 objets en 5 minutes. Combien de temps faut-il à 100 machines pour fabriquer 100 objets ? | 5 minutes | 100 minutes | 20 minutes | 1 minute
+Q Un nénuphar double chaque jour et couvre le lac au 48e jour. Quand en couvrait-il la moitié ? | Le 47e jour | Le 24e jour | Le 40e jour | Le 46e jour
+Q Quelle est la suite : 3, 6, 11, 18, 27, ? | 38 | 36 | 40 | 35
+Q Lequel n'a pas sa place : 2, 3, 5, 9, 11 ? | 9 | 2 | 11 | 5
+Q Si 3 chats attrapent 3 souris en 3 minutes, combien de temps faut-il à 1 chat pour attraper 1 souris ? | 3 minutes | 1 minute | 9 minutes | 30 secondes
+Q La mère de Marie a 4 enfants : Avril, Mai, Juin et… | Marie | Juillet | Août | Un autre enfant
+Q Qu'est-ce qui pèse le plus lourd : un kilo de plumes ou un kilo d'acier ? | Ils pèsent pareil | L'acier | Les plumes | Ça dépend de la gravité
+Q Quelle est la suite : A, C, E, G, ? | I | H | J | K
+Q Quelle est la suite : Z, X, V, T, ? | R | S | Q | P
+Q Si hier était vendredi, quel jour serons-nous demain ? | Dimanche | Samedi | Lundi | Vendredi
+Q L'angle entre les aiguilles d'une horloge à 3 h est de… | 90 degrés | 60 degrés | 120 degrés | 45 degrés
+Q Combien font 12 ÷ ½ + 3 ? | 27 | 9 | 6 | 15
+Q Quelle est la suite : 1, 4, 9, 16, ? | 25 | 24 | 20 | 36
+Q Quelle est la suite : 2, 6, 12, 20, 30, ? | 42 | 40 | 36 | 44
+Q A est plus grande que B. B est plus grande que C. Qui est la plus petite ? | C | A | B | Impossible à dire
+Q Une pièce équilibrée tombe cinq fois de suite sur pile. La probabilité de pile au prochain lancer est… | 50 % | Moins de 50 % | Plus de 50 % | 0 %
+Q Combien font 20 % de 150 ? | 30 | 25 | 15 | 35
+Q Un fermier a 17 moutons. Tous sauf 9 s'enfuient. Combien en reste-t-il ? | 9 | 8 | 17 | 0
+Q Si tu dépasses la coureuse en deuxième position, tu es… | Deuxième | Première | Troisième | Dernière
+Q Combien de mois ont 28 jours ? | Les 12 | 1 | 2 | 6
+Q Quelle est la suite : J, F, M, A, M, J, J, ? | A | S | M | J
+Q Trois entiers consécutifs ont pour somme 72. Quel est le plus grand ? | 25 | 24 | 26 | 23
+Q Un train roule à 60 km/h pendant 2 h 30. Quelle distance parcourt-il ? | 150 km | 120 km | 140 km | 160 km
+Q Si 4→12, 5→20, 6→30, alors 7→? | 42 | 35 | 40 | 49
+Q Lequel n'a pas sa place : triangle, carré, pentagone, cercle ? | Le cercle | Le triangle | Le carré | Le pentagone
+Q Aucun chat n'est un chien. Certains animaux de compagnie sont des chats. Qu'est-ce qui est forcément vrai ? | Certains animaux de compagnie ne sont pas des chiens | Tous les animaux de compagnie sont des chats | Aucun animal de compagnie n'est un chien | Certains chiens sont des chats
+Q Quelle est la suite : 100, 50, 25, ? | 12,5 | 10 | 15 | 20
+Q Combien font 7 × 8 ? | 56 | 54 | 58 | 63
+Q Un rectangle mesure 8 sur 5. Quel est son périmètre ? | 26 | 40 | 13 | 30
+Q Avant-hier, c'était lundi. Aujourd'hui, c'est… | Mercredi | Mardi | Jeudi | Vendredi
+Q Deux pièces font 30 centimes et l'une n'est pas une pièce de 10. Lesquelles ? | Une pièce de 20 et une de 10 | Deux pièces de 15 | Une pièce de 10 et une de 50 | Trois pièces de 10
+Q Combien font ½ + ⅓ ? | ⅚ | ⅖ | ⅔ | 1
+Q Quelle est la suite : 1, 3, 6, 10, 15, ? | 21 | 20 | 18 | 24
+Q Plus tu en prends, plus tu en laisses derrière toi. Que suis-je ? | Des pas | Des souvenirs | Le temps | L'argent
+Q Lequel est le plus grand : 0,5 ; 0,45 ; 0,099 ; 0,4 ? | 0,5 | 0,45 | 0,099 | 0,4
+Q Quel est le plus petit nombre à 3 chiffres divisible par 7 ? | 105 | 100 | 112 | 98
+Q Quel est le nombre premier qui suit 7 ? | 11 | 9 | 13 | 10

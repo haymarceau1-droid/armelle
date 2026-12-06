@@ -1,0 +1,46 @@
+title: Quelle est l'étendue de ta culture générale ?
+category: Esprit & Personnalité
+@ La Curieuse débutante | Tu en sais déjà pas mal et tu aimes clairement apprendre. Un peu plus de lecture et de voyages feront vite grimper ton score. | Essaie d'apprendre une chose nouvelle par jour ; la curiosité se cumule.
+@ La Touche-à-tout | Tu as une base solide en histoire, sciences, art et géographie. Tu tiendrais ta place dans la plupart des soirées quiz. | Comble tes lacunes en choisissant le sujet où tu as eu le moins de points et en lisant un excellent livre dessus.
+@ L'Impressionnante | Ta culture est large et fiable. Tes amies t'appellent sûrement quand un débat a besoin d'une arbitre. | Continue avec des lectures longues et des documentaires pour approfondir l'étendue que tu as déjà.
+@ L'Encyclopédique | Tu en sais un nombre remarquable dans tous les domaines. Les soirées quiz sont ton territoire. | Pense à enseigner ou à écrire ; partager ses connaissances est la meilleure façon de les garder vives.
+Q Quelle est la capitale de l'Australie ? | Canberra | Sydney | Melbourne | Perth
+Q Quelle est la plus grande planète du système solaire ? | Jupiter | Saturne | Neptune | La Terre
+Q Qui a peint la Joconde ? | Léonard de Vinci | Michel-Ange | Raphaël | Botticelli
+Q Quel est le symbole chimique de l'or ? | Au | Ag | Gd | Or
+Q Quel est le plus long fleuve d'Afrique ? | Le Nil | Le Congo | Le Niger | Le Zambèze
+Q Qui a écrit Orgueil et Préjugés ? | Jane Austen | Charlotte Brontë | Emily Dickinson | Mary Shelley
+Q Quel est le plus petit nombre premier ? | 2 | 1 | 3 | 0
+Q Combien y a-t-il de continents ? | 7 | 5 | 6 | 8
+Q Quelle est la substance naturelle la plus dure ? | Le diamant | Le quartz | L'acier | Le granit
+Q Quelle est la capitale du Canada ? | Ottawa | Toronto | Vancouver | Montréal
+Q En quelle année a commencé la Révolution française ? | 1789 | 1776 | 1804 | 1815
+Q Quelle langue compte le plus de locuteurs natifs ? | Le chinois mandarin | L'anglais | L'espagnol | L'hindi
+Q Quelle planète surnomme-t-on la planète rouge ? | Mars | Vénus | Mercure | Jupiter
+Q Qui a écrit Roméo et Juliette ? | William Shakespeare | Christopher Marlowe | Charles Dickens | Geoffrey Chaucer
+Q Quel gaz les plantes absorbent-elles pour la photosynthèse ? | Le dioxyde de carbone | L'oxygène | L'azote | L'hydrogène
+Q Quel est le plus grand océan ? | Le Pacifique | L'Atlantique | L'océan Indien | L'Arctique
+Q Quelle est la monnaie du Japon ? | Le yen | Le won | Le yuan | Le ringgit
+Q Combien d'os compte le corps humain adulte ? | 206 | 180 | 250 | 300
+Q Qui a découvert la pénicilline ? | Alexander Fleming | Louis Pasteur | Marie Curie | Joseph Lister
+Q Quelle est la capitale du Brésil ? | Brasília | Rio de Janeiro | São Paulo | Salvador
+Q Quel est l'animal terrestre le plus rapide ? | Le guépard | Le lion | La gazelle | Le cheval
+Q Dans quelle ville se trouve le Louvre ? | Paris | Rome | Madrid | Londres
+Q À quelle vitesse environ voyage la lumière ? | 300 000 km par seconde | 30 000 km par seconde | 3 000 km par seconde | 3 millions de km par seconde
+Q Qui a été la première personne à marcher sur la Lune ? | Neil Armstrong | Buzz Aldrin | Youri Gagarine | John Glenn
+Q Pi vaut environ… | 3,14 | 2,72 | 1,62 | 4,13
+Q Quelle montagne a le plus haut sommet au-dessus du niveau de la mer ? | L'Everest | Le K2 | Le Kilimandjaro | Le mont Blanc
+Q Quelle est la formule chimique de l'eau ? | H2O | CO2 | O2 | NaCl
+Q Qui a peint La Nuit étoilée ? | Vincent van Gogh | Claude Monet | Paul Cézanne | Edvard Munch
+Q Quelle est la capitale de l'Italie ? | Rome | Milan | Venise | Naples
+Q Quel est le plus petit pays du monde ? | Le Vatican | Monaco | Saint-Marin | Malte
+Q Qui a écrit 1984 ? | George Orwell | Aldous Huxley | Ray Bradbury | H. G. Wells
+Q Quel est le plus grand désert chaud du monde ? | Le Sahara | Le Gobi | Le Kalahari | Le désert d'Arabie
+Q Combien de cordes a un violon classique ? | 4 | 5 | 6 | 3
+Q Quel est le symbole chimique du sodium ? | Na | So | S | Sd
+Q Quelle planète est célèbre pour ses anneaux ? | Saturne | Mars | Mercure | Vénus
+Q En quelle année le mur de Berlin est-il tombé ? | 1989 | 1991 | 1985 | 1979
+Q Quel organe pompe le sang dans le corps ? | Le cœur | Le foie | Les poumons | Le rein
+Q Dans quel pays se trouve le Machu Picchu ? | Le Pérou | Le Mexique | Le Chili | La Bolivie
+Q Quelle est la capitale de l'Espagne ? | Madrid | Barcelone | Séville | Valence
+Q Qui a écrit Le Petit Prince ? | Antoine de Saint-Exupéry | Victor Hugo | Albert Camus | Jules Verne

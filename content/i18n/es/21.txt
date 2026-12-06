@@ -1,0 +1,46 @@
+title: ¿Qué tan buena es tu cultura general?
+category: Mente y personalidad
+@ Principiante Curiosa | Ya sabes bastante y está claro que te encanta aprender. Un poco más de lectura y de viajes harán subir tu puntuación rápido. | Prueba a aprender un dato nuevo al día; la curiosidad se acumula.
+@ Todoterreno | Tienes una base sólida en historia, ciencia, arte y geografía. Te defenderías bien en la mayoría de las noches de trivia. | Cubre tus lagunas eligiendo el tema en el que sacaste menos y leyendo un gran libro sobre él.
+@ Impresionante | Tu cultura es amplia y fiable. Seguro que tus amigas te llaman cuando un debate necesita árbitra. | Sigue con lecturas largas y documentales para profundizar en la amplitud que ya tienes.
+@ Enciclopédica | Sabes una cantidad notable de cosas en todos los campos. Las noches de trivia son tu territorio. | Piensa en enseñar o escribir; compartir el conocimiento es la mejor forma de mantenerlo vivo.
+Q ¿Cuál es la capital de Australia? | Canberra | Sídney | Melbourne | Perth
+Q ¿Cuál es el planeta más grande del sistema solar? | Júpiter | Saturno | Neptuno | La Tierra
+Q ¿Quién pintó la Mona Lisa? | Leonardo da Vinci | Miguel Ángel | Rafael | Botticelli
+Q ¿Cuál es el símbolo químico del oro? | Au | Ag | Gd | Or
+Q ¿Cuál es el río más largo de África? | El Nilo | El Congo | El Níger | El Zambeze
+Q ¿Quién escribió Orgullo y prejuicio? | Jane Austen | Charlotte Brontë | Emily Dickinson | Mary Shelley
+Q ¿Cuál es el número primo más pequeño? | 2 | 1 | 3 | 0
+Q ¿Cuántos continentes hay? | 7 | 5 | 6 | 8
+Q ¿Cuál es la sustancia natural más dura? | El diamante | El cuarzo | El acero | El granito
+Q ¿Cuál es la capital de Canadá? | Ottawa | Toronto | Vancouver | Montreal
+Q ¿En qué año empezó la Revolución francesa? | 1789 | 1776 | 1804 | 1815
+Q ¿Qué idioma tiene más hablantes nativos? | El chino mandarín | El inglés | El español | El hindi
+Q ¿Qué planeta se conoce como el planeta rojo? | Marte | Venus | Mercurio | Júpiter
+Q ¿Quién escribió Romeo y Julieta? | William Shakespeare | Christopher Marlowe | Charles Dickens | Geoffrey Chaucer
+Q ¿Qué gas absorben las plantas para la fotosíntesis? | Dióxido de carbono | Oxígeno | Nitrógeno | Hidrógeno
+Q ¿Cuál es el océano más grande? | El Pacífico | El Atlántico | El Índico | El Ártico
+Q ¿Cuál es la moneda de Japón? | El yen | El won | El yuan | El ringgit
+Q ¿Cuántos huesos tiene el cuerpo humano adulto? | 206 | 180 | 250 | 300
+Q ¿Quién descubrió la penicilina? | Alexander Fleming | Louis Pasteur | Marie Curie | Joseph Lister
+Q ¿Cuál es la capital de Brasil? | Brasilia | Río de Janeiro | São Paulo | Salvador
+Q ¿Cuál es el animal terrestre más rápido? | El guepardo | El león | La gacela | El caballo
+Q ¿En qué ciudad está el Louvre? | París | Roma | Madrid | Londres
+Q ¿A qué velocidad aproximada viaja la luz? | 300 000 km por segundo | 30 000 km por segundo | 3000 km por segundo | 3 millones de km por segundo
+Q ¿Quién fue la primera persona en pisar la Luna? | Neil Armstrong | Buzz Aldrin | Yuri Gagarin | John Glenn
+Q Pi es aproximadamente… | 3,14 | 2,72 | 1,62 | 4,13
+Q ¿Qué montaña tiene la cumbre más alta sobre el nivel del mar? | El Everest | El K2 | El Kilimanjaro | El Mont Blanc
+Q ¿Cuál es la fórmula química del agua? | H2O | CO2 | O2 | NaCl
+Q ¿Quién pintó La noche estrellada? | Vincent van Gogh | Claude Monet | Paul Cézanne | Edvard Munch
+Q ¿Cuál es la capital de Italia? | Roma | Milán | Venecia | Nápoles
+Q ¿Cuál es el país más pequeño del mundo? | El Vaticano | Mónaco | San Marino | Malta
+Q ¿Quién escribió 1984? | George Orwell | Aldous Huxley | Ray Bradbury | H. G. Wells
+Q ¿Cuál es el desierto cálido más grande del mundo? | El Sahara | El Gobi | El Kalahari | El desierto de Arabia
+Q ¿Cuántas cuerdas tiene un violín estándar? | 4 | 5 | 6 | 3
+Q ¿Cuál es el símbolo químico del sodio? | Na | So | S | Sd
+Q ¿Qué planeta es famoso por sus anillos? | Saturno | Marte | Mercurio | Venus
+Q ¿En qué año cayó el muro de Berlín? | 1989 | 1991 | 1985 | 1979
+Q ¿Qué órgano bombea la sangre por el cuerpo? | El corazón | El hígado | Los pulmones | El riñón
+Q ¿En qué país está Machu Picchu? | Perú | México | Chile | Bolivia
+Q ¿Cuál es la capital de España? | Madrid | Barcelona | Sevilla | Valencia
+Q ¿Quién escribió El principito? | Antoine de Saint-Exupéry | Victor Hugo | Albert Camus | Jules Verne
