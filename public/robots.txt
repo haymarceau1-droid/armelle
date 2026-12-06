@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aurelle.co/sitemap.xml

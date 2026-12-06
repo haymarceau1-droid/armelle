@@ -1,4 +1,5 @@
 import { t, words as nw, apply, switcher, dataPath, lang } from './i18n.js';
+import { track } from './track.js';
 // Quiz engine: modes "type" (archetype), "tier" (points per option position), "quiz" (first option correct).
 const $ = s => document.querySelector(s), stage = $('#stage');
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -43,7 +44,8 @@ async function intro(resuming) {
     ${resuming ? `<p class="resume">${t('q.stopped', i)} · <button id="restart">${t('q.over')}</button></p>` : ''}
     <p class="hint">${t('q.tip')}</p><div class="langs" id="langs" style="margin-top:28px"></div>`);
   switcher($('#langs'));
-  $('#go').onclick = ask;
+  track('ViewContent', { quiz: id, title: quiz.title });
+  $('#go').onclick = () => { if (!resuming) track('QuizStart', { quiz: id, title: quiz.title }); ask(); };
   $('#restart')?.addEventListener('click', () => { answers = []; i = 0; store.set({ answers, seed }); ask(); });
 }
 
@@ -89,6 +91,7 @@ addEventListener('keydown', e => {
 
 async function finish() {
   store.set({ answers, seed, done: true });
+  track('QuizComplete', { quiz: id, title: quiz.title });
   progress(TOTAL); $('#back').hidden = true;
   await swap(`<div class="reading" style="display:grid;justify-items:center;gap:28px;text-align:center">
     <svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M20 0c1.2 10.2 9.8 18.8 20 20-10.2 1.2-18.8 9.8-20 20C18.8 29.8 10.2 21.2 0 20 10.2 18.8 18.8 10.2 20 0z"/></svg>
@@ -119,13 +122,21 @@ async function isPaid() {
   try { const x = await (await fetch(`/api/verify?quiz=${id}&token=${encodeURIComponent(t)}`)).json(); return !!x.paid; } catch { return false; }
 }
 const ART = /^(The|La|Le|Les|El|Los|Las|L’|L')\s*(.+)$/;
+async function moreHTML() {
+  try {
+    const idx = await (await fetch(`${dataPath}/index.json`)).json();
+    const same = idx.filter(x => x.category === quiz.category && x.id !== id), other = idx.filter(x => x.category !== quiz.category);
+    const list = [...same.slice(0, 2), other[(+id * 7) % other.length]].filter(Boolean);
+    return `<section class="more"><p class="qlabel">${t('r.more')}</p><h2>${t('r.moreT')}</h2>${list.map(x => `<a href="quiz.html?q=${x.id}"><span><span class="mono">(${esc(x.category.toLowerCase())})</span>${esc(x.title)}</span><span>→</span></a>`).join('')}</section>`;
+  } catch { return ''; }
+}
 const lockup = name => { const m = name.match(ART); return m ? `${esc(m[1]).toUpperCase()}<span class="script">${esc(m[2])}</span>` : esc(name).toUpperCase(); };
 
 async function result(ans) {
   answers = ans; progress(TOTAL); $('#back').hidden = true;
   const params = new URLSearchParams(location.search);
   if (params.get('paid') && params.get('session')) {
-    try { const x = await (await fetch(`/api/claim?quiz=${id}&session=${encodeURIComponent(params.get('session'))}`)).json(); if (x.token) localStorage.setItem('aurelle:token:' + id, x.token); } catch {}
+    try { const x = await (await fetch(`/api/claim?quiz=${id}&session=${encodeURIComponent(params.get('session'))}`)).json(); if (x.token) { localStorage.setItem('aurelle:token:' + id, x.token); track('Purchase', { quiz: id, title: quiz.title, value: 3.99 }); } } catch {}
     history.replaceState(null, '', `?q=${id}`);
   }
   const { r, pct } = compute(ans), paid = await isPaid(), im = imgFor(r);
@@ -138,9 +149,9 @@ async function result(ans) {
       <div class="full blur" aria-hidden="true">${t('r.blurfull')}</div>
       <div class="pay"><p class="qlabel" style="margin:0">${t('r.unlock')}</p><p class="price">$3.99</p><p class="mono s" style="color:#EFEAD899">${t('r.once')}</p>
       <button class="btn" id="unlock"><span>${t('r.pay')}</span></button><p class="mono s" id="err" style="color:#EFEAD8aa"></p></div>
-      <button class="restart" id="restart">${t('r.retake')}</button>`);
+      <button class="restart" id="restart">${t('r.retake')}</button>${await moreHTML()}`);
     $('#unlock').onclick = async () => {
-      const b = $('#unlock'); b.disabled = true; b.firstElementChild.textContent = t('r.opening');
+      const b = $('#unlock'); b.disabled = true; track('InitiateCheckout', { quiz: id, title: quiz.title, value: 3.99 }); b.firstElementChild.textContent = t('r.opening');
       try { const x = await (await fetch('/api/checkout', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ quiz: id }) })).json(); if (x.url) location.href = x.url; else throw 0; }
       catch { $('#err').textContent = t('r.na'); b.disabled = false; b.firstElementChild.textContent = t('r.pay'); }
     };
@@ -151,7 +162,7 @@ async function result(ans) {
       <div class="card-wrap"><canvas id="card" width="1080" height="1920" aria-label="Your Aurelle result card"></canvas></div>
       <div class="share"><button class="btn" id="dl"><span>${t('r.save')}</span></button><button class="btn ghost" id="share"><span>${t('r.share')}</span></button><button class="btn ghost" id="copy"><span>${t('r.copy')}</span></button></div>
       <p class="note" style="text-align:center">${t('r.note')}</p>
-      <div style="text-align:center"><a class="restart" href="/#collection">${t('r.another')}</a></div>`);
+      ${await moreHTML()}<div style="text-align:center"><a class="restart" href="/#collection">${t('r.another')}</a></div>`);
     const { drawCard } = await import('./card.js'); const c = $('#card');
     await drawCard(c, { name: r.name, line: r.line, quiz: quiz.title, pct, img: im, im: t('card.im'), find: t('card.find') });
     $('#dl').onclick = () => { const a = document.createElement('a'); a.download = `aurelle-${r.key}.png`; a.href = c.toDataURL('image/png'); a.click(); toast(t('t.saved')); };

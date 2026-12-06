@@ -23,7 +23,16 @@ npx wrangler dev        # with the API (copy .dev.vars.example to .dev.vars)
 2. Secrets: `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `TOKEN_SECRET` (long random). Optional `PRICE_CENTS` (default 399).
 3. Stripe: add a webhook to `/api/webhook` for `charge.refunded`; verify the domain for Apple Pay in the Stripe dashboard.
 
+## Ads tracking
+Paste your pixel IDs in `public/config.js` (`META_PIXEL_ID`, `TIKTOK_PIXEL_ID`). Nothing loads while they are empty.
+With IDs set, a consent banner appears (required for EU/UK visitors); after consent the pixels load and the funnel events fire:
+`PageView` → `ViewContent` (quiz intro) → `QuizStart` → `Lead` / `CompleteRegistration` (quiz finished) → `InitiateCheckout` → `Purchase` / `CompletePayment` (3.99 USD).
+
+## Languages
+English, French, Spanish. UI strings in `public/i18n.js`; quiz translations in `content/i18n/<lang>/NN.txt`
+(line-by-line mirror of the English quiz, see `node scripts/extract.mjs NN`). Build: `node scripts/build.mjs && node scripts/i18n-build.mjs`.
+
 ## Notes
 - The paywall is enforced in the UI: the full text of each result ships in the quiz JSON. That is acceptable for entertainment quizzes; to hard-gate, serve `full` from an API route after `verify`.
 - Entertainment disclaimer on every result, in the footer and in the terms.
-- TODO: contact page and email in privacy/terms, analytics (privacy-friendly), OG images, a proper 404.
+- Before launch: set the contact address in `public/legal.js` (hello@aurelle.co by default) and your domain in `index.html` / `sitemap.xml` if not aurelle.co.

@@ -2,102 +2,135 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aurelle — quiz house</title>
-<meta name="description" content="Forty questions, one at a time. Discover which archetype lives in you. No ads, no account.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Aurelle — thirty quizzes about who you are</title>
+<meta name="description" content="Thirty beautiful personality quizzes: love, identity, mind, lifestyle and just for fun. Forty questions each, no ads, no account. Find out who you are, and get a card made to be shared.">
 <meta name="theme-color" content="#4E0B0E">
-<meta property="og:title" content="Aurelle — which archetype lives in you?">
-<meta property="og:image" content="/assets/hero-banquet.jpg"><link rel="preload" href="/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://aurelle.co/">
+<link rel="alternate" hreflang="en" href="https://aurelle.co/?lang=en"><link rel="alternate" hreflang="fr" href="https://aurelle.co/?lang=fr"><link rel="alternate" hreflang="es" href="https://aurelle.co/?lang=es">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Aurelle">
+<meta property="og:title" content="Aurelle — thirty quizzes about who you are">
+<meta property="og:description" content="Love, identity, mind, lifestyle. Forty questions each, no ads, no account.">
+<meta property="og:image" content="https://aurelle.co/assets/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/hero-banquet.jpg">
 <link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Aurelle","url":"https://aurelle.co/","description":"Thirty personality quizzes about who you are."}</script>
 </head>
-<body><div class="curtain" id="curtain" aria-hidden="true"><span class="script">Aurelle</span></div><noscript><style>.curtain{display:none}</style></noscript>
+<body>
+<div class="curtain" id="curtain" aria-hidden="true"><span class="script">Aurelle</span></div><noscript><style>.curtain{display:none}.rv{opacity:1;transform:none}.lines>span>span{transform:none}</style></noscript>
+<a class="skip" href="#collection" data-i18n="a11y.skip">Skip to the quizzes</a>
 <header class="site-head" id="head">
   <a class="logo" href="/" aria-label="Aurelle, home">Aurelle</a>
-  <div class="right"><nav class="mono"><a class="ul" href="#collection" data-i18n="nav.quizzes">(quizzes)</a><a class="ul" href="#archetypes" data-i18n="nav.archetypes">(archetypes)</a><a class="ul" href="faq.html" data-i18n="nav.faq">(faq)</a></nav><div class="langs" id="langs" aria-label="Language"></div></div>
+  <div class="right">
+    <nav class="mono" aria-label="Main"><a class="ul" href="#collection" data-i18n="nav.quizzes">(quizzes)</a><a class="ul nav-themes" href="#themes" data-i18n="nav.themes">(themes)</a><a class="ul" href="#faq" data-i18n="nav.faq">(faq)</a></nav>
+    <div class="langs" id="langs" aria-label="Language"></div>
+  </div>
 </header>
 
 <main>
-  <section class="hero" aria-label="Introduction">
+  <section class="hero" aria-labelledby="heroTitle">
     <div class="hero-bg" aria-hidden="true"></div>
-    <p class="mono rv" style="--d:.2s" data-i18n="hero.eyebrow">(the feminine archetype test)</p>
-    <h1 class="lines" id="heroTitle"><span><span data-i18n="hero.t1">Which archetype</span></span><span><span class="script" data-i18n="hero.t2">lives in you?</span></span></h1>
-    <div class="hero-meta mono rv" style="--d:.5s">
-      <p data-i18n-html="hero.m1">(40 questions)<br>about ten minutes,<br>one at a time</p>
-      <p data-i18n-html="hero.m2">(your archetype card)<br>made to be kept,<br>made to be shared</p>
+    <p class="mono rv" style="--d:.2s" data-i18n="hero.eyebrow">(the quiz house)</p>
+    <h1 class="lines" id="heroTitle"><span><span data-i18n="hero.t1">Thirty quizzes</span></span><span><span class="script" data-i18n="hero.t2">about who you are</span></span></h1>
+    <p class="ticker mono rv" style="--d:.45s"><span data-i18n="hero.now">(now playing)</span> <a class="tk" id="ticker" href="quiz.html?q=09">What is your love personality?</a></p>
+    <div class="hero-cta rv" style="--d:.6s">
+      <a class="btn" href="#collection"><span data-i18n="cta.browse">Browse the quizzes</span><span class="arr">→</span></a>
+      <a class="btn ghost" href="quiz.html?q=01"><span data-i18n="cta.first">Start with the first</span></a>
     </div>
-    <div class="hero-cta rv" style="--d:.65s">
-      <a class="btn" href="quiz.html?q=01"><span data-i18n="cta.start">Start the quiz</span><span class="arr">→</span></a>
-      <span class="mono" style="color:#EFEAD8aa" data-i18n="hero.noads">no ads, no account</span>
+    <div class="hero-meta mono rv" style="--d:.75s">
+      <p data-i18n-html="hero.m1">(30 quizzes)<br>five themes</p>
+      <p data-i18n-html="hero.m2">(40 questions each)<br>about ten minutes</p>
+      <p data-i18n-html="hero.m3">(00 ads)<br>no account, ever</p>
     </div>
     <span class="scroll-cue mono" aria-hidden="true">scroll</span>
   </section>
 
-<div class="marquee" aria-hidden="true"><div class="track" id="marq"></div></div>
-  <section id="about" class="about">
-    <div>
-      <p class="mono eyebrow rv" data-i18n="about.eyebrow">(about aurelle)</p>
-      <div class="manifesto">
-        <p class="rv"><span>(01)</span><em data-i18n="about.1" style="font-style:normal">Most personality quizzes are noise: pop-ups, ads, forty open tabs.</em></p>
-        <p class="rv" style="--d:.08s"><span>(02)</span><em data-i18n="about.2" style="font-style:normal">Aurelle is the opposite. Forty questions, one at a time.</em></p>
-        <p class="rv" style="--d:.16s"><span>(03)</span><em data-i18n="about.3" style="font-style:normal">At the end, an archetype that finally puts words on who you are.</em></p>
-        <p class="rv" style="--d:.24s"><span>(04)</span><em data-i18n="about.4" style="font-style:normal">And a card so beautiful you will want to keep it, and share it.</em></p>
-      </div>
-      <p class="hand rv" style="--d:.3s" data-i18n="about.hand">know thyself</p>
-    </div>
-    <div class="about-media rv"><div class="arch-img"><img src="assets/garden.jpg" alt="A garden at golden hour" loading="lazy" width="600" height="800"></div></div>
-  </section>
+  <div class="marquee" aria-hidden="true"><div class="track" id="marq"></div></div>
 
-  <section id="first" style="padding-top:0">
+  <section id="themes" class="themes-sec" aria-labelledby="themesTitle">
     <div class="collection-head">
-      <div><p class="mono eyebrow rv" data-i18n="first.eyebrow">(where to begin)</p><h2 class="display lines"><span><span data-i18n="first.t1">Three good</span></span><span><span class="script" data-i18n="first.t2">first quizzes</span></span></h2></div>
-      <a class="mono ul rv" href="#collection" style="color:var(--ox)" data-i18n="first.all">(see all thirty) →</a>
+      <div><p class="mono eyebrow rv" data-i18n="themes.eyebrow">(five themes)</p>
+      <h2 class="display lines" id="themesTitle"><span><span data-i18n="themes.t1">Pick a</span></span><span><span class="script" data-i18n="themes.t2">part of you</span></span></h2></div>
+      <p class="mono rv side" data-i18n="themes.side">(each theme holds several quizzes, from the deeply personal to the just-for-fun)</p>
     </div>
-    <div class="featured">
-      <a class="fcard rv" href="quiz.html?q=01"><div class="ph"><img src="assets/muse.jpg" alt="" loading="lazy" width="600" height="800"><span class="tag" data-i18n="first.start">(start here)</span></div><h3 data-qt="01">What is your feminine archetype?</h3><div class="row"><span data-i18n="first.m1">(identity · 40 questions)</span><span class="go">→</span></div></a>
-      <a class="fcard rv" style="--d:.1s" href="quiz.html?q=09"><div class="ph"><img src="assets/lover.jpg" alt="" loading="lazy" width="600" height="800"><span class="tag" data-i18n="first.love">(love)</span></div><h3 data-qt="09">What is your love personality?</h3><div class="row"><span data-i18n="first.m2">(love · 40 questions)</span><span class="go">→</span></div></a>
-      <a class="fcard rv" style="--d:.2s" href="quiz.html?q=23"><div class="ph"><img src="assets/garden.jpg" alt="" loading="lazy" width="600" height="800"><span class="tag" data-i18n="first.life">(lifestyle)</span></div><h3 data-qt="23">What is your dream life aesthetic?</h3><div class="row"><span data-i18n="first.m3">(lifestyle · 40 questions)</span><span class="go">→</span></div></a>
-    </div>
+    <div class="themes" id="themesGrid"></div>
   </section>
 
-  <section id="archetypes" style="padding-top:0">
-    <p class="mono eyebrow rv" data-i18n="arch.eyebrow">(the eight archetypes)</p>
-    <h2 class="display lines"><span><span data-i18n="arch.t1">Eight ways of being</span></span><span><span class="script" data-i18n="arch.t2">a woman</span></span></h2>
-    <div class="arches" id="arches"></div>
-  </section>
-
-  <section id="collection" style="background:var(--paper);padding-top:0">
+  <section id="first" aria-labelledby="firstTitle">
     <div class="collection-head">
-      <div>
-        <p class="mono eyebrow rv" data-i18n="col.eyebrow">(the collection)</p>
-        <h2 class="display lines"><span><span data-i18n="col.t1">Thirty quizzes</span></span><span><span class="script" data-i18n="col.t2">pick yours</span></span></h2>
-      </div>
-      <p class="mono rv" style="color:var(--muted);max-width:280px" data-i18n="col.meta">(40 questions each · about ten minutes · no ads, no account)</p>
+      <div><p class="mono eyebrow rv" data-i18n="first.eyebrow">(where to begin)</p>
+      <h2 class="display lines" id="firstTitle"><span><span data-i18n="first.t1">Three good</span></span><span><span class="script" data-i18n="first.t2">first quizzes</span></span></h2></div>
+      <a class="mono ul rv side" href="#collection" style="color:var(--ox)" data-i18n="first.all">(see all thirty) →</a>
     </div>
-    <div class="filters rv" id="filters" role="group" aria-label="Filter by category"></div>
+    <div class="featured" id="featured"></div>
+  </section>
+
+  <section id="get" class="get" aria-labelledby="getTitle">
+    <div class="get-copy">
+      <p class="mono eyebrow rv" data-i18n="get.eyebrow">(what you get)</p>
+      <h2 class="display lines" id="getTitle"><span><span data-i18n="get.t1">A portrait</span></span><span><span class="script" data-i18n="get.t2">and a card</span></span></h2>
+      <ol class="get-list">
+        <li class="rv"><span class="mono">(i)</span><span data-i18n="get.1">A result that finally puts words on how you love, think or live, written like a letter, not a label.</span></li>
+        <li class="rv" style="--d:.08s"><span class="mono">(ii)</span><span data-i18n="get.2">Your strengths, your shadow side and one honest next step.</span></li>
+        <li class="rv" style="--d:.16s"><span class="mono">(iii)</span><span data-i18n="get.3">A story card in our editorial style, sized for Instagram and TikTok.</span></li>
+      </ol>
+    </div>
+    <div class="get-card rv"><canvas id="sampleCard" width="1080" height="1920" aria-label="Example of a result card"></canvas><p class="mono s" data-i18n="get.sample">(example card)</p></div>
+  </section>
+
+  <section id="collection" class="collection" aria-labelledby="colTitle">
+    <div class="collection-head">
+      <div><p class="mono eyebrow rv" data-i18n="col.eyebrow">(the collection)</p>
+      <h2 class="display lines" id="colTitle"><span><span data-i18n="col.t1">All thirty</span></span><span><span class="script" data-i18n="col.t2">pick yours</span></span></h2></div>
+      <p class="mono rv side" data-i18n="col.meta">(40 questions each · about ten minutes · no ads, no account)</p>
+    </div>
+    <div class="filters rv" id="filters" role="group" aria-label="Filter by theme"></div>
     <div class="cats" id="cats"></div>
   </section>
 
-  <section id="ritual" class="ritual">
+  <section id="about" class="about" aria-labelledby="aboutTitle">
+    <div>
+      <p class="mono eyebrow rv" id="aboutTitle" data-i18n="about.eyebrow">(about aurelle)</p>
+      <div class="manifesto">
+        <p class="rv"><span>(01)</span><em data-i18n="about.1">Most personality quizzes are noise: pop-ups, ads, forty open tabs.</em></p>
+        <p class="rv" style="--d:.08s"><span>(02)</span><em data-i18n="about.2">Aurelle is the opposite. Thirty quizzes, forty questions each, one at a time.</em></p>
+        <p class="rv" style="--d:.16s"><span>(03)</span><em data-i18n="about.3">At the end, a result that finally puts words on who you are.</em></p>
+        <p class="rv" style="--d:.24s"><span>(04)</span><em data-i18n="about.4">And a card so beautiful you will want to keep it, and share it.</em></p>
+      </div>
+      <p class="hand rv" style="--d:.3s" data-i18n="about.hand">know thyself</p>
+    </div>
+    <div class="about-media rv"><div class="arch-img"><img src="assets/garden.jpg" alt="" loading="lazy" decoding="async" width="600" height="800"></div></div>
+  </section>
+
+  <section id="ritual" class="ritual" aria-labelledby="ritTitle">
     <p class="mono eyebrow rv" data-i18n="rit.eyebrow">(how it works)</p>
-    <h2 class="title rv" data-i18n="rit.title">The ritual</h2>
+    <h2 class="title rv" id="ritTitle" data-i18n="rit.title">The ritual</h2>
     <div class="steps">
-      <div class="step rv"><p class="num">i.</p><h3 data-i18n="rit.1t">Answer</h3><p data-i18n="rit.1">Forty questions, one at a time. No right answers, only yours.</p></div>
-      <div class="step rv" style="--d:.1s"><p class="num">ii.</p><h3 data-i18n="rit.2t">Discover</h3><p data-i18n="rit.2">A first glimpse of your archetype, with no email asked.</p></div>
-      <div class="step rv" style="--d:.2s"><p class="num">iii.</p><h3 data-i18n="rit.3t">Share</h3><p data-i18n="rit.3">Your archetype card, made to keep and to share with the women who will understand.</p></div>
+      <div class="step rv"><p class="num">i.</p><h3 data-i18n="rit.1t">Choose</h3><p data-i18n="rit.1">Pick a quiz from the collection. Love, identity, mind, lifestyle or just for fun.</p></div>
+      <div class="step rv" style="--d:.1s"><p class="num">ii.</p><h3 data-i18n="rit.2t">Answer</h3><p data-i18n="rit.2">Forty questions, one at a time: choices, pictures and sliders. No right answers, only yours.</p></div>
+      <div class="step rv" style="--d:.2s"><p class="num">iii.</p><h3 data-i18n="rit.3t">Discover</h3><p data-i18n="rit.3">A first glimpse of your result for free, the full portrait and your card when you want them.</p></div>
     </div>
     <p class="close rv" data-i18n-html="rit.close">No ads. No sign-up. No subscription.<br>Just you, and about ten minutes.</p>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="faqTitle">
+    <p class="mono eyebrow rv" data-i18n="faq.eyebrow">(questions)</p>
+    <h2 class="display lines" id="faqTitle"><span><span data-i18n="faq.t1">Before</span></span><span><span class="script" data-i18n="faq.t2">you begin</span></span></h2>
+    <div class="faq-list" id="faqList"></div>
   </section>
 </main>
 
 <footer class="site-foot">
   <p class="script" data-i18n="foot.love">with love,</p>
   <p class="big">AURELLE</p>
-  <nav class="mono"><a class="ul" href="#collection" data-i18n="nav.quizzes">(quizzes)</a><a class="ul" href="#archetypes" data-i18n="nav.archetypes">(archetypes)</a><a class="ul" href="faq.html" data-i18n="nav.faq">(faq)</a><a class="ul" href="privacy.html" data-i18n="nav.privacy">(privacy)</a><a class="ul" href="terms.html" data-i18n="nav.terms">(terms)</a></nav>
+  <nav class="mono" aria-label="Footer"><a class="ul" href="#collection" data-i18n="nav.quizzes">(quizzes)</a><a class="ul" href="#themes" data-i18n="nav.themes">(themes)</a><a class="ul" href="faq.html" data-i18n="nav.faq">(faq)</a><a class="ul" href="privacy.html" data-i18n="nav.privacy">(privacy)</a><a class="ul" href="terms.html" data-i18n="nav.terms">(terms)</a></nav>
   <p class="mono legal" data-i18n="foot.legal">For entertainment and self-reflection. Not a psychological assessment. © 2026</p>
 </footer>
 
-<div class="mcta" id="mcta"><a class="btn dark" href="quiz.html?q=01"><span data-i18n="cta.start">Start the quiz</span><span class="arr">→</span></a></div>
+<div class="mcta" id="mcta"><a class="btn dark" href="#collection"><span data-i18n="cta.browse">Browse the quizzes</span><span class="arr">→</span></a></div>
 <script type="module" src="site.js"></script>
-<script type="module" src="/transition.js"></script></body>
+<script type="module" src="/transition.js"></script>
+<script type="module" src="/track.js"></script>
+</body>
 </html>
