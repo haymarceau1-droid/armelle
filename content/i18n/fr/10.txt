@@ -1,0 +1,46 @@
+title: Quelle est ton énergie romantique ?
+category: Amour & Relations
+@ Romance douce | Tendre, cosy et sincère. Ton énergie romantique est chaleureuse : des mots écrits à la main, des matins lents, quelqu'un qui te garde la dernière bouchée. | Tu t'épanouis dans la tendresse. Ne confonds pas ta douceur avec un manque d'exigence.
+@ Passion sombre | Intense, magnétique et un peu dangereuse. Tu aimes à plein volume et tu es attirée par la profondeur, la tension et l'alchimie. | Tu t'épanouis dans l'intensité. Assure-toi que la personne derrière l'intensité est aussi gentille.
+@ Étincelle joueuse | Légère, taquine et drôle. Ton énergie romantique vit dans les piques, les aventures et les blagues privées qui survivent au rendez-vous. | Tu t'épanouis dans la joie. Autorise-toi aussi à être sérieuse, parfois.
+@ Élégance classique | Intemporelle et réfléchie. Tu aimes les fleurs, les dîners, les portes qu'on te tient, et un amour clairement choisi. | Tu t'épanouis dans le rituel et le respect. Laisse un peu de désordre entrer dans le tableau.
+Q Ton rendez-vous idéal ? | un pique-nique et un livre | un bar à vin tard le soir | une salle d'arcade et de la street food | un restaurant aux chandelles
+Q Ta façon de flirter ? | des sourires timides | de longs regards | la taquinerie | gracieuse et mesurée
+Q Ta playlist romantique ? | acoustique | R&B mélancolique | pop entraînante | classiques du jazz
+Q Ton cadeau parfait ? | une carte faite main | un parfum audacieux | un voyage surprise | un bijou élégant
+S Les matins lents à deux, c'est mon idée du romantisme.
+Q Ta tenue de rendez-vous ? | un pull tout doux | de la soie noire | quelque chose de drôle et coloré | une robe ajustée
+Q Un message de ton crush ? | un doux bonjour | un message énigmatique tard le soir | un mème | un message bien écrit
+Q Le décor ? | un cottage | un rooftop la nuit | un festival | un grand hôtel
+Q Tu montres ton affection par… | des câlins | des regards | des taquineries | des attentions
+S Je suis attirée par l'intensité, même quand elle est un peu dangereuse.
+Q L'anniversaire de rêve ? | un week-end tranquille | une nuit inoubliable | une aventure | un dîner habillé et du champagne
+Q Ce que tu veux entendre ? | « Je suis si heureux avec toi. » | « Je n'en ai jamais assez de toi. » | « Tu me fais rire. » | « Je t'admire. »
+Q Tes messages ? | attentionnés | intenses | drôles | soignés
+Q Un matin de week-end à deux ? | petit-déjeuner au lit | encore au lit | des plans improvisés | rangé et beau
+S Une relation sans blagues privées, ce n'est pas pour moi.
+Q Un langage de l'amour ? | le toucher doux | la passion | le jeu | les attentions
+Q Ton défaut ? | trop confiante | trop intense | j'évite trop les sujets sérieux | trop formelle
+Q Tu aimes être… | chérie | désirée | amusée | respectée
+Q Un premier baiser ? | tendre | inoubliable | maladroit et mignon | parfaitement placé
+S J'aime un amour clairement choisi et vécu dans les règles.
+Q Ce dont tu te souviens chez quelqu'un ? | comment il m'a fait sentir en sécurité | comment il me regardait | comment il riait | comment il se comportait
+Q Une boisson d'amour ? | un chocolat chaud | du vin rouge | des cocktails | du champagne
+Q Ton atout de rendez-vous ? | une playlist cosy | un regard | un jeu | une réservation
+Q La Saint-Valentin ? | calme et mignonne | une longue nuit | une tradition drôle | une soirée élégante
+S La tendresse compte plus pour moi que les grands gestes.
+Q Tu trouves irrésistible… | la gentillesse | le mystère | l'humour | les bonnes manières
+I Choisis le décor de ton rendez-vous parfait. | un jardin à l'heure dorée | des bougies et du velours | un lac au coucher du soleil | une grande salle de bal
+Q Un beau baiser d'au revoir ? | doux | qui s'attarde | idiot | impeccable
+Q Le décor de ta scène d'amour ? | la pluie sur la vitre | l'orage | une rue en été | une salle de bal
+S Un long regard en dit plus que les mots.
+Q Comment t'excuses-tu ? | un câlin | une discussion honnête | une blague puis de la sincérité | un message formel et sincère
+Q Ta meilleure habitude romantique ? | les petits mots | les visites surprises | les traditions idiotes | l'organisation
+Q L'énergie que tu dégages ? | cosy | brûlante | solaire | raffinée
+Q Ton objectif de couple ? | la tendresse | le feu | le fun | la longévité
+S La taquinerie, c'est ma façon de flirter.
+Q Un voyage parfait ? | une cabane | une ville la nuit | un festival à la plage | une capitale européenne
+Q Ce que tu crois sur l'amour ? | il est doux | il est intense | il est joyeux | il est choisi
+S Les bonnes manières me séduisent.
+Q Pour finir : ta devise romantique ? | « Serre-moi fort. » | « Ne te retiens pas. » | « Fais-moi rire. » | « Fais-le bien. »
+Q Ton amour en un mot ? | doux | brûlant | léger | poétique
