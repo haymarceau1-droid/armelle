@@ -4,22 +4,22 @@ Premium personality quizzes: 30 quizzes × 40 questions, free to take, full resu
 Design source: Figma file `YJvr8VS44CgpDaisxWVr35` (burgundy editorial DA).
 
 ## Stack
-Static site + Cloudflare Pages Functions (`functions/api`). No framework.
+Cloudflare Worker (`src/worker.js`) serving `public/` as static assets and `/api/*` from `functions/api`. No framework.
 
 - `content/NN.txt` — one file per quiz (title, category, mode, results, 40 questions). Modes: `type` (archetype), `tier` (points by option position, low to high), `quiz` (first option is the correct answer; the engine shuffles).
-- `node scripts/build.mjs` — validates (40 questions each) and builds `data/quizzes/NN.json` + `data/index.json`. Re-run after editing `content/`.
+- `node scripts/build.mjs` — validates (40 questions each) and builds `public/data/quizzes/NN.json` + `public/data/index.json`. Re-run after editing `content/`.
 - `quiz.html` + `quiz.js` — engine (progress saved in localStorage), paywall, paid view. `card.js` — 1080×1920 shareable card on canvas.
 - `functions/api/checkout.js` creates the Checkout Session (price fixed server-side), `claim.js` exchanges a paid session for an HMAC token, `verify.js` checks it, `webhook.js` verifies Stripe's signature and revokes on refund (optional D1, see `schema.sql`).
 
 ## Run locally
 ```
 node scripts/build.mjs && node scripts/test-api.mjs
-python3 -m http.server          # static pages only
-npx wrangler pages dev .        # with the API (copy .dev.vars.example to .dev.vars)
+cd public && python3 -m http.server   # static pages only
+npx wrangler dev        # with the API (copy .dev.vars.example to .dev.vars)
 ```
 
-## Deploy (Cloudflare Pages)
-1. Connect the repo, no build command, output dir `/`.
+## Deploy (Cloudflare Workers Builds, connected to this repo)
+1. Push to `main`: Workers Builds runs `npx wrangler deploy` (config in `wrangler.toml`).
 2. Secrets: `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `TOKEN_SECRET` (long random). Optional `PRICE_CENTS` (default 399).
 3. Stripe: add a webhook to `/api/webhook` for `charge.refunded`; verify the domain for Apple Pay in the Stripe dashboard.
 

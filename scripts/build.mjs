@@ -1,6 +1,6 @@
 // content/NN.txt -> data/quizzes/NN.json + data/index.json (+ validation)
 import fs from 'fs';
-const dir = 'content', out = 'data/quizzes';
+const dir = 'content', out = 'public/data/quizzes';
 const files = fs.readdirSync(dir).filter(f => /^\d\d\.txt$/.test(f)).sort();
 const index = []; let errors = 0;
 const err = (id, m) => { console.error(`[${id}] ${m}`); errors++; };
@@ -29,6 +29,6 @@ for (const f of files) {
   fs.writeFileSync(`${out}/${id}.json`, JSON.stringify(quiz));
   index.push({ id, title: quiz.title, category: quiz.category, mode: quiz.mode });
 }
-fs.writeFileSync('data/index.json', JSON.stringify(index));
+fs.writeFileSync('public/data/index.json', JSON.stringify(index));
 console.log(`${index.length} quizzes built, ${errors} error(s)`);
 process.exit(errors ? 1 : 0);

@@ -1,9 +1,15 @@
-name = "aurelle"
+name = "armelle"
+main = "src/worker.js"
 compatibility_date = "2025-01-01"
-pages_build_output_dir = "."
 
-# Optional: refund revocation. Create with `wrangler d1 create aurelle`, then paste the id and run
-# `wrangler d1 execute aurelle --file=schema.sql`.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "404-page"
+
+# Secrets (Workers > armelle > Settings > Variables and Secrets):
+#   STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET, TOKEN_SECRET  (+ optional PRICE_CENTS, default 399)
+# Optional refund revocation: `wrangler d1 create aurelle`, then run schema.sql and uncomment:
 # [[d1_databases]]
 # binding = "DB"
 # database_name = "aurelle"
