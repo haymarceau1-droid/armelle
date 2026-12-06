@@ -1,0 +1,46 @@
+title: ¿Qué tipo de inteligencia lidera en ti?
+category: Mente y personalidad
+@ Inteligencia Verbal | Las palabras son tu instrumento. Explicas, convences y cuentas historias con facilidad, y aprendes leyendo, escribiendo y hablando. | Tu ventaja es el lenguaje. Úsalo para enseñar, escribir, liderar o negociar. Combínalo con los números para ampliar tu alcance.
+@ Inteligencia Lógica | Los patrones, los sistemas y las pruebas te fascinan. Te gustan las reglas claras, la causa y el efecto, y encontrar la solución elegante. | Tu ventaja es el razonamiento. Úsalo para la estrategia, el análisis o construir. Combínalo con habilidades sociales para multiplicar tu impacto.
+@ Inteligencia Social | Lees las salas, percibes las dinámicas y unes a la gente. Aprendes mejor con otros y a menudo sabes lo que alguien necesita antes que esa persona. | Tu ventaja son las personas. Úsala para liderar, enseñar o sanar. Combínala con la reflexión a solas para recargar.
+@ Inteligencia Creativa | Piensas en imágenes, imágenes de imágenes y conexiones inesperadas. Ves espacio, color, forma y posibilidad donde otros ven vacío. | Tu ventaja es la imaginación y la percepción. Úsala para diseñar, crear o innovar. Combínala con estructura para terminar lo que empiezas.
+Q Aprendes mejor… | leyendo y escribiendo | resolviendo | debatiendo | viendo y haciendo
+Q ¿Tu fuerte de niña? | los concursos de ortografía | las matemáticas | los amigos | el dibujo
+Q ¿Unas indicaciones? | las leo | sigo la lógica | pregunto a alguien | visualizo el mapa
+Q ¿Tu asignatura favorita? | literatura | matemáticas o ciencias | proyectos en grupo | arte
+S Pienso mejor cuando escribo.
+Q Recuerdas… | lo que se dijo | números y reglas | caras y emociones | imágenes y composiciones
+Q ¿Un regalo? | un libro | un rompecabezas | una noche fuera | un kit de arte
+Q Explicas con… | historias | pasos | preguntas | bocetos
+Q ¿Un trabajo? | escritora | ingeniera | profesora | diseñadora
+S Me encanta encontrar el patrón detrás de un problema.
+Q ¿El aburrimiento? | nada que leer | ningún reto | nadie alrededor | nada creativo
+Q ¿Tus apps? | notas y libros | calculadora y aprendizaje | mensajería | fotos y diseño
+Q En un debate ganas con… | las palabras | las pruebas | la persuasión | un ángulo original
+Q Notas… | cómo se dicen las cosas | las incoherencias | los estados de ánimo | colores y formas
+S Puedo leer una sala en segundos.
+Q ¿Tu monólogo interior? | palabras | estructuras | diálogos | imágenes
+Q ¿Tus aficiones? | escribir un diario | juegos de estrategia | ser anfitriona | manualidades
+Q ¿Tu mejor cualidad? | la expresión | el rigor | la empatía | la originalidad
+Q Elegirías aprender… | un idioma | programación | psicología | pintura
+S Pienso más en imágenes que en palabras.
+Q ¿Tu truco de memoria? | rimas | patrones | asociaciones con personas | imágenes mentales
+Q ¿Un museo? | los textos de las paredes | las explicaciones | los visitantes | las obras
+Q ¿Tu forma favorita de relajarte? | leer | rompecabezas | estar con gente | crear
+Q Tus amigas te piden… | cómo decir algo | soluciones | apoyo | ideas
+S Puedo explicar casi cualquier cosa con las palabras adecuadas.
+Q Una discusión se gana con… | la mejor frase | la mejor prueba | la mejor relación | el mejor enfoque
+Q ¿Las presentaciones? | escribo bien | estructuro bien | conecto bien | diseño bien
+Q ¿Qué película? | de diálogos | de misterio | coral | visualmente impresionante
+Q ¿Algo que sabes hacer? | citar pasajes | calcular rápido | percibir el ambiente | imaginar distribuciones
+S Un rompecabezas puede tenerme ocupada durante horas.
+Q Te encanta… | la metáfora | los modelos | el sentido compartido | la belleza
+Q Te concentras mejor… | leyendo | resolviendo | colaborando | creando
+Q ¿Lo que odias? | la escritura vaga | lo ilógico | la frialdad | la fealdad
+Q ¿Tu proyecto soñado? | una novela | un sistema | una comunidad | una exposición
+S Aprendo más rápido en grupo que sola.
+Q Una buena profesora es… | elocuente | rigurosa | cercana | inspiradora
+Q ¿Cómo das un consejo? | con una historia | con un método | con empatía | con una imagen
+S Noto el color, la forma y el espacio en todas partes.
+Q Resuelves los conflictos con… | palabras | lógica | emociones | un cambio de enfoque
+Q Para terminar: tu mente es… | una biblioteca | un motor | una red | un taller
