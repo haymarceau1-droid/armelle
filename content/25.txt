@@ -1,0 +1,47 @@
+title: Which city matches your personality?
+category: Lifestyle & Future
+mode: type
+@ paris | Paris | You are refined, curious and drawn to beauty in small things. You value conversation, taste and long evenings, and you wear confidence quietly. | Paris matches your love of culture and your eye for detail. Try it with a notebook and no schedule.
+@ ny | New York | You are driven, social and magnetic. You like momentum, diversity and the sense that anything can happen on the next block. | New York matches your ambition and energy. Bring comfortable shoes and your biggest plan.
+@ lisbon | Lisbon | You are warm, creative and easy-going. You love sunlight, hills, music and the idea that a good life is also a slow one. | Lisbon matches your relaxed creativity. Say yes to the street musicians and late dinners.
+@ tokyo | Tokyo | You are precise, curious and a little futuristic. You love discovering details, rituals and the contrast of calm and neon. | Tokyo matches your love of craft and discovery. Wander without a map for one day.
+Q Your ideal morning? | croissant and a bookshop | a bagel and a plan | pastel de nata and sunshine | a convenience-store coffee and a shrine
+Q Your pace? | elegant | fast | easy | precise
+Q You love… | art | opportunity | music | details
+Q Your friends? | cultured | ambitious | bohemian | quirky
+Q Your hobby? | museums | networking | sunset walks | vintage shops
+Q Your food? | bistro | pizza by the slice | seafood | ramen
+Q Your night? | wine bar | rooftop | live fado | izakaya
+Q Your style? | chic | sharp | relaxed | inventive
+Q You want your city to be… | beautiful | energetic | sunny | fascinating
+Q Your travel? | train | taxi | tram | metro
+Q Your dream job? | writer | founder | musician | designer
+Q Your best trait? | taste | drive | warmth | curiosity
+Q Weekend? | flea market | event hop | beach | shopping district
+Q You prefer… | tradition | possibility | community | novelty
+Q Your coffee? | espresso | to-go | bica | canned or specialty
+Q Your soundtrack? | chanson | hip-hop | fado | city pop
+Q Your fear? | boredom | stagnation | rushing | chaos
+Q Your balcony? | roses | skyline | tiles | tiny garden
+Q Your evening ritual? | long dinner | a show | sunset | arcade or karaoke
+Q Your rhythm? | slow, then lively | always on | easy | structured, then playful
+Q You love people who are… | stylish | driven | friendly | unique
+Q Your accessories? | scarf | sneakers | sunglasses | little charms
+Q What do you collect? | books | experiences | tiles | gadgets
+Q Your life motto? | "Savour." | "Hustle." | "Breathe." | "Observe."
+Q Rain makes you… | cosy | undeterred | thoughtful | curious
+Q A date? | candlelit dinner | rooftop bar | sunset view | themed café
+Q You can't live without… | culture | opportunity | sunlight | beauty in detail
+Q A trip? | gallery tour | big event | day trip | night walk
+Q You value… | elegance | ambition | ease | craftsmanship
+Q Your reading? | classics | biographies | poetry | manga and design
+Q Your bag? | leather tote | backpack | canvas tote | tiny crossbody
+Q Your sports? | pilates | running | surfing | walking
+Q Your balcony view? | rooftops | skyscrapers | river | lights
+Q Your holiday? | museum break | city break | coast | festival
+Q Your language? | romantic | direct | musical | polite and playful
+Q Your friends say? | "You have such taste." | "You get things done." | "You're so easy to be with." | "You notice everything."
+Q Your inspirations? | artists | entrepreneurs | musicians | craftspeople
+Q Your motto about time? | linger | use it | enjoy it | respect it
+Q Final: you want a city that feels… | romantic | electric | warm | wondrous
+Q Another: your ideal street? | cobbled | bustling | hilly | neon

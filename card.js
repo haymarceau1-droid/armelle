@@ -1,0 +1,27 @@
+// Shareable story card, drawn on a 1080x1920 canvas. Cream card on an oxblood border, arch frame, lockup.
+export async function drawCard(c, { name, line, quiz, pct }) {
+  await Promise.all(['40px "Instrument Serif"', '40px "Pinyon Script"', '20px "IBM Plex Mono"', '20px Inter'].map(f => document.fonts.load(f).catch(() => {})));
+  const g = c.getContext('2d'), W = 1080, H = 1920, OX = '#4E0B0E', CR = '#EFEAD8', INK = '#2A1313';
+  g.fillStyle = OX; g.fillRect(0, 0, W, H);
+  g.fillStyle = CR; g.fillRect(70, 110, W - 140, H - 300);
+  g.strokeStyle = OX; g.lineWidth = 2; g.strokeRect(100, 140, W - 200, H - 360);
+  // arch with double line
+  const arch = (x, y, w, h, inset) => { g.beginPath(); g.moveTo(x, y + h); g.lineTo(x, y + w / 2); g.arc(x + w / 2, y + w / 2, w / 2, Math.PI, 0); g.lineTo(x + w, y + h); g.stroke(); };
+  g.strokeStyle = OX; g.lineWidth = 3; arch(290, 190, 500, 620); g.lineWidth = 1.5; arch(310, 210, 460, 600);
+  // 4-point star in the arch
+  const star = (cx, cy, r) => { g.beginPath(); for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4 - Math.PI / 2, rr = i % 2 ? r * .22 : r; g.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr); } g.closePath(); g.fillStyle = OX; g.fill(); };
+  star(540, 520, 120);
+  g.textAlign = 'center'; g.fillStyle = INK;
+  g.font = '30px "IBM Plex Mono"'; g.fillText("(i'm the)", 540, 900);
+  let fs = 110; g.font = `${fs}px "Instrument Serif"`; const t = name.toUpperCase();
+  while (g.measureText(t).width > 800 && fs > 50) { fs -= 4; g.font = `${fs}px "Instrument Serif"`; }
+  g.fillStyle = OX; g.fillText(t, 540, 1030);
+  g.fillStyle = INK; g.font = '34px Inter';
+  const words = line.split(' '), rows = []; let cur = '';
+  for (const w of words) { if (g.measureText(cur + ' ' + w).width > 760) { rows.push(cur.trim()); cur = w; } else cur += ' ' + w; }
+  rows.push(cur.trim()); rows.slice(0, 5).forEach((r, i) => g.fillText(r, 540, 1150 + i * 52));
+  g.font = '26px "IBM Plex Mono"'; g.fillStyle = '#5E4E48';
+  g.fillText(quiz.toLowerCase().slice(0, 52), 540, 1560); if (pct != null) g.fillText(`(score ${pct}%)`, 540, 1600);
+  g.font = '28px "IBM Plex Mono"'; g.fillStyle = INK; g.fillText('find yours · aurelle.co', 540, 1720);
+  g.font = '60px "Pinyon Script"'; g.fillStyle = CR; g.fillText('Aurelle', 540, 1860);
+}

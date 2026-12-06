@@ -1,0 +1,10 @@
+name = "aurelle"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "."
+
+# Optional: refund revocation. Create with `wrangler d1 create aurelle`, then paste the id and run
+# `wrangler d1 execute aurelle --file=schema.sql`.
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "aurelle"
+# database_id = "<id>"

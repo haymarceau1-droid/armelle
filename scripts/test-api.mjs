@@ -1,0 +1,16 @@
+import { makeToken, checkToken, hmac } from '../functions/_lib/util.js';
+import { onRequestPost as webhook } from '../functions/api/webhook.js';
+import { onRequestPost as checkout } from '../functions/api/checkout.js';
+const env = { TOKEN_SECRET: 'x'.repeat(32), STRIPE_WEBHOOK_SECRET: 'whsec_test', STRIPE_SECRET_KEY: 'sk_test' };
+const ok = (c, m) => { if (!c) { console.error('FAIL', m); process.exit(1); } console.log('ok', m); };
+const t = await makeToken(env, '01', 'cs_test_abc');
+ok(await checkToken(env, '01', t), 'valid token accepted');
+ok(!(await checkToken(env, '02', t)), 'token not valid for another quiz');
+ok(!(await checkToken(env, '01', t.slice(0, -1) + '0')), 'tampered token rejected');
+const body = JSON.stringify({ type: 'ping', data: { object: {} } }), ts = Math.floor(Date.now() / 1000);
+const good = new Request('http://x/api/webhook', { method: 'POST', body, headers: { 'stripe-signature': `t=${ts},v1=${await hmac(env.STRIPE_WEBHOOK_SECRET, `${ts}.${body}`)}` } });
+ok((await webhook({ request: good, env })).status === 200, 'webhook good signature');
+const bad = new Request('http://x/api/webhook', { method: 'POST', body, headers: { 'stripe-signature': `t=${ts},v1=deadbeef` } });
+ok((await webhook({ request: bad, env })).status === 400, 'webhook bad signature rejected');
+const c = await checkout({ request: new Request('http://x/api/checkout', { method: 'POST', body: JSON.stringify({ quiz: '99' }) }), env });
+ok(c.status === 400, 'checkout rejects unknown quiz');

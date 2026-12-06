@@ -1,0 +1,47 @@
+title: Who would you be in a medieval kingdom?
+category: Just for fun
+mode: type
+@ ruler | The Queen | You carry authority with grace. Councils bend to your judgement, and your kingdom prospers because you think in generations. | In your kingdom you rule fairly, patronise the arts and keep the peace.
+@ healer | The Herbalist | Gardens, tinctures and quiet wisdom. People walk miles to see you because you listen first and heal second. | In your kingdom you tend the sick and keep the old knowledge alive.
+@ knight | The Knight | Brave, loyal and disciplined, you defend what is right and ride toward trouble when others hide. | In your kingdom you protect the weak and keep your word.
+@ bard | The Court Bard | You turn events into songs and rumours into legends. Every court needs your wit, and every tavern needs your voice. | In your kingdom you carry stories, sway opinion and keep spirits high.
+Q Your place in the realm? | the throne room | a garden | the field | the great hall
+Q Your skill? | judgement | healing | courage | storytelling
+Q Your outfit? | velvet and crown | linen and apron | armour | embroidered doublet
+Q Your companion? | an advisor | a cat | a horse | a lute
+Q Your strength? | wisdom | compassion | discipline | charm
+Q Your day starts with… | council | herbs | drills | a new verse
+Q A conflict arises. You… | decree | mediate | defend | sing a ballad about it
+Q Your feast? | state banquet | harvest supper | camp stew | tavern night
+Q Your pride? | the realm | my patients | my vow | my songs
+Q Your motto? | "Rule well." | "Heal first." | "Honour." | "Tell it true."
+Q Your castle room? | the solar | the apothecary | the armoury | the hall
+Q Your fear? | losing the crown | losing a patient | losing honour | being forgotten
+Q Your flower? | rose | lavender | thistle | wild poppy
+Q Your friends call you… | majesty | the wise one | sir or dame | the voice
+Q Your biggest lesson? | patience | trust | restraint | truth
+Q Your quest? | unite the kingdom | cure the plague | defend the border | write the legend
+Q Your weapon? | influence | knowledge | sword | wit
+Q Your sleep? | in a canopy bed | in a cottage | in a barracks | wherever there's a fire
+Q Your prized possession? | a signet ring | a herbal book | a sword | an old lute
+Q Your people say? | "She governs well." | "She saved me." | "She guarded us." | "She sang our story."
+Q Your enemies? | rival nobles | illness | invaders | critics
+Q Your allies? | councillors | villagers | soldiers | travellers
+Q Your approach? | strategy | care | duty | performance
+Q Your style? | regal | simple | sturdy | colourful
+Q Your best day? | a peaceful year | a life saved | a battle won | a crowd moved
+Q Your talent? | leadership | listening | bravery | words
+Q Your hobbies? | hosting | gardening | training | composing
+Q Your habits? | reading petitions | collecting herbs | polishing armour | tuning strings
+Q Your passion? | justice | nature | honour | art
+Q Your biggest risk? | a bad decision | a wrong remedy | a lost battle | a bad joke
+Q Your gift to the realm? | stability | health | safety | joy
+Q Your travel? | procession | on foot | on horseback | wagon with a troupe
+Q Your coat of arms? | a crown | a flower | a shield | a lyre
+Q Your lesson from history? | think ahead | listen | stand firm | remember
+Q Your ideal ending? | a golden age | a thriving village | a hero's rest | a ballad that outlives me
+Q Your best season? | summer court | spring planting | autumn campaign | winter tales
+Q Your temperament? | measured | gentle | resolute | lively
+Q Final: you'd be remembered as… | wise | kind | brave | unforgettable
+Q Another: your realm needs you to be… | a leader | a healer | a defender | a voice
+Q The tale told of you? | she led us through | she walked ahead | she healed us | she kept us safe

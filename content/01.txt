@@ -1,0 +1,51 @@
+title: What is your feminine archetype?
+category: Identity & Archetypes
+mode: type
+@ muse | The Muse | You notice what others walk past: the light on a wall, a pause in a sentence. People leave a conversation with you a little more inspired than they arrived. | Your gift is attention. You turn small moments into meaning, and others borrow your eyes. Your shadow is waiting to feel ready before you create; start imperfect. In love you need someone who sees what you see.
+@ queen | The Queen | You hold a room without raising your voice. Standards are not a burden for you, they are a form of care, and people instinctively organise themselves around your clarity. | Your strength is leadership and discernment. You protect what matters and decide fast. Your shadow is control: not everything needs your hand. In love you need an equal who can also be soft with you.
+@ dreamer | The Dreamer | You live one step ahead of the present, building whole worlds from a song or a street at dusk. Your imagination is not an escape, it is how you find what is next. | Your gift is vision. You make the impossible feel close. Your shadow is staying in the idea instead of the first step; shrink the first step until it is easy. In love you need patience and a little poetry.
+@ enchantress | The Enchantress | You are magnetic without trying. People remember how you made them feel long after the details fade, and you know exactly when to speak and when to let silence do the work. | Your gift is presence and intuition about people. Your shadow is keeping a little too much mystery, even from those who have earned it. In love you need someone who is not intimidated by your depth.
+@ sage | The Sage | You listen first and speak last. Your calm is earned, and the people around you borrow it when their own world is loud. You would rather understand than win. | Your gift is perspective and steadiness. Your shadow is over-thinking and holding back your own needs. In love you need someone who asks the second question and waits for the real answer.
+@ wild | The Wild One | Rules are suggestions. You choose the open road, the late night, the unplanned yes, and you remind everyone near you that life is allowed to be big. | Your gift is courage and energy. Your shadow is leaving before things get deep. In love you need freedom that is chosen, not forced, with someone who can keep up and stay.
+@ lover | The Lover | You feel everything fully. Your warmth is not a weakness, it is how you change the people near you, and you turn ordinary evenings into something they remember. | Your gift is devotion and emotional generosity. Your shadow is giving until you are empty. In love you need someone who gives back without being asked.
+@ mystic | The Mystic | You sense what is under the surface. Silence does not scare you, it speaks to you, and you trust a feeling long before you can explain it. | Your gift is depth and intuition. Your shadow is withdrawing when the world feels loud. In love you need space, sincerity and someone who does not rush your answers.
+Q Your ideal Saturday morning? | Wandering a museum alone::muse | A brunch planned to the minute::queen | Still in bed, daydreaming::dreamer | An impulsive drive somewhere new::wild
+Q You walk into a party. You… | find the one fascinating person::enchantress | scan the room, then settle into a corner::sage | hug everyone you know::lover | watch quietly, then slip out::mystic
+Q Pick a material. | Silk::enchantress | Linen::sage | Velvet::queen | Raw stone::mystic
+Q A friend is upset. You… | hold her and say nothing::lover | build a plan to fix it::queen | tell a story that reframes it::muse | take her out, right now::wild
+Q Which sky do you prefer? | Golden hour::muse | A storm rolling in::wild | A night full of stars::mystic | A pastel sunrise::dreamer
+Q Your quiet superpower? | Seeing patterns::sage | Setting the bar::queen | Making people feel seen::lover | Ideas out of nowhere::dreamer
+Q A perfect evening? | Candlelight and a long conversation::enchantress | Live music, loud and sweaty::wild | A book and the rain::mystic | Dinner with the people I love::lover
+Q What do you collect? | Quotes and images::muse | Experiences::wild | Rituals::mystic | Beautiful objects::queen
+Q Someone cancels plans. You feel… | relieved, a little::mystic | disappointed, but you adapt::sage | curious about what else could happen::wild | hurt, if I'm honest::lover
+Q Your phone's camera roll is mostly… | details nobody else noticed::muse | friends and faces::lover | places I want to live in::dreamer | well-framed selfies and outfits::enchantress
+Q What do people ask you for? | advice::sage | taste::queen | reassurance::lover | an idea::muse
+Q A rule you secretly love to break? | Being on time::wild | Leaving things unsaid::enchantress | Staying realistic::dreamer | Being agreeable::queen
+Q Pick a flower. | Peony::lover | Black rose::mystic | Wild poppy::wild | White lily::sage
+Q You get a free week. You… | write, paint, or make something::muse | plan a trip with no plan::wild | rest and recalibrate::sage | host a dinner::lover
+Q Which sentence is most you? | "I'll handle it."::queen | "Let me think about it."::sage | "What if…?"::dreamer | "I felt it before I knew it."::mystic
+Q Your friends would say you are… | impossible to forget::enchantress | impossible to rush::mystic | impossible to bore::wild | impossible not to love::lover
+Q A compliment you remember? | "You have such taste."::queen | "You made me feel safe."::sage | "You are so original."::muse | "I can't stop looking at you."::enchantress
+Q Which season? | Autumn::muse | Spring::dreamer | Winter::mystic | Summer::wild
+Q You walk into a bookshop. You go straight to… | poetry::muse | biography::queen | fantasy::dreamer | philosophy::sage
+Q Your relationship with the past? | I keep every letter::lover | I learn and move on::sage | I rewrite it as a story::dreamer | I rarely look back::wild
+Q What do you wear when you want to feel powerful? | A tailored blazer::queen | Something unforgettable::enchantress | Whatever I want, loudly::wild | Soft layers that feel like me::mystic
+Q An argument begins. You… | stay calm and precise::queen | go quiet and withdraw::mystic | say what you feel, fully::lover | find the humour::wild
+Q What would you rather be known for? | Beauty::enchantress | Wisdom::sage | Courage::wild | Kindness::lover
+Q A rainy afternoon, you are… | writing in a notebook::muse | in a café watching people::sage | lighting a candle, music on::mystic | texting someone I miss::lover
+Q You are drawn to… | old cinemas::muse | grand hotels::queen | secret gardens::dreamer | the sea at night::mystic
+Q Your best trait? | Depth::mystic | Loyalty::lover | Taste::muse | Presence::enchantress
+Q A decision is hard. You… | trust my gut::mystic | write pros and cons::sage | ask the people I love::lover | pick the bold option::wild
+Q What do you want more of? | Beauty::muse | Adventure::wild | Peace::sage | Magic::dreamer
+Q Your home feels like… | a gallery::muse | a palace::queen | a nest::lover | a ritual space::mystic
+Q You are at your best when… | I am creating::muse | I am in charge::queen | I am free::wild | I am cared for and caring::lover
+Q When someone looks at you for a moment too long, you… | hold the gaze::enchantress | look away, smiling::dreamer | wonder what they see::mystic | already know the answer::queen
+Q Pick a sentence for your life. | "Make it beautiful."::muse | "Make it count."::queen | "Make it magic."::dreamer | "Make it yours."::wild
+Q Your idea of luxury? | Time::sage | Presence of someone::lover | Silence::mystic | Perfect details::queen
+Q What do you give the world? | inspiration::muse | direction::queen | wonder::dreamer | warmth::lover
+Q Friends say you are a mystery because… | I reveal slowly::enchantress | I rarely explain::mystic | I change my mind boldly::wild | I observe more than I say::sage
+Q The most you thing on this list: | a vintage perfume::enchantress | a worn notebook::muse | an unmade bed and open window::dreamer | a calm, ordered desk::sage
+Q Last one: how do you want to feel tomorrow? | inspired::muse | in control::queen | enchanted::dreamer | alive::wild
+Q A gift you would love to receive? | a handwritten letter::lover | a first edition book::muse | a one-way ticket::wild | a perfect candle and a quiet night::mystic
+Q People would describe your voice as… | warm::lover | measured::sage | magnetic::enchantress | dreamy::dreamer
+Q You are most proud of… | what I have built::queen | what I have felt::lover | what I have made::muse | what I have survived::sage

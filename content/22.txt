@@ -1,0 +1,47 @@
+title: Would you make a good detective?
+category: Mind & Personality
+mode: tier
+@ 0 | Curious Witness | You have good instincts and a keen interest in people, but you rely more on feeling than on method. Sharpen your observation and you could surprise yourself. | Practise noticing five details in every new room, then check what you missed.
+@ 35 | Junior Investigator | You notice more than most and ask good questions. With more patience for details and evidence, you would solve real cases. | Keep a small notebook of observations; patterns appear when you write them down.
+@ 65 | Senior Detective | Observant, logical and calm, you collect facts and test theories before you commit. Colleagues would trust your read. | Keep your instincts, and always seek the evidence that could prove you wrong.
+@ 85 | Master Sleuth | You combine sharp observation, cool reasoning and empathy for people's motives. You would find the clue everyone walked past. | Use your talent kindly: the best detectives understand people, not only puzzles.
+Q You enter a new room. You… | look at the people | notice the layout | notice objects | notice the exits, objects and who looks nervous
+Q Someone tells a story. You… | enjoy it | feel the mood | spot a detail that doesn't fit | spot inconsistencies and ask a question later
+Q A friend lies about being late. You… | don't notice | sense something | check the timeline | check the timeline and the reason
+Q A puzzle appears. You… | skip it | try a bit | work it methodically | work it methodically and test alternatives
+Q You remember faces… | rarely | sometimes | usually | almost always
+Q Your attention to details? | low | average | high | very high
+Q A mystery novel. You guess the culprit… | never | sometimes | often | before the midpoint
+Q An odd noise at night. You… | ignore | feel uneasy | check calmly | check, listen, and think about the source
+Q When you find a clue, you… | forget | mention it | write it down | write it down and cross-check
+Q A stranger's body language says… | nothing to me | something is off | their mood | their intent and discomfort
+Q Gut feelings? | I ignore them | I follow them | I check them | I check them against evidence
+Q Alibis. You… | trust | feel suspicious | verify | verify and look for gaps
+Q You can stay calm in tense situations? | no | sometimes | usually | reliably
+Q Your memory for conversations? | poor | fair | good | excellent
+Q A friend asks you to find her lost keys. You… | wander | retrace some steps | retrace methodically | retrace and ask the right questions
+Q You love puzzles and escape rooms? | not really | sometimes | yes | very much
+Q People trust you with secrets? | rarely | sometimes | often | always
+Q Your handwriting analysis skills? | none | some | decent | I notice
+Q You like to challenge assumptions? | no | sometimes | often | always
+Q You read people's motives? | rarely | sometimes | often | accurately
+Q A scene on TV. You notice… | the story | the acting | the set | the continuity errors
+Q A group argument. You… | take sides | stay out | watch | map who's lying to whom
+Q A suspicious text arrives. You… | reply | ignore | check | check the sender, tone and timing
+Q You doubt your first theory? | never | rarely | sometimes | routinely
+Q Patience for long tasks? | low | medium | good | high
+Q Your note-taking? | none | scattered | organised | meticulous
+Q Fear? | stops me | affects me | I manage it | it sharpens me
+Q You're drawn to… | gossip | stories | questions | evidence
+Q Evidence versus feelings? | feelings | both unclear | evidence | evidence then feelings
+Q Spotting differences in two photos? | slow | okay | fast | very fast
+Q A routine changes. You… | miss it | notice later | notice quickly | notice immediately and ask why
+Q Deception detection? | low | medium | high | very high
+Q Your approach to a big problem? | panic | ask others | split it up | map, rank, test
+Q You ask "why" and "how"? | rarely | sometimes | often | constantly
+Q Your intuition about people? | uncertain | moderate | good | very good
+Q Your ability to keep a secret? | fair | good | very good | excellent
+Q A cold case. You'd… | skip | read | investigate | find new angles
+Q You notice small changes in friends? | rarely | sometimes | often | always
+Q Under pressure, your reasoning? | collapses | wobbles | holds | sharpens
+Q Final: you'd say your superpower is… | enthusiasm | warmth | focus | observation and logic

@@ -1,0 +1,47 @@
+title: What role would you play in a zombie apocalypse?
+category: Just for fun
+mode: type
+@ leader | The Leader | You keep your head, make the call and gather the group. People follow you because you are calm and clear, even when everything is falling apart. | In the apocalypse you run the camp, keep morale high and make the hard decisions.
+@ scout | The Scout | Fast, quiet and observant, you handle recon, find routes and spot danger first. You trust your instincts and move light. | In the apocalypse you map the safe roads and warn the group in time.
+@ medic | The Medic | You keep everyone alive and calm. You collect supplies, remember symptoms and treat injuries with a steady hand. | In the apocalypse you run the infirmary and the group's hope.
+@ engineer | The Engineer | You fix, build and improvise. Radio, water filters, barricades: if it can be made from scraps, you will make it. | In the apocalypse you keep the lights on and the walls up.
+Q The alarm sounds. You… | gather everyone | check the exits | check on the hurt | check the tools
+Q Your pack contains… | a map and a whistle | binoculars and a knife | bandages | duct tape and wire
+Q Your skill? | decision-making | speed | first aid | repair
+Q Your group? | I lead | I scout ahead | I take care of people | I build the base
+Q Your weapon? | a clear plan | a light bike | a first-aid kit | a wrench
+Q A rough night? | I keep spirits up | I keep watch | I tend the wounded | I fix the fence
+Q Your personality? | commanding | alert | caring | inventive
+Q Your best trait? | calm | agility | compassion | ingenuity
+Q Who would you pick first? | a strong team | a fast runner | a healer | a mechanic
+Q Your biggest worry? | losing the group | being cornered | running out of supplies | tools failing
+Q Your plan? | a safe place | a safe route | a safe camp | a secure home
+Q A scarce resource? | trust | information | medicine | power
+Q Your shoes? | sturdy boots | trainers | comfortable clogs | work boots
+Q Your music? | an anthem | none, I'm listening | a lullaby | a radio playing
+Q Your schedule? | roll call | patrol | rounds | maintenance
+Q Your food? | shared | rations | warm soup | hacked stove
+Q Your fear? | hard choices | being slow | losing someone | tools breaking
+Q Your friends call you? | captain | ghost | angel | genius
+Q Your signal? | whistle | hand signal | a calming word | a clap
+Q Your vehicle? | a van | a bike | an ambulance | a rebuilt truck
+Q Your hideout? | a fortress | a rooftop | a clinic | a workshop
+Q Your decision style? | quick | cautious | caring | practical
+Q Under stress, you… | take charge | go silent and observe | check in | build
+Q You carry… | responsibility | a map | a kit | a toolbox
+Q Your strength? | morale | stealth | empathy | craft
+Q Your weakness? | doing it all | going alone | giving too much | working through meals
+Q Your night watch? | I'm in charge | I take first shift | I sit with the sick | I fix things
+Q You'd teach others… | strategy | tracking | CPR | repair
+Q Your emergency plan? | rally | scout | stabilise | secure
+Q Your survival rule? | stay together | stay moving | stay calm | stay equipped
+Q A trap? | unity | cleverness | kindness | design
+Q Your meetings? | town halls | briefings | check-ins | workshops
+Q A rival group arrives. You… | negotiate | observe | offer aid | repair their radio
+Q Your best moment? | when the group stays together | when I find the route | when I save someone | when the engine starts
+Q Your inner voice? | "We're okay." | "Move quietly." | "Breathe." | "I can fix that."
+Q Your legacy? | a community | a map | lives saved | a reliable base
+Q Final: you survive because… | people trust me | I'm quick | I care | I build
+Q Another: day one, you… | take roll | pack light | stock supplies | find tools
+Q Your zombie-proof habit? | holding briefings | traveling light | stockpiling supplies | collecting spare parts
+Q You stay up on night watch to… | count heads | scan the horizon | check on everyone | tinker

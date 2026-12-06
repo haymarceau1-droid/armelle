@@ -1,26 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quiz — Aurelle</title>
+<title>Quiz — Aurelle</title><meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Inter:wght@400;500&family=Instrument+Serif&family=Pinyon+Script&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css"></head><body>
 <div class="quiz"><div style="display:flex;justify-content:space-between"><a class="serif" href="/">Aurelle</a><span class="mono" id="count"></span></div>
 <div class="bar"><i id="fill"></i></div><div id="stage"></div></div>
-<script type="module">
-import {quizzes,archetypes,questions01} from './data/quizzes.js';
-const id=new URLSearchParams(location.search).get('q')||'01';
-const quiz=quizzes.find(q=>q.id===id);const stage=document.getElementById('stage');
-if(!quiz||!quiz.ready){stage.innerHTML='<h1 class="serif">Coming soon</h1><a class="btn" href="/">Back to the collection</a>';}
-else{const score={};let i=0;
-const show=()=>{if(i>=questions01.length)return result();
-const [q,opts]=questions01[i];document.getElementById('count').textContent=`(${i+1}/${questions01.length})`;
-document.getElementById('fill').style.width=(i/questions01.length*100)+'%';
-stage.innerHTML=`<h1 class="serif">${q}</h1>`+opts.map(([t,k])=>`<button class="opt" data-k="${k}">${t}</button>`).join('');
-stage.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{score[b.dataset.k]=(score[b.dataset.k]||0)+1;i++;show()});};
-const result=()=>{document.getElementById('fill').style.width='100%';
-const top=Object.entries(score).sort((a,b)=>b[1]-a[1])[0][0];const a=archetypes.find(x=>x.key===top);
-// Paywall: only the 4-line description is readable; the rest is blurred.
-stage.innerHTML=`<p class="mono">(your archetype)</p><h1 class="serif blur">${a.name}</h1>
-<div class="frame">${a.line}</div><div class="blur"><p>Full profile — strengths, shadow side, love, work, your card.</p></div>
-<button class="btn" id="unlock">Unlock your full profile</button>`;
-document.getElementById('unlock').onclick=()=>alert('Stripe Checkout: to be wired (Cloudflare Worker).');};
-show();}
-</script></body></html>
+<script type="module" src="quiz.js"></script></body></html>

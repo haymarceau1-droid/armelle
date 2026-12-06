@@ -1,0 +1,47 @@
+title: What is your true psychological profile?
+category: Mind & Personality
+mode: type
+@ analyst | The Analyst | You think in systems and patterns. You value clarity, competence and truth, and you prefer a good reason to a good mood. | You are rational, independent and precise. Your growth edge is trusting feelings as data. For entertainment and reflection only.
+@ empath | The Empath | You live in feelings, yours and others'. You see what people need before they say it, and your inner life is rich and vivid. | You are intuitive and caring. Your growth edge is guarding your energy. For entertainment and reflection only.
+@ driver | The Driver | You move toward goals with energy. You decide quickly, take initiative and thrive on challenge, progress and results. | You are decisive and resilient. Your growth edge is slowing down enough to hear others. For entertainment and reflection only.
+@ explorer | The Explorer | Curious and flexible, you like novelty, variety and possibility. You learn by doing and get bored by routine. | You are adaptable and inventive. Your growth edge is finishing what you start. For entertainment and reflection only.
+Q A new problem arises. You… | break it into parts | consider who is affected | take action | try something new
+Q Your decision style? | logic | values and feelings | speed | experimentation
+Q You feel best when… | I understand | I connect | I achieve | I discover
+Q Your ideal job? | researcher | counsellor | director | creative traveller
+Q Your friends say you are… | thoughtful | caring | determined | adventurous
+Q Planning is… | essential | useful if people agree | a hurdle | optional
+Q You get energy from… | ideas | people's stories | goals | variety
+Q Under stress, you… | over-analyse | absorb feelings | push harder | escape
+Q Your desk? | systematic | personalised | functional | creative chaos
+Q You value… | accuracy | harmony | results | freedom
+Q Your reading? | non-fiction and science | memoirs and novels | biography and business | anything unusual
+Q A debate with a friend. You… | argue facts | hear feelings | win | enjoy the tangent
+Q Time alone? | thinking | feeling | planning | exploring
+Q What do you fear most? | being wrong | being disconnected | failing | being trapped
+Q You learn best by… | studying | listening | doing | experimenting
+Q A group project. You… | design the structure | check in with people | lead | bring new ideas
+Q A great day? | solved something | deep conversation | accomplished a lot | tried something new
+Q Your phone lock screen? | calm minimal | loved ones | goals | travel
+Q Your reaction to rules? | understand then follow | follow if fair | bend if needed | question
+Q A surprise appears. You… | assess | feel | act | explore
+Q What annoys you? | sloppy logic | coldness | indecision | rigidity
+Q Your ideal weekend? | a deep dive into a topic | people I love | a project finished | an unplanned trip
+Q You say… | "That's not logical." | "How do you feel?" | "Let's go." | "What if we tried…?"
+Q Your friend circle? | small and smart | close and caring | ambitious | diverse
+Q You are drawn to… | puzzles | people | challenges | places
+Q Your work style? | deep focus | collaborative | fast | flexible
+Q Your pace? | measured | responsive | fast | variable
+Q Your humour? | dry | warm | sharp | absurd
+Q Your biggest strength? | clarity | compassion | drive | curiosity
+Q Your weakness? | coldness | over-giving | impatience | inconsistency
+Q You avoid… | sentimentality | conflict | idleness | routine
+Q You get excited about… | theories | stories | wins | new things
+Q Feedback you give? | accurate | gentle | direct | encouraging
+Q Meetings are… | for decisions | for connection | too long | too structured
+Q Your approach to money? | planned | generous | invested | spontaneous
+Q You love people who are… | smart | kind | capable | fascinating
+Q A good life is… | understood | loved | accomplished | experienced
+Q Your gut says… | "Check the data." | "Check on them." | "Do it." | "Try it."
+Q Your inner voice? | analysing | feeling | pushing | wondering
+Q Final: you want people to see you as… | brilliant | caring | capable | original
