@@ -1,0 +1,46 @@
+title: Qui serais-tu dans un royaume médiéval ?
+category: Juste pour le fun
+@ La Reine | Tu portes l'autorité avec grâce. Les conseils s'inclinent devant ton jugement, et ton royaume prospère parce que tu penses en générations. | Dans ton royaume, tu règnes avec justice, tu protèges les arts et tu maintiens la paix.
+@ L'Herboriste | Des jardins, des teintures et une sagesse tranquille. On marche des lieues pour te voir parce que tu écoutes d'abord et tu soignes ensuite. | Dans ton royaume, tu soignes les malades et tu gardes vivant l'ancien savoir.
+@ La Chevalière | Courageuse, loyale et disciplinée, tu défends ce qui est juste et tu galopes vers le danger quand les autres se cachent. | Dans ton royaume, tu protèges les faibles et tu tiens parole.
+@ La Barde de la cour | Tu transformes les événements en chansons et les rumeurs en légendes. Chaque cour a besoin de ton esprit, et chaque taverne de ta voix. | Dans ton royaume, tu portes les histoires, tu fais pencher l'opinion et tu gardes le moral de tous.
+Q Ta place dans le royaume ? | la salle du trône | un jardin | le champ de bataille | la grande salle
+Q Ton talent ? | le jugement | la guérison | le courage | le récit
+Q Ta tenue ? | velours et couronne | lin et tablier | une armure | un pourpoint brodé
+Q Ton compagnon ? | un conseiller | un chat | un cheval | un luth
+S Je pense en générations, pas en saisons.
+Q Ta journée commence par… | le conseil | les herbes | l'entraînement | un nouveau couplet
+Q Un conflit éclate. Tu… | décrètes | arbitres | défends | en fais une ballade
+Q Ton festin ? | un banquet royal | un souper des moissons | un ragoût de campement | une nuit à la taverne
+Q Ta fierté ? | le royaume | mes patients | mon serment | mes chansons
+S J'écoute d'abord et je soigne ensuite.
+Q Ta pièce du château ? | les appartements privés | l'apothicairerie | l'armurerie | la grande salle
+Q Ta peur ? | perdre la couronne | perdre un patient | perdre mon honneur | tomber dans l'oubli
+Q Ta fleur ? | la rose | la lavande | le chardon | le coquelicot sauvage
+Q Tes amis t'appellent… | majesté | la sage | dame chevalière | la voix
+S Je tiens parole, quoi qu'il en coûte.
+Q Ta quête ? | unir le royaume | guérir la peste | défendre la frontière | écrire la légende
+Q Ton arme ? | l'influence | le savoir | l'épée | l'esprit
+Q Ton sommeil ? | dans un lit à baldaquin | dans une chaumière | dans une caserne | là où il y a un feu
+Q Ton bien le plus précieux ? | une chevalière | un herbier | une épée | un vieux luth
+S Je transforme les rumeurs en légendes.
+Q Tes ennemis ? | les nobles rivaux | la maladie | les envahisseurs | les critiques
+Q Tes alliés ? | les conseillers | les villageois | les soldats | les voyageurs
+Q Ton approche ? | la stratégie | le soin | le devoir | le spectacle
+Q Ton style ? | royal | simple | robuste | coloré
+S L'autorité me semble naturelle.
+Q Ton don ? | le commandement | l'écoute | la bravoure | les mots
+I Choisis ta place dans le royaume. | la salle du trône | le jardin des simples | le champ au coucher du soleil | la salle du banquet
+Q Tes habitudes ? | lire les requêtes | cueillir des herbes | polir l'armure | accorder les cordes
+Q Ta passion ? | la justice | la nature | l'honneur | l'art
+S Les plantes et les remèdes anciens me fascinent.
+Q Ton cadeau au royaume ? | la stabilité | la santé | la sécurité | la joie
+Q Tes voyages ? | en cortège | à pied | à cheval | en roulotte avec une troupe
+Q Tes armoiries ? | une couronne | une fleur | un bouclier | une lyre
+Q Ta leçon de l'histoire ? | voir loin | écouter | tenir bon | se souvenir
+S Je galope vers le danger quand les autres se cachent.
+Q Ta meilleure saison ? | la cour d'été | les semailles du printemps | la campagne d'automne | les contes d'hiver
+Q Ton tempérament ? | mesuré | doux | résolu | vif
+S Chaque cour a besoin de mon esprit.
+Q Encore une : ton royaume a besoin que tu sois… | une cheffe | une guérisseuse | une protectrice | une voix
+Q Le conte qu'on raconte sur toi ? | elle nous a guidés | elle marchait devant | elle nous a soignés | elle nous a protégés

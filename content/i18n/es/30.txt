@@ -1,0 +1,46 @@
+title: ¿Quién serías en un reino medieval?
+category: Solo por diversión
+@ La Reina | Llevas la autoridad con elegancia. Los consejos se inclinan ante tu juicio, y tu reino prospera porque piensas en generaciones. | En tu reino gobiernas con justicia, proteges las artes y mantienes la paz.
+@ La Herbolaria | Jardines, tinturas y sabiduría tranquila. La gente camina leguas para verte porque primero escuchas y después curas. | En tu reino cuidas a los enfermos y mantienes vivo el saber antiguo.
+@ La Caballera | Valiente, leal y disciplinada, defiendes lo justo y cabalgas hacia el peligro cuando otros se esconden. | En tu reino proteges a los débiles y cumples tu palabra.
+@ La Juglaresa de la Corte | Conviertes los sucesos en canciones y los rumores en leyendas. Toda corte necesita tu ingenio, y toda taberna tu voz. | En tu reino llevas las historias, inclinas la opinión y mantienes alto el ánimo.
+Q ¿Tu lugar en el reino? | el salón del trono | un jardín | el campo de batalla | el gran salón
+Q ¿Tu habilidad? | el juicio | la sanación | el valor | contar historias
+Q ¿Tu atuendo? | terciopelo y corona | lino y delantal | armadura | jubón bordado
+Q ¿Tu compañía? | un consejero | un gato | un caballo | un laúd
+S Pienso en generaciones, no en temporadas.
+Q Tu día empieza con… | el consejo | las hierbas | el entrenamiento | un verso nuevo
+Q Surge un conflicto. Tú… | decreto | medio | defiendo | le compongo una balada
+Q ¿Tu banquete? | un banquete real | una cena de cosecha | un guiso de campamento | una noche en la taberna
+Q ¿Tu orgullo? | el reino | mis pacientes | mi juramento | mis canciones
+S Primero escucho y después curo.
+Q ¿Tu estancia del castillo? | los aposentos privados | la botica | la armería | el gran salón
+Q ¿Tu miedo? | perder la corona | perder a un paciente | perder el honor | caer en el olvido
+Q ¿Tu flor? | la rosa | la lavanda | el cardo | la amapola silvestre
+Q Tus amigos te llaman… | majestad | la sabia | dama caballera | la voz
+S Cumplo mi palabra, cueste lo que cueste.
+Q ¿Tu misión? | unir el reino | curar la peste | defender la frontera | escribir la leyenda
+Q ¿Tu arma? | la influencia | el conocimiento | la espada | el ingenio
+Q ¿Dónde duermes? | en una cama con dosel | en una cabaña | en un cuartel | donde haya un fuego
+Q ¿Tu posesión más preciada? | un anillo de sello | un herbario | una espada | un laúd antiguo
+S Convierto los rumores en leyendas.
+Q ¿Tus enemigos? | nobles rivales | la enfermedad | los invasores | los críticos
+Q ¿Tus aliados? | los consejeros | los aldeanos | los soldados | los viajeros
+Q ¿Tu enfoque? | la estrategia | el cuidado | el deber | el espectáculo
+Q ¿Tu estilo? | regio | sencillo | robusto | colorido
+S La autoridad me resulta natural.
+Q ¿Tu talento? | el liderazgo | la escucha | la valentía | las palabras
+I Elige tu lugar en el reino. | el salón del trono | el huerto de hierbas | el campo al atardecer | el salón del banquete
+Q ¿Tus hábitos? | leer peticiones | recoger hierbas | pulir la armadura | afinar cuerdas
+Q ¿Tu pasión? | la justicia | la naturaleza | el honor | el arte
+S Las plantas y los remedios antiguos me fascinan.
+Q ¿Tu regalo al reino? | estabilidad | salud | seguridad | alegría
+Q ¿Cómo viajas? | en comitiva | a pie | a caballo | en carreta con una compañía
+Q ¿Tu escudo de armas? | una corona | una flor | un escudo | una lira
+Q ¿Tu lección de la historia? | pensar a lo lejos | escuchar | mantenerse firme | recordar
+S Cabalgo hacia el peligro cuando otros se esconden.
+Q ¿Tu mejor estación? | la corte de verano | la siembra de primavera | la campaña de otoño | los cuentos de invierno
+Q ¿Tu temperamento? | mesurado | dulce | resuelto | vivaz
+S Toda corte necesita mi ingenio.
+Q Otra: tu reino necesita que seas… | una líder | una sanadora | una defensora | una voz
+Q ¿La historia que cuentan de ti? | nos guió | caminaba delante | nos curó | nos protegió

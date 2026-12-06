@@ -1,0 +1,46 @@
+title: Quel rôle aurais-tu dans une apocalypse zombie ?
+category: Juste pour le fun
+@ La Cheffe | Tu gardes la tête froide, tu prends la décision et tu rassembles le groupe. On te suit parce que tu es calme et claire, même quand tout s'effondre. | Pendant l'apocalypse, tu diriges le camp, tu gardes le moral au plus haut et tu prends les décisions difficiles.
+@ L'Éclaireuse | Rapide, silencieuse et observatrice, tu t'occupes des repérages, tu trouves les itinéraires et tu repères le danger en premier. Tu fais confiance à ton instinct et tu voyages léger. | Pendant l'apocalypse, tu cartographies les routes sûres et tu préviens le groupe à temps.
+@ La Médecin | Tu gardes tout le monde en vie et au calme. Tu rassembles les fournitures, tu retiens les symptômes et tu soignes les blessures d'une main sûre. | Pendant l'apocalypse, tu tiens l'infirmerie et l'espoir du groupe.
+@ L'Ingénieure | Tu répares, tu construis et tu improvises. Radio, filtres à eau, barricades : si ça peut se faire avec des bouts de ferraille, tu le feras. | Pendant l'apocalypse, tu gardes la lumière allumée et les murs debout.
+Q L'alarme retentit. Tu… | rassembles tout le monde | vérifies les sorties | t'occupes des blessés | vérifies les outils
+Q Ton sac contient… | une carte et un sifflet | des jumelles et un couteau | des bandages | du gros scotch et du fil de fer
+Q Ta compétence ? | prendre des décisions | la vitesse | les premiers secours | la réparation
+Q Ton groupe ? | je le mène | je pars en éclaireuse | je prends soin des gens | je construis la base
+S En crise, je prends naturellement les choses en main.
+Q Une nuit difficile ? | je garde le moral de tous | je monte la garde | je soigne les blessés | je répare la clôture
+Q Ta personnalité ? | autoritaire | vigilante | bienveillante | inventive
+Q Ta meilleure qualité ? | le calme | l'agilité | la compassion | l'ingéniosité
+Q Qui choisirais-tu en premier ? | une équipe solide | une coureuse rapide | une soignante | une mécanicienne
+S Je me déplace vite et sans bruit.
+Q Ton plan ? | un lieu sûr | un itinéraire sûr | un camp sûr | un abri sécurisé
+Q Une ressource rare ? | la confiance | l'information | les médicaments | l'électricité
+Q Tes chaussures ? | des bottes robustes | des baskets | des sabots confortables | des chaussures de chantier
+Q Ta musique ? | un hymne | aucune, j'écoute | une berceuse | une radio allumée
+S Je reste calme face au sang et à la panique.
+Q Ta nourriture ? | partagée | rationnée | une soupe chaude | sur un réchaud bricolé
+Q Ta peur ? | les choix difficiles | être trop lente | perdre quelqu'un | que les outils lâchent
+Q Tes amies t'appellent ? | capitaine | fantôme | ange | génie
+Q Ton signal ? | un sifflet | un signe de la main | un mot apaisant | un claquement de mains
+S Je peux réparer presque n'importe quoi avec les bons outils.
+Q Ta cachette ? | une forteresse | un toit | une clinique | un atelier
+Q Ta façon de décider ? | rapide | prudente | bienveillante | pratique
+Q Sous stress, tu… | prends la direction | te tais et observes | prends des nouvelles | construis
+Q Tu portes… | la responsabilité | une carte | une trousse | une caisse à outils
+S Les gens me suivent sans qu'on le leur demande.
+Q Ta faiblesse ? | tout faire moi-même | partir seule | trop donner | sauter les repas pour travailler
+Q Ta garde de nuit ? | je commande | je prends le premier tour | je veille les malades | je répare des trucs
+Q Tu apprendrais aux autres… | la stratégie | le pistage | les gestes qui sauvent | la réparation
+Q Ton plan d'urgence ? | rassembler | repérer | stabiliser | sécuriser
+S Je repère le danger avant les autres.
+Q Un piège ? | l'union | la ruse | la gentillesse | la conception
+Q Tes réunions ? | des assemblées | des briefings | des points d'étape | des ateliers
+Q Un groupe rival arrive. Tu… | négocies | observes | proposes ton aide | répares leur radio
+Q Ton meilleur moment ? | quand le groupe reste uni | quand je trouve la route | quand je sauve quelqu'un | quand le moteur démarre
+S Je prends des nouvelles de tout le monde avant de penser à moi.
+Q Ton héritage ? | une communauté | une carte | des vies sauvées | une base fiable
+Q Pour finir : tu survis parce que… | on me fait confiance | je suis rapide | je prends soin des autres | je construis
+S J'adore improviser une solution avec des bouts de rien.
+Q Ton habitude anti-zombies ? | faire des briefings | voyager léger | faire des réserves | collectionner les pièces détachées
+Q Tu restes éveillée pendant la garde pour… | compter les présents | scruter l'horizon | veiller sur chacun | bricoler

@@ -1,0 +1,46 @@
+title: Quel genre d'entrepreneuse serais-tu ?
+category: Art de vivre & Avenir
+@ La Bâtisseuse de marque | Tu crées des choses que les gens adorent regarder et vivre au quotidien. Le goût, l'histoire et la cohérence sont ton atout, et ta marque serait reconnaissable entre mille. | Ton chemin : le produit, le design et le storytelling. Commence avec un produit phare et un tout petit public fidèle.
+@ La Créatrice solo | Tu travailles le mieux en liberté, avec une équipe d'une seule personne. Tu enseignes, crées ou conseilles, et tu tires tes revenus de ton savoir-faire et de ta voix. | Ton chemin : une niche, une newsletter et une offre premium. Systématise pour que ta liberté grandisse.
+@ La Fondatrice de communauté | Tu rassembles les gens. Événements, adhésions, collectifs : tu crées des lieux où les autres se sentent à leur place et grandissent ensemble. | Ton chemin : une communauté avec une promesse claire. Commence en local et garde-la intime.
+@ L'Innovatrice tech | Tu repères les inefficacités et tu veux les corriger avec des systèmes et des outils. Tu aimes les expériences, les données et construire quelque chose qui passe à l'échelle. | Ton chemin : un produit minimal, des tests rapides et de vrais utilisateurs. Lance petit, apprends vite.
+Q Ton idée commence par… | une émotion | un savoir-faire | un rassemblement | un problème
+Q Qu'est-ce qui t'enthousiasme ? | les beaux produits | l'indépendance | l'appartenance | résoudre
+Q Une première étape ? | un mood board | une page d'atterrissage | un événement | un prototype
+Q Ta force ? | le goût | l'expertise | le lien | les systèmes
+S Je pourrais construire toute une marque autour d'un seul beau produit.
+Q Ton équipe idéale ? | quelques créatifs | juste moi | des bénévoles et des membres | des ingénieurs
+Q Tes prix ? | haut de gamme | à la prestation | par abonnement | à grande échelle
+Q Ton marketing ? | le storytelling | le contenu | le bouche-à-oreille | porté par le produit
+Q Ta peur ? | être banale | l'épuisement | perdre l'ambiance | ne pas passer à l'échelle
+S Je veux vivre de mon savoir-faire, selon mes propres règles.
+Q Tu aimes… | l'esthétique | l'autonomie | les gens | l'efficacité
+Q Ton meilleur retour ? | « Tellement beau. » | « Tellement utile. » | « Tellement accueillant. » | « Tellement malin. »
+Q Tes outils ? | des applis de design | des notes et des agendas | des groupes de discussion | du code et des données
+Q Ton objectif ? | une marque iconique | la liberté financière | un cercle florissant | une plateforme qui passe à l'échelle
+S J'adore rassembler les gens autour d'une idée.
+Q Ta première cliente ? | une amoureuse du design | une étudiante | une voisine | une utilisatrice experte
+Q Ta devise ? | « Rends-le beau. » | « Rends-le mien. » | « Faisons-le ensemble. » | « Fais que ça marche. »
+Q Ton bureau ? | un atelier | la table de la cuisine | un café | un espace de coworking
+Q Ton habitude ? | collectionner l'inspiration | enseigner | présenter les gens les uns aux autres | tester des idées
+S L'inefficacité me donne envie de construire un meilleur outil.
+Q Ta plus grande inquiétude ? | la trésorerie | les clients | l'engagement | la concurrence
+Q Tu aimes les réunions… | créatives | courtes | conviviales | utiles
+Q Ce que tu vendrais ? | des objets | du savoir | des expériences | un logiciel
+Q Ta façon de fixer les prix ? | haute qualité, en quantité limitée | au projet | au mois | par paliers
+S Le goût est un avantage commercial.
+Q Ta présence en ligne ? | une galerie | une experte qui partage ses idées | une hôte de communauté | une bâtisseuse qui montre les coulisses
+Q Ta croissance ? | lente et précise | régulière | organique | exponentielle
+Q Tu serais fière… | d'une pièce signature | d'une activité florissante | d'une tribu fidèle | d'un produit utilisé par des milliers de personnes
+Q Ta première embauche ? | une designer | une assistante | une community manager | une développeuse
+S Une équipe d'une seule personne, ça me semble parfait.
+Q Ton contrat préféré ? | la licence | le forfait mensuel | l'adhésion | l'abonnement
+Q Ta voix publique ? | raffinée | chaleureuse | accueillante | factuelle
+Q Ton lancement ? | une édition limitée | une formation | un rassemblement | une bêta
+Q Ton inspiration ? | les maisons de luxe | les formatrices indépendantes | les collectifs locaux | les startups
+S Organiser des événements me donne de l'énergie.
+Q Ton rythme ? | réfléchi | régulier | convivial | rapide
+Q Tes valeurs ? | la beauté | la liberté | l'appartenance | l'efficacité
+S J'aime tester des idées avec de vraies données.
+Q Pour finir : ton entreprise est… | une marque | une activité | une communauté | un produit
+Q Encore une : ton atout ? | le goût | la voix | la chaleur | la vitesse
