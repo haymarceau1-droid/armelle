@@ -1,36 +1,83 @@
 // Quiz engine: modes "type" (archetype), "tier" (points per option position), "quiz" (first option correct).
 const $ = s => document.querySelector(s), stage = $('#stage');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const id = new URLSearchParams(location.search).get('q') || '01';
-const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
-const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const KEY = 'aurelle:' + id;
-const IMGS = ['muse','queen','dreamer','enchantress','sage','wild','lover','mystic'];
+const KEY = 'aurelle:' + id, TOTAL = 40;
+const IMGS = ['muse', 'queen', 'dreamer', 'enchantress', 'sage', 'wild', 'lover', 'mystic'];
 const imgFor = r => IMGS.includes(r.key) ? `assets/${r.key}.jpg` : null;
-let quiz, answers = [], i = 0;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const wait = ms => new Promise(r => setTimeout(r, reduce ? 0 : ms));
+const store = { get: () => { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { return null; } }, set: v => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} } };
+// stable option order per question, so "back" shows the same layout
+const seeded = (n, seed) => { const a = [...Array(n).keys()]; let s = seed * 9301 + 49297; for (let i = n - 1; i > 0; i--) { s = (s * 9301 + 49297) % 233280; const j = Math.floor(s / 233280 * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+let quiz, answers = [], i = 0, busy = false, seed;
+
+const toast = msg => { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('on'), 2200); };
+const progress = n => { $('#fill').style.transform = `scaleX(${n / TOTAL})`; $('#count').textContent = n < TOTAL ? `(${String(n + 1).padStart(2, '0')}/${TOTAL})` : ''; };
+async function swap(html) {
+  if (stage.children.length && !reduce) { stage.classList.add('out'); await wait(320); }
+  stage.classList.remove('out'); stage.innerHTML = html; scrollTo({ top: 0 });
+}
 
 async function main() {
-  try { quiz = await (await fetch(`data/quizzes/${id}.json`)).json(); } catch { quiz = null; }
-  if (!quiz) { stage.innerHTML = '<h1 class="serif">Coming soon</h1><a class="btn" href="/">Back to the collection</a>'; return; }
+  try { const r = await fetch(`data/quizzes/${id}.json`); quiz = r.ok ? await r.json() : null; } catch { quiz = null; }
+  if (!quiz) { await swap(`<p class="qlabel">(not found)</p><h1 class="qtext">This quiz is coming soon.</h1><div><a class="btn" href="/#collection"><span>Back to the collection</span></a></div>`); return; }
   document.title = `${quiz.title} — Aurelle`;
-  const saved = JSON.parse(localStorage.getItem(KEY) || 'null');
-  if (saved && saved.done) return result(saved.answers);
-  if (saved) { answers = saved.answers || []; i = answers.length; }
-  intro();
+  const saved = store.get();
+  seed = saved?.seed ?? (Math.random() * 1e6 | 0);
+  if (saved?.done) return result(saved.answers);
+  answers = saved?.answers || []; i = answers.length;
+  intro(i > 0);
 }
-function intro() {
-  if (i > 0) return ask();
-  stage.innerHTML = `<img class="quiz-intro-img" src="assets/hero-banquet.jpg" alt=""><p class="mono">(${esc(quiz.category.toLowerCase())})</p><h1 class="serif">${esc(quiz.title)}</h1>
-  <p class="mono" style="margin-bottom:32px">(40 questions · about ten minutes · no ads, no account)</p><button class="btn" id="go">Begin</button>`;
+
+async function intro(resuming) {
+  progress(0); $('#count').textContent = ''; $('#back').hidden = true;
+  await swap(`<div class="intro-img"><img src="assets/hero-banquet.jpg" alt=""></div>
+    <p class="qlabel">(${esc(quiz.category.toLowerCase())})</p>
+    <h1 class="qtext" style="font-size:clamp(34px,6vw,44px);margin-bottom:20px">${esc(quiz.title)}</h1>
+    <div class="intro-facts"><p><span class="mono">(40)</span>questions, one at a time</p><p><span class="mono">(10)</span>minutes, roughly</p><p><span class="mono">(00)</span>emails, sign-ups or ads</p></div>
+    <div><button class="btn" id="go"><span>${resuming ? 'Continue' : 'I’m ready'}</span><span class="arr">→</span></button></div>
+    ${resuming ? `<p class="resume">(you stopped at ${i}/40) · <button id="restart">start over</button></p>` : ''}
+    <p class="hint">(tip: answer with keys 1 to 4)</p>`);
   $('#go').onclick = ask;
+  $('#restart')?.addEventListener('click', () => { answers = []; i = 0; store.set({ answers, seed }); ask(); });
 }
-function ask() {
+
+async function ask() {
   if (i >= quiz.questions.length) return finish();
-  const q = quiz.questions[i];
-  $('#count').textContent = `(${i + 1}/40)`; $('#fill').style.width = (i / 40 * 100) + '%';
-  stage.innerHTML = `<h1 class="serif">${esc(q.q)}</h1>` + shuffle(q.o.map((o, p) => ({ ...o, p }))).map(o => `<button class="opt" data-p="${o.p}">${esc(o.t)}</button>`).join('');
-  stage.querySelectorAll('.opt').forEach(b => b.onclick = () => { answers.push(+b.dataset.p); localStorage.setItem(KEY, JSON.stringify({ answers })); i++; ask(); });
+  busy = false;
+  const q = quiz.questions[i], order = seeded(q.o.length, seed + i);
+  progress(i); $('#back').hidden = i === 0;
+  await swap(`<p class="qlabel">(question ${String(i + 1).padStart(2, '0')})</p><h1 class="qtext">${esc(q.q)}</h1>
+    <div class="opts" role="list">${order.map((p, n) => `<button class="opt" role="listitem" data-p="${p}"><span class="k">${n + 1}</span><span>${esc(q.o[p].t)}</span></button>`).join('')}</div>`);
+  stage.querySelectorAll('.opt').forEach(b => b.onclick = () => pick(b));
 }
-function finish() { localStorage.setItem(KEY, JSON.stringify({ answers, done: true })); result(answers); }
+async function pick(b) {
+  if (busy) return; busy = true;
+  b.classList.add('sel'); b.parentElement.classList.add('locked');
+  answers[i] = +b.dataset.p; answers.length = i + 1; store.set({ answers, seed });
+  $('#fill').style.transform = `scaleX(${(i + 1) / TOTAL})`;
+  await wait(420); i++; ask();
+}
+function back() { if (busy || i === 0 || i >= TOTAL) return; i--; answers.length = i; store.set({ answers, seed }); ask(); }
+$('#back').onclick = back;
+addEventListener('keydown', e => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const opts = [...stage.querySelectorAll('.opt')];
+  if (opts.length && /^[1-9]$/.test(e.key) && opts[+e.key - 1]) { e.preventDefault(); pick(opts[+e.key - 1]); }
+  else if (opts.length && e.key === 'Backspace') { e.preventDefault(); back(); }
+});
+
+async function finish() {
+  store.set({ answers, seed, done: true });
+  progress(TOTAL); $('#back').hidden = true;
+  await swap(`<div class="reading" style="display:grid;justify-items:center;gap:28px;text-align:center">
+    <svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M20 0c1.2 10.2 9.8 18.8 20 20-10.2 1.2-18.8 9.8-20 20C18.8 29.8 10.2 21.2 0 20 10.2 18.8 18.8 10.2 20 0z"/></svg>
+    <p class="lines-cycle" id="cyc">Reading your answers…</p><p class="qlabel">(forty answers, one portrait)</p></div>`);
+  const lines = ['Weighing every choice…', 'Finding your pattern…', 'Writing your portrait…'];
+  for (const l of lines) { await wait(800); const c = $('#cyc'); if (!c) break; c.style.opacity = 0; await wait(300); c.textContent = l; c.style.opacity = 1; }
+  await wait(600); result(answers);
+}
 
 function compute(ans) {
   if (quiz.mode === 'type') {
@@ -39,44 +86,57 @@ function compute(ans) {
     return { r: quiz.results.find(r => r.key === key), pct: null };
   }
   let pts = 0, max;
-  if (quiz.mode === 'quiz') { pts = ans.filter(p => p === 0).length; max = 40; }
+  if (quiz.mode === 'quiz') { pts = ans.filter(p => p === 0).length; max = TOTAL; }
   else { pts = ans.reduce((a, p) => a + p, 0); max = quiz.questions.reduce((a, q) => a + q.o.length - 1, 0); }
   const pct = Math.round(pts / max * 100);
-  const r = [...quiz.results].reverse().find(r => pct >= +r.key) || quiz.results[0];
-  return { r, pct };
+  return { r: [...quiz.results].reverse().find(r => pct >= +r.key) || quiz.results[0], pct };
 }
 async function isPaid() {
-  const t = localStorage.getItem('aurelle:token:' + id);
-  if (!t) return false;
+  const t = localStorage.getItem('aurelle:token:' + id); if (!t) return false;
   try { const x = await (await fetch(`/api/verify?quiz=${id}&token=${encodeURIComponent(t)}`)).json(); return !!x.paid; } catch { return false; }
 }
+const lockup = name => { const m = name.match(/^The (.+)$/); return m ? `THE<span class="script">${esc(m[1])}</span>` : esc(name).toUpperCase(); };
+
 async function result(ans) {
-  answers = ans; $('#fill').style.width = '100%'; $('#count').textContent = '';
+  answers = ans; progress(TOTAL); $('#back').hidden = true;
   const params = new URLSearchParams(location.search);
   if (params.get('paid') && params.get('session')) {
-    try { const x = await (await fetch(`/api/claim?quiz=${id}&session=${params.get('session')}`)).json(); if (x.token) localStorage.setItem('aurelle:token:' + id, x.token); } catch {}
+    try { const x = await (await fetch(`/api/claim?quiz=${id}&session=${encodeURIComponent(params.get('session'))}`)).json(); if (x.token) localStorage.setItem('aurelle:token:' + id, x.token); } catch {}
+    history.replaceState(null, '', `?q=${id}`);
   }
-  const { r, pct } = compute(ans), paid = await isPaid();
-  const score = pct != null ? `<p class="mono">(score: ${pct}%)</p>` : '';
-  if (paid) {
-    const im = imgFor(r);
-    stage.innerHTML = `${im ? `<img class="res-img" src="${im}" alt="">` : ''}<p class="mono">(your result)</p><h1 class="serif">${esc(r.name)}</h1>${score}<div class="frame">${esc(r.line)}</div><p style="margin-bottom:24px">${esc(r.full)}</p>
-    <canvas id="card" width="1080" height="1920" style="width:100%;max-width:360px;border:1px solid #EFEAD855"></canvas>
-    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px"><button class="btn" id="dl">Save card</button><button class="btn ghost" id="share">Share</button><button class="btn ghost" id="copy">Copy link</button></div>`;
-    const { drawCard } = await import('./card.js'); const c = $('#card'); await drawCard(c, { name: r.name, line: r.line, quiz: quiz.title, pct, img: im });
-    $('#dl').onclick = () => { const a = document.createElement('a'); a.download = 'aurelle-card.png'; a.href = c.toDataURL('image/png'); a.click(); };
-    $('#share').onclick = async () => { c.toBlob(async b => { const f = new File([b], 'aurelle-card.png', { type: 'image/png' }); if (navigator.canShare?.({ files: [f] })) navigator.share({ files: [f], text: 'find yours · aurelle.co' }); else $('#dl').click(); }); };
-    $('#copy').onclick = () => navigator.clipboard.writeText(location.origin + '/quiz.html?q=' + id);
-  } else {
+  const { r, pct } = compute(ans), paid = await isPaid(), im = imgFor(r);
+  const score = pct != null ? `<p class="qlabel" style="margin:10px 0 0">(score ${pct}%)</p>` : '';
+  if (!paid) {
     // Paywall: only the 4-line description is readable; everything else is blurred.
-    stage.innerHTML = `${imgFor(r) ? `<img class="res-img blur" src="${imgFor(r)}" alt="">` : ''}<p class="mono blur">(your result)</p><h1 class="serif blur" aria-hidden="true">Your archetype</h1><div class="frame">${esc(r.line)}</div>
-    <div class="blur" aria-hidden="true"><p>Full profile, strengths, shadow side and growth edge, written for you and kept private until unlocked.</p><p>Your shareable card is waiting here, ready to save and send.</p></div>
-    <p class="mono" style="margin:24px 0 12px">$3.99 · one-time · no subscription</p><button class="btn" id="unlock">Unlock with Apple Pay</button><p class="mono" id="err" style="margin-top:12px"></p>`;
+    await swap(`<div class="res-head">${im ? `<img class="res-img blur" src="${im}" alt="">` : ''}<p class="qlabel blur" aria-hidden="true">(your result)</p>
+      <h1 class="res-name blur" aria-hidden="true">THE<span class="script">Secret</span></h1></div>
+      <div class="frame">${esc(r.line)}</div>
+      <div class="full blur" aria-hidden="true">Your full portrait is written and waiting: strengths, shadow side, how you love, how you work, and the card made for you to keep and share.</div>
+      <div class="pay"><p class="qlabel" style="margin:0">(unlock your full result)</p><p class="price">$3.99</p><p class="mono s" style="color:#EFEAD899">(one-time · no subscription)</p>
+      <button class="btn" id="unlock"><span>Unlock with Apple Pay</span></button><p class="mono s" id="err" style="color:#EFEAD8aa"></p></div>
+      <button class="restart" id="restart">(retake the quiz)</button>`);
     $('#unlock').onclick = async () => {
-      $('#unlock').disabled = true;
+      const b = $('#unlock'); b.disabled = true; b.firstElementChild.textContent = 'Opening…';
       try { const x = await (await fetch('/api/checkout', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ quiz: id }) })).json(); if (x.url) location.href = x.url; else throw 0; }
-      catch { $('#err').textContent = '(payment is not available yet)'; $('#unlock').disabled = false; }
+      catch { $('#err').textContent = '(payment is not available yet)'; b.disabled = false; b.firstElementChild.textContent = 'Unlock with Apple Pay'; }
     };
+  } else {
+    await swap(`<div class="res-head unblur">${im ? `<img class="res-img" src="${im}" alt="">` : ''}<p class="qlabel">(your result)</p><h1 class="res-name">${lockup(r.name)}</h1>${score}</div>
+      <div class="frame">${esc(r.line)}</div><p class="full">${esc(r.full)}</p>
+      <p class="qlabel" style="text-align:center">(your card)</p>
+      <div class="card-wrap"><canvas id="card" width="1080" height="1920" aria-label="Your Aurelle result card"></canvas></div>
+      <div class="share"><button class="btn" id="dl"><span>Save</span></button><button class="btn ghost" id="share"><span>Share</span></button><button class="btn ghost" id="copy"><span>Copy link</span></button></div>
+      <p class="note" style="text-align:center">(for entertainment and self-reflection, not a psychological assessment)</p>
+      <div style="text-align:center"><a class="restart" href="/#collection">(take another quiz)</a></div>`);
+    const { drawCard } = await import('./card.js'); const c = $('#card');
+    await drawCard(c, { name: r.name, line: r.line, quiz: quiz.title, pct, img: im });
+    $('#dl').onclick = () => { const a = document.createElement('a'); a.download = `aurelle-${r.key}.png`; a.href = c.toDataURL('image/png'); a.click(); toast('(card saved)'); };
+    $('#share').onclick = () => c.toBlob(async b => {
+      const f = new File([b], `aurelle-${r.key}.png`, { type: 'image/png' });
+      if (navigator.canShare?.({ files: [f] })) { try { await navigator.share({ files: [f], text: 'find yours · aurelle.co' }); } catch {} } else $('#dl').click();
+    });
+    $('#copy').onclick = async () => { try { await navigator.clipboard.writeText(`${location.origin}/quiz.html?q=${id}`); toast('(link copied)'); } catch { toast('(copy failed)'); } };
   }
+  $('#restart')?.addEventListener('click', () => { answers = []; i = 0; store.set({ answers, seed }); ask(); });
 }
 main();

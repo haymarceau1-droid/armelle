@@ -1,0 +1,47 @@
+// Landing: content, reveals, header state, subtle hero parallax, category filters.
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+// archetypes
+const ARCH = [['muse', 'The Muse'], ['queen', 'The Queen'], ['dreamer', 'The Dreamer'], ['enchantress', 'The Enchantress'], ['sage', 'The Sage'], ['wild', 'The Wild One'], ['lover', 'The Lover'], ['mystic', 'The Mystic']];
+document.getElementById('arches').innerHTML = ARCH.map(([k, n], i) =>
+  `<a class="arch rv" style="--d:${(i % 4) * 0.08}s" href="quiz.html?q=01"><div class="arch-img"><img src="assets/${k}.jpg" alt="" loading="lazy" width="600" height="800"></div>
+   <div class="cap"><span class="mono">(0${i + 1})</span><span class="serif">${n}</span></div></a>`).join('');
+
+// collection
+const state = k => { try { return JSON.parse(localStorage.getItem('aurelle:' + k) || 'null'); } catch { return null; } };
+const idx = await (await fetch('data/index.json')).json();
+const cats = {}; idx.forEach(q => (cats[q.category] ??= []).push(q));
+const names = Object.keys(cats);
+document.getElementById('cats').innerHTML = names.map((c, ci) => `<div class="cat rv" data-cat="${ci}" style="--d:${(ci % 3) * 0.08}s">
+  <h3><span class="t">${esc(c)}</span><span class="mono">(${cats[c].length} quizzes)</span></h3>
+  <ul>${cats[c].map(q => { const s = state(q.id); const tag = s?.done ? '<span class="done">done</span>' : s?.answers?.length ? `<span class="done">${s.answers.length}/40</span>` : '';
+    return `<li><a class="q" href="quiz.html?q=${q.id}"><span class="mono">(${q.id})</span><span>${esc(q.title)}${tag}</span><span class="go">→</span></a></li>`; }).join('')}</ul></div>`).join('');
+const filters = document.getElementById('filters');
+filters.innerHTML = [`<button class="chip" aria-pressed="true" data-f="all">(all thirty)</button>`, ...names.map((c, i) => `<button class="chip" aria-pressed="false" data-f="${i}">${esc(c.toLowerCase())}</button>`)].join('');
+filters.addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  filters.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('.cat').forEach(el => {
+    const show = b.dataset.f === 'all' || el.dataset.cat === b.dataset.f;
+    el.classList.toggle('hide', !show);
+    if (show && !reduce) { el.classList.remove('in'); requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('in'))); }
+  });
+});
+
+// reveals
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+document.querySelectorAll('.rv, .lines').forEach(el => io.observe(el));
+requestAnimationFrame(() => document.getElementById('heroTitle').classList.add('in'));
+
+// header + hero parallax
+const head = document.getElementById('head'), bg = document.querySelector('.hero-bg');
+let ticking = false;
+const onScroll = () => {
+  const y = scrollY;
+  head.classList.toggle('solid', y > innerHeight * 0.82);
+  if (!reduce && bg && y < innerHeight * 1.2) bg.style.translate = `0 ${y * 0.18}px`;
+  ticking = false;
+};
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+onScroll();

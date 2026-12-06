@@ -1,28 +1,89 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aurelle — quiz house</title>
 <meta name="description" content="Forty questions, one at a time. Discover which archetype lives in you. No ads, no account.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Inter:wght@400;500&family=Instrument+Serif&family=Pinyon+Script&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css"><link rel="preload" as="image" href="assets/hero-banquet.jpg"><meta property="og:image" content="/assets/hero-banquet.jpg"></head><body>
-<header style="position:absolute;width:100%;color:var(--cream)"><a class="serif" href="/">Aurelle</a>
-<nav class="mono"><a href="#collection">(quizzes)</a><a href="#archetypes">(archetypes)</a><a href="#ritual">(ritual)</a></nav></header>
+<meta name="theme-color" content="#4E0B0E">
+<meta property="og:title" content="Aurelle — which archetype lives in you?">
+<meta property="og:image" content="/assets/hero-banquet.jpg"><link rel="preload" href="/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/hero-banquet.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-head" id="head">
+  <a class="logo" href="/" aria-label="Aurelle, home">Aurelle</a>
+  <nav class="mono"><a class="ul" href="#collection">(quizzes)</a><a class="ul" href="#archetypes">(archetypes)</a><a class="ul" href="faq.html">(faq)</a></nav>
+</header>
+
 <main>
-<div class="hero"><p class="mono">(40 questions · about ten minutes · one at a time)</p>
-<h1 class="serif">Which archetype<em>lives in you?</em></h1>
-<div><a class="btn" href="quiz.html?q=01">Start the quiz</a></div>
-<p class="mono">40 questions · about ten minutes · no ads, no account</p></div>
-<section id="about" class="about"><div><p class="mono">(about aurelle)</p><p style="max-width:640px;font-size:22px;margin-top:24px">Most personality quizzes are noise: pop-ups, ads, forty open tabs. Aurelle is the opposite. Forty questions, one at a time. At the end, an archetype that finally puts words on who you are, and a card so beautiful you will want to keep it and share it.</p><p class="script" style="font-size:48px;margin-top:24px;color:var(--ox)">know thyself</p></div><img src="assets/garden.jpg" alt="" class="about-img" loading="lazy" width="600" height="800"></section>
-<section id="archetypes"><p class="mono">(the eight archetypes)</p><h2 class="serif">Eight ways of being <span class="script" style="text-transform:none">a woman</span></h2><div class="arches" id="arches"></div></section>
-<section id="collection"><p class="mono">(the collection)</p><h2 class="serif">Thirty quizzes <span class="script" style="text-transform:none">pick yours</span></h2><p class="mono" style="margin-bottom:40px">(40 questions each · about ten minutes · no ads, no account)</p><div class="cats" id="cats"></div></section>
-<section id="ritual" class="ritual"><p class="mono">(the ritual)</p><h2 class="serif">Answer. Discover. Share.</h2><div class="steps">
-<div><p class="mono">i.</p><h3 class="serif">Answer</h3><p>Forty questions, one at a time. No right answers, only yours.</p></div>
-<div><p class="mono">ii.</p><h3 class="serif">Discover</h3><p>Your archetype, no email asked.</p></div>
-<div><p class="mono">iii.</p><h3 class="serif">Share</h3><p>An archetype card made to keep and to share with the women who will understand.</p></div></div></section>
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <p class="mono rv" style="--d:.2s">(the feminine archetype test)</p>
+    <h1 class="lines" id="heroTitle"><span><span>Which archetype</span></span><span><span class="script">lives in you?</span></span></h1>
+    <div class="hero-meta mono rv" style="--d:.5s">
+      <p>(40 questions)<br>about ten minutes,<br>one at a time</p>
+      <p>(your archetype card)<br>made to be kept,<br>made to be shared</p>
+    </div>
+    <div class="hero-cta rv" style="--d:.65s">
+      <a class="btn" href="quiz.html?q=01"><span>Start the quiz</span><span class="arr">→</span></a>
+      <span class="mono" style="color:#EFEAD8aa">no ads, no account</span>
+    </div>
+    <span class="scroll-cue mono" aria-hidden="true">scroll</span>
+  </section>
+
+  <section id="about" class="about">
+    <div>
+      <p class="mono eyebrow rv">(about aurelle)</p>
+      <div class="manifesto">
+        <p class="rv"><span>(01)</span>Most personality quizzes are noise: pop-ups, ads, forty open tabs.</p>
+        <p class="rv" style="--d:.08s"><span>(02)</span>Aurelle is the opposite. Forty questions, one at a time.</p>
+        <p class="rv" style="--d:.16s"><span>(03)</span>At the end, an archetype that finally puts words on who you are.</p>
+        <p class="rv" style="--d:.24s"><span>(04)</span>And a card so beautiful you will want to keep it, and share it.</p>
+      </div>
+      <p class="hand rv" style="--d:.3s">know thyself</p>
+    </div>
+    <div class="about-media rv"><div class="arch-img"><img src="assets/garden.jpg" alt="A garden at golden hour" loading="lazy" width="600" height="800"></div></div>
+  </section>
+
+  <section id="archetypes" style="padding-top:0">
+    <p class="mono eyebrow rv">(the eight archetypes)</p>
+    <h2 class="display lines"><span><span>Eight ways of being</span></span><span><span class="script">a woman</span></span></h2>
+    <div class="arches" id="arches"></div>
+  </section>
+
+  <section id="collection" style="background:var(--paper);padding-top:0">
+    <div class="collection-head">
+      <div>
+        <p class="mono eyebrow rv">(the collection)</p>
+        <h2 class="display lines"><span><span>Thirty quizzes</span></span><span><span class="script">pick yours</span></span></h2>
+      </div>
+      <p class="mono rv" style="color:var(--muted);max-width:280px">(40 questions each · about ten minutes · no ads, no account)</p>
+    </div>
+    <div class="filters rv" id="filters" role="group" aria-label="Filter by category"></div>
+    <div class="cats" id="cats"></div>
+  </section>
+
+  <section id="ritual" class="ritual">
+    <p class="mono eyebrow rv">(how it works)</p>
+    <h2 class="title rv">The ritual</h2>
+    <div class="steps">
+      <div class="step rv"><p class="num">i.</p><h3>Answer</h3><p>Forty questions, one at a time. No right answers, only yours.</p></div>
+      <div class="step rv" style="--d:.1s"><p class="num">ii.</p><h3>Discover</h3><p>A first glimpse of your archetype, with no email asked.</p></div>
+      <div class="step rv" style="--d:.2s"><p class="num">iii.</p><h3>Share</h3><p>Your archetype card, made to keep and to share with the women who will understand.</p></div>
+    </div>
+    <p class="close rv">No ads. No sign-up. No subscription.<br>Just you, and about ten minutes.</p>
+  </section>
 </main>
-<footer><p class="script" style="font-size:40px">with love, Aurelle</p><p class="mono"><a href="#collection">(quizzes)</a> <a href="#archetypes">(archetypes)</a> <a href="faq.html">(faq)</a> <a href="privacy.html">(privacy)</a> <a href="terms.html">(terms)</a></p><p class="mono" style="opacity:.7">For entertainment and self-reflection. Not a psychological assessment. © 2026</p></footer>
-<script type="module">
-const archetypes=['The Muse','The Queen','The Dreamer','The Enchantress','The Sage','The Wild One','The Lover','The Mystic'];
-document.getElementById('arches').innerHTML=archetypes.map((a,i)=>`<div class="arch" style="background-image:url(assets/${a.toLowerCase().replace('the ','').replace(' one','').replace(/ /g,'')}.jpg)"><p class="mono">(0${i+1})</p><p class="serif" style="font-size:22px">${a}</p></div>`).join('');
-const idx=await (await fetch('data/index.json')).json();const cats={};idx.forEach(q=>(cats[q.category]??=[]).push(q));
-document.getElementById('cats').innerHTML=Object.entries(cats).map(([c,qs])=>`<div><h3 class="serif">${c} <span class="mono">(${qs.length})</span></h3><ul>${qs.map(q=>`<li><span class="mono">(${q.id})</span><a href="quiz.html?q=${q.id}">${q.title}</a></li>`).join('')}</ul></div>`).join('');
-</script></body></html>
+
+<footer class="site-foot">
+  <p class="script">with love,</p>
+  <p class="big">AURELLE</p>
+  <nav class="mono"><a class="ul" href="#collection">(quizzes)</a><a class="ul" href="#archetypes">(archetypes)</a><a class="ul" href="faq.html">(faq)</a><a class="ul" href="privacy.html">(privacy)</a><a class="ul" href="terms.html">(terms)</a></nav>
+  <p class="mono legal">For entertainment and self-reflection. Not a psychological assessment. © 2026</p>
+</footer>
+
+<script type="module" src="site.js"></script>
+</body>
+</html>
