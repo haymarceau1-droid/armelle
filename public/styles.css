@@ -343,3 +343,22 @@ body::after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;
 .pic.sel .cap{color:var(--cream)}
 .pic.sel .cap svg{opacity:1;transform:none}
 .pics.locked .pic:not(.sel) img{filter:grayscale(.6) brightness(.6)}
+
+/* buttons: code style, lowercase, in parentheses (like the header menu) */
+.btn{font:400 14px/1 var(--mono);letter-spacing:0;text-transform:lowercase}
+.btn>span:not(.arr)::before{content:"("}
+.btn>span:not(.arr)::after{content:")"}
+.share .btn{font-size:12px}
+
+/* language switcher */
+.langs{display:flex;gap:10px;font-family:var(--mono);font-size:14px}
+.langs button{opacity:.6;transition:opacity .3s}
+.langs button:hover,.langs button[aria-pressed=true]{opacity:1}
+.site-head .right{display:flex;align-items:center;gap:40px}
+.quiz-top .langs{font-size:12px;gap:8px}
+@media(max-width:640px){.site-head .right{gap:16px}.site-head nav a:nth-child(2){display:none}.langs{font-size:12px;gap:6px}}
+
+/* collection icons (Phosphor Thin) */
+.q .ico{width:24px;height:24px;color:var(--ox);fill:currentColor;align-self:center;transition:transform .6s var(--ease-out)}
+.q:hover .ico{transform:rotate(-8deg) scale(1.08)}
+.quote-fr{quotes:"« " " »"}

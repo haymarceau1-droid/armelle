@@ -10,7 +10,7 @@
 <body style="background:var(--ox)"><div class="curtain" id="curtain" aria-hidden="true"><span class="script">Aurelle</span></div><noscript><style>.curtain{display:none}</style></noscript>
 <div class="quiz">
   <div class="quiz-top">
-    <button class="back" id="back" hidden aria-label="Previous question">← (back)</button>
+    <button class="back" id="back" hidden aria-label="Previous question" data-i18n="q.back">← (back)</button>
     <a class="logo" href="/" aria-label="Aurelle, home">Aurelle</a>
     <span class="count" id="count" aria-live="polite"></span>
     <div class="segbar" id="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -19,6 +19,6 @@
   <main class="stage" id="stage" aria-live="polite"></main>
 </div>
 <div class="toast" id="toast" role="status"></div>
-<script type="module" src="quiz.js"></script>
+<script type="module">import { apply } from './i18n.js'; apply();</script><script type="module" src="quiz.js"></script>
 <script type="module" src="/transition.js"></script></body>
 </html>

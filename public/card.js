@@ -1,5 +1,5 @@
 // Shareable story card, drawn on a 1080x1920 canvas. Cream card on an oxblood border, arch frame, lockup.
-export async function drawCard(c, { name, line, quiz, pct, img }) {
+export async function drawCard(c, { name, line, quiz, pct, img, im = "I'M", find = 'find yours · aurelle.co' }) {
   await Promise.all(['40px "Instrument Serif"', 'italic 40px "Instrument Serif"', '40px "Pinyon Script"', '20px "IBM Plex Mono"', '20px Inter'].map(f => document.fonts.load(f).catch(() => {})));
   const g = c.getContext('2d'), W = 1080, H = 1920, OX = '#4E0B0E', CR = '#EFEAD8', INK = '#2A1313';
   g.fillStyle = OX; g.fillRect(0, 0, W, H);
@@ -18,7 +18,7 @@ export async function drawCard(c, { name, line, quiz, pct, img }) {
   } else star(540, 520, 120);
   g.textAlign = 'center'; g.fillStyle = INK;
   // lockup: I'M THE + name in script (as in the Figma story cards)
-  const m = name.match(/^The (.+)$/i), lead = m ? "I'M THE" : "I'M", nm = m ? m[1] : name;
+  const m = name.match(/^(The|La|Le|Les|El|Los|Las|L’|L')\s*(.+)$/i), lead = m ? `${im} ${m[1].toUpperCase()}` : im, nm = m ? m[2] : name;
   g.fillStyle = INK; g.font = '84px "Instrument Serif"'; g.fillText(lead, 540, 930);
   let fs = 150; g.font = `${fs}px "Pinyon Script"`;
   while (g.measureText(nm).width > 820 && fs > 70) { fs -= 6; g.font = `${fs}px "Pinyon Script"`; }
@@ -29,6 +29,6 @@ export async function drawCard(c, { name, line, quiz, pct, img }) {
   rows.push(cur.trim()); rows.slice(0, 5).forEach((r, i) => g.fillText(r, 540, 1170 + i * 52));
   g.font = '26px "IBM Plex Mono"'; g.fillStyle = '#5E4E48';
   g.fillText(`(${quiz.toLowerCase().slice(0, 50)})`, 540, 1520); if (pct != null) g.fillText(`(score ${pct}%)`, 540, 1562);
-  g.font = '28px "IBM Plex Mono"'; g.fillStyle = INK; g.fillText('find yours · aurelle.co', 540, 1650);
+  g.font = '28px "IBM Plex Mono"'; g.fillStyle = INK; g.fillText(find, 540, 1650);
   g.font = '60px "Pinyon Script"'; g.fillStyle = CR; g.fillText('Aurelle', 540, 1860);
 }
