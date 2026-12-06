@@ -1,0 +1,46 @@
+title: ¿Qué protagonista de película eres?
+category: Identidad y arquetipos
+@ La Protagonista de Comedia Romántica | Cálida, divertida y un poco caótica, crees en las segundas oportunidades y en el buen momento. A la gente le encanta cómo conviertes los momentos incómodos en las mejores escenas. | Eres encantadora y optimista. Tu reto: no esperes el gran gesto perfecto, hazlo tú.
+@ La Detective Aguda | Notas la pista que todos pasaron por alto. Serena y rápida, resuelves lo que los demás solo intuyen. | Eres analítica y no temes a la verdad. Tu reto: no todas las salas necesitan una investigación.
+@ La Heroína Épica | Tienes el valor de quien acaba liderando sin haberlo planeado. La lealtad, la garra y un gran corazón te definen. | Eres valiente e inspiradora. Tu reto: deja que tus aliados también carguen con algo.
+@ La Protagonista de Cine Independiente | Llena de matices, silenciosa y fascinante, vives en los detalles: una mirada, una playlist, una ventana con lluvia. Tu historia es sutil e inolvidable. | Eres reflexiva y original. Tu reto: di tu frase en voz alta, a veces.
+Q ¿Tu escena inicial ideal? | una confusión en un café | una pista en una calle mojada | una llamada a la aventura | la ventanilla de un tren al anochecer
+Q ¿Tu mejor amiga en la historia? | la graciosa | la compañera leal | el equipo sin miedo | la que entiende el silencio
+Q ¿Cómo manejas la incomodidad? | me río | investigo | sigo adelante | la dejo estar
+Q ¿Tu arma? | el ingenio | la observación | el valor | la honestidad
+S Convierto mis momentos vergonzosos en mis mejores historias.
+Q Tu armario es… | colorido y mono | entallado y oscuro | práctico y resistente | vintage y suave
+Q ¿Qué te importa más? | el amor | la verdad | la justicia y la lealtad | la autenticidad
+Q ¿Tu tipo de conversación favorita? | las bromas | un enigma | un plan | una confesión
+Q Ganas cuando… | alguien se enamora de mi corazón | resuelvo el caso | sobrevivimos juntos | por fin me entienden
+S Noto cuando la historia de alguien no cuadra.
+Q Aparece un reto. Tú… | bromeo y luego lo resuelvo | investigo | doy un paso al frente | espero y siento
+Q ¿Tu estilo de valentía? | vulnerable | calculado | ruidoso | silencioso
+Q ¿Un fin de semana perfecto? | brunch y una historia dramática | una novela de misterio | una caminata | una pequeña galería
+Q ¿Tu defecto? | sabotearme | la desconfianza | cargar con demasiado | encerrarme
+S Acabo liderando incluso cuando no lo había planeado.
+Q ¿Qué ensayas en la ducha? | discursos | teorías | palabras de ánimo | canciones
+Q La gente se enamora de ti porque… | soy auténtica | soy intrigante | soy valiente | soy profunda
+Q Elige un accesorio. | un paraguas | una lupa | una capa | un vinilo
+Q ¿Tu giro de guion? | tenía razón desde el principio | sabía quién era el culpable | encontré mi fuerza | lo dejé ir
+S Una ventana con lluvia y una buena playlist es mi noche ideal.
+Q ¿Tu momento favorito del día? | la hora dorada | medianoche | el amanecer | la última hora de la tarde
+Q Necesitas… | alguien con quien reír | respuestas | una causa | espacio
+Q ¿Cómo pides perdón? | con flores y humor | con una explicación clara | con hechos | con una carta larga
+Q ¿Tu mensaje a tu crush? | una broma tierna | una pregunta afilada | «¿vamos a algún sitio?» | el enlace a una canción
+S Creo en las segundas oportunidades y en el buen momento.
+Q Tu viaje trata de… | encontrar el amor | encontrar la verdad | encontrar un propósito | encontrarme
+Q Tu aliada te dice… | «Solo tú podías hacerlo.» | «Confía en tu instinto.» | «Te seguimos.» | «Te veo.»
+Q ¿Tu gran escena? | la carrera al aeropuerto | la revelación | la resistencia | la mirada en silencio
+Q ¿Tu personalidad en tres palabras? | cálida, ingeniosa, optimista | fría, curiosa, aguda | valiente, leal, fuerte | suave, profunda, original
+S Necesito la verdad, aunque sea incómoda.
+Q ¿Tu estilo de pelo? | ondas naturales | liso y pulido | trenzado | natural, despeinado
+Q ¿Tu refugio? | mis amigas | un tablero de pistas | un equipo | un tocadiscos
+Q Te atrae la gente… | divertida | lista | valiente | sincera
+Q ¿Qué conservas de tu infancia? | el optimismo | la curiosidad | el sentido del deber | la imaginación
+S Lucharía por los míos sin pensarlo dos veces.
+Q ¿Tu lema? | «Todo es una historia.» | «La verdad está ahí fuera.» | «No estoy sola.» | «Sentirlo todo.»
+Q Lloras en… | las bodas | las injusticias | los sacrificios | los pequeños momentos
+S Mis mejores momentos son pequeños y silenciosos.
+Q Para terminar: quieres que el público sienta… | alegría | asombro | valor | ternura
+Q Una más: tus amigas te llaman… | el sol | el cerebro | la roca | la poeta

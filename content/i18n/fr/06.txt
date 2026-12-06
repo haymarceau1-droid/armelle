@@ -1,0 +1,46 @@
+title: Quelle héroïne de film es-tu ?
+category: Identité & Archétypes
+@ L'Héroïne de comédie romantique | Chaleureuse, drôle et un peu chaotique, tu crois aux secondes chances et au bon timing. On adore ta façon de transformer les moments gênants en plus belles scènes. | Tu es charmante et pleine d'espoir. Ton prochain pas : n'attends pas le grand geste parfait, fais-le.
+@ La Détective affûtée | Tu remarques l'indice que tout le monde a raté. Calme et rapide, tu résous ce que les autres ne font que ressentir. | Tu es analytique et tu n'as pas peur de la vérité. Ton prochain pas : toutes les pièces n'ont pas besoin d'une enquête.
+@ L'Héroïne épique | Tu as le courage de celle qui finit par mener sans l'avoir prévu. Loyauté, ténacité et grand cœur te définissent. | Tu es courageuse et inspirante. Ton prochain pas : laisse tes alliés porter quelque chose eux aussi.
+@ L'Héroïne de film d'auteur | Nuancée, silencieuse et fascinante, tu vis dans les détails : un regard, une playlist, une fenêtre sous la pluie. Ton histoire est subtile et inoubliable. | Tu es réfléchie et originale. Ton prochain pas : dis ta réplique à voix haute, parfois.
+Q Ta scène d'ouverture idéale ? | un quiproquo dans un café | un indice dans une rue sous la pluie | un appel à l'aventure | une vitre de train au crépuscule
+Q Ta meilleure amie dans l'histoire ? | la drôle | la partenaire loyale | l'équipe sans peur | celle qui comprend le silence
+Q Face à la gêne, tu… | ris | enquêtes | fonces | la laisses être
+Q Ton arme ? | l'esprit | l'observation | le courage | l'honnêteté
+S Je transforme mes moments gênants en meilleures histoires.
+Q Ta garde-robe est… | colorée et mignonne | ajustée et sombre | pratique et solide | vintage et douce
+Q Ce qui compte le plus pour toi ? | l'amour | la vérité | la justice et la loyauté | l'authenticité
+Q Ton genre de conversation préféré ? | les taquineries | une énigme | un plan | une confidence
+Q Tu gagnes quand… | quelqu'un tombe amoureux de mon cœur | je résous l'affaire | nous survivons ensemble | je suis enfin comprise
+S Je remarque quand l'histoire de quelqu'un ne tient pas debout.
+Q Un défi apparaît. Tu… | plaisantes, puis résous | enquêtes | te lèves | attends et ressens
+Q Ton style de courage ? | vulnérable | calculé | bruyant | silencieux
+Q Un week-end parfait ? | un brunch et une histoire dramatique | un roman policier | une randonnée | une petite galerie
+Q Ton défaut ? | m'auto-saboter | la méfiance | en prendre trop sur moi | me replier
+S Je finis par mener même quand je ne l'avais pas prévu.
+Q Que répètes-tu sous la douche ? | des discours | des théories | des encouragements | des chansons
+Q On tombe sous ton charme parce que… | je suis vraie | je suis intrigante | je suis courageuse | je suis profonde
+Q Choisis un accessoire. | un parapluie | une loupe | une cape | un vinyle
+Q Ton rebondissement ? | j'avais raison depuis le début | je connaissais le coupable | j'ai trouvé ma force | j'ai lâché prise
+S Une fenêtre sous la pluie et une bonne playlist, c'est ma soirée idéale.
+Q Ton moment préféré de la journée ? | l'heure dorée | minuit | l'aube | la fin d'après-midi
+Q Tu as besoin… | de quelqu'un avec qui rire | de réponses | d'une cause | d'espace
+Q Comment t'excuses-tu ? | avec des fleurs et de l'humour | avec une explication claire | par des actes | avec une longue lettre
+Q Ton message à un crush ? | une blague mignonne | une question piquante | « on va quelque part ? » | un lien vers une chanson
+S Je crois aux secondes chances et au bon timing.
+Q Ton voyage parle de… | trouver l'amour | trouver la vérité | trouver un sens | me trouver
+Q Ton alliée te dit… | « Il n'y a que toi pour faire ça. » | « Fie-toi à ton instinct. » | « On te suit. » | « Je te vois. »
+Q Ta plus grande scène ? | la course à l'aéroport | la révélation | la résistance | le regard silencieux
+Q Ta personnalité en trois mots ? | chaleureuse, drôle, pleine d'espoir | froide, curieuse, vive | courageuse, loyale, forte | douce, profonde, originale
+S J'ai besoin de la vérité, même quand elle dérange.
+Q Ton style de cheveux ? | des ondulations naturelles | lisses | tressés | naturels, décoiffés
+Q Ton refuge ? | mes amies | un tableau d'indices | une équipe | une platine vinyle
+Q Tu es attirée par les gens… | drôles | malins | courageux | sincères
+Q Que gardes-tu de ton enfance ? | l'optimisme | la curiosité | le sens du devoir | l'imagination
+S Je me battrais pour les miens sans réfléchir.
+Q Ta devise ? | « Tout est une histoire. » | « La vérité est ailleurs. » | « Pas seule. » | « Le ressentir pleinement. »
+Q Tu pleures… | aux mariages | face à l'injustice | devant un sacrifice | pour de petits moments
+S Mes plus beaux moments sont petits et silencieux.
+Q Pour finir : tu veux que le public ressente… | de la joie | de l'émerveillement | du courage | de la tendresse
+Q Encore une : tes amies t'appellent… | le rayon de soleil | le cerveau | le roc | la poète
