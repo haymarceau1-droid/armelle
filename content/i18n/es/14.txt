@@ -1,0 +1,46 @@
+title: ¿Cuál es tu verdadero perfil psicológico?
+category: Mente y personalidad
+@ La Analista | Piensas en sistemas y patrones. Valoras la claridad, la competencia y la verdad, y prefieres una buena razón a un buen humor. | Eres racional, independiente y precisa. Tu reto es confiar en las emociones como datos. Solo para entretenimiento y reflexión.
+@ La Empática | Vives en las emociones, las tuyas y las de los demás. Ves lo que la gente necesita antes de que lo diga, y tu vida interior es rica y vívida. | Eres intuitiva y atenta. Tu reto es proteger tu energía. Solo para entretenimiento y reflexión.
+@ La Impulsora | Avanzas hacia tus objetivos con energía. Decides rápido, tomas la iniciativa y floreces con el reto, el progreso y los resultados. | Eres decidida y resiliente. Tu reto es ir lo bastante despacio para escuchar a los demás. Solo para entretenimiento y reflexión.
+@ La Exploradora | Curiosa y flexible, te gusta la novedad, la variedad y lo posible. Aprendes haciendo y la rutina te aburre. | Eres adaptable e inventiva. Tu reto es terminar lo que empiezas. Solo para entretenimiento y reflexión.
+Q Surge un problema nuevo. Tú… | lo divido en partes | pienso en a quién afecta | paso a la acción | pruebo algo nuevo
+Q ¿Tu forma de decidir? | la lógica | los valores y las emociones | la rapidez | la experimentación
+Q Te sientes mejor cuando… | entiendo | conecto | logro algo | descubro
+Q ¿Tu trabajo ideal? | investigadora | consejera | directora | viajera creativa
+S Necesito una buena razón más que un buen humor.
+Q Planificar es… | esencial | útil si todos están de acuerdo | un obstáculo | opcional
+Q Te da energía… | las ideas | las historias de la gente | los objetivos | la variedad
+Q Bajo estrés, tú… | analizo de más | absorbo emociones | empujo más fuerte | me escapo
+Q ¿Tu escritorio? | sistemático | personalizado | funcional | caos creativo
+S Siento lo que sienten los demás antes de que lo digan.
+Q ¿Tus lecturas? | divulgación y ciencia | memorias y novelas | biografías y negocios | cualquier cosa inusual
+Q Un debate con una amiga. Tú… | argumento con hechos | escucho las emociones | gano | disfruto de la tangente
+Q ¿El tiempo a solas? | para pensar | para sentir | para planear | para explorar
+Q ¿Qué temes más? | equivocarme | desconectarme | fracasar | quedarme atrapada
+S Decido rápido y ajusto después.
+Q Un proyecto de grupo. Tú… | diseño la estructura | pregunto cómo está cada una | lidero | traigo ideas nuevas
+Q ¿Un gran día? | resolví algo | una conversación profunda | logré mucho | probé algo nuevo
+Q ¿Tu fondo de pantalla? | tranquilo y minimalista | mis seres queridos | objetivos | viajes
+Q ¿Tu reacción ante las reglas? | entender y luego seguir | seguir si son justas | saltármelas si hace falta | cuestionarlas
+S La rutina me aburre casi de inmediato.
+Q ¿Qué te molesta? | la lógica descuidada | la frialdad | la indecisión | la rigidez
+Q ¿Tu fin de semana ideal? | sumergirme en un tema | la gente que quiero | un proyecto terminado | un viaje sin planear
+Q Dices… | «Eso no es lógico.» | «¿Cómo te sientes?» | «Vamos.» | «¿Y si probamos…?»
+Q ¿Tu círculo de amigos? | pequeño y brillante | cercano y atento | ambicioso | diverso
+S Divido los problemas en partes antes de actuar.
+Q ¿Tu estilo de trabajo? | concentración profunda | colaborativo | rápido | flexible
+I Elige el lugar donde mejor funciona tu mente. | una biblioteca tranquila | un ramo y una carta | un gran salón | las colinas abiertas
+Q ¿Tu humor? | seco | cálido | afilado | absurdo
+Q ¿Tu mayor fortaleza? | la claridad | la compasión | el empuje | la curiosidad
+S La armonía en un grupo me importa mucho.
+Q Evitas… | el sentimentalismo | el conflicto | la inactividad | la rutina
+Q Te entusiasman… | las teorías | las historias | las victorias | las cosas nuevas
+Q ¿Cómo das tu opinión? | precisa | suave | directa | alentadora
+Q Las reuniones son… | para decidir | para conectar | demasiado largas | demasiado rígidas
+S Los retos y los plazos me dan energía.
+Q Te encanta la gente… | inteligente | amable | capaz | fascinante
+Q Una buena vida es… | comprendida | amada | lograda | vivida
+S Aprendo mejor probando cosas.
+Q ¿Tu voz interior? | analiza | siente | empuja | se pregunta
+Q Para terminar: quieres que te vean como… | brillante | atenta | capaz | original
