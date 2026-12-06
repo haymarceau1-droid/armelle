@@ -57,7 +57,10 @@ async function pick(b) {
   b.classList.add('sel'); b.parentElement.classList.add('locked');
   answers[i] = +b.dataset.p; answers.length = i + 1; store.set({ answers, seed });
   $('#fill').style.transform = `scaleX(${(i + 1) / TOTAL})`;
-  await wait(420); i++; ask();
+  await wait(420); i++;
+  const ms = { 10: 'a quarter of the way', 20: 'halfway there', 30: 'ten more, the best part', 39: 'last one' }[i];
+  if (ms) { const el = $('#ms'); el.textContent = `(${ms})`; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 2000); }
+  ask();
 }
 function back() { if (busy || i === 0 || i >= TOTAL) return; i--; answers.length = i; store.set({ answers, seed }); ask(); }
 $('#back').onclick = back;

@@ -3,10 +3,10 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 // archetypes
-const ARCH = [['muse', 'The Muse'], ['queen', 'The Queen'], ['dreamer', 'The Dreamer'], ['enchantress', 'The Enchantress'], ['sage', 'The Sage'], ['wild', 'The Wild One'], ['lover', 'The Lover'], ['mystic', 'The Mystic']];
-document.getElementById('arches').innerHTML = ARCH.map(([k, n], i) =>
+const ARCH = [['muse', 'The Muse', 'She notices what others walk past.'], ['queen', 'The Queen', 'She holds a room without raising her voice.'], ['dreamer', 'The Dreamer', 'She lives one step ahead of the present.'], ['enchantress', 'The Enchantress', 'Magnetic, without ever trying.'], ['sage', 'The Sage', 'She listens first and speaks last.'], ['wild', 'The Wild One', 'The open road, the unplanned yes.'], ['lover', 'The Lover', 'She feels everything, fully.'], ['mystic', 'The Mystic', 'Silence does not scare her. It speaks to her.']];
+document.getElementById('arches').innerHTML = ARCH.map(([k, n, l], i) =>
   `<a class="arch rv" style="--d:${(i % 4) * 0.08}s" href="quiz.html?q=01"><div class="arch-img"><img src="assets/${k}.jpg" alt="" loading="lazy" width="600" height="800"></div>
-   <div class="cap"><span class="mono">(0${i + 1})</span><span class="serif">${n}</span></div></a>`).join('');
+   <div class="cap"><span class="mono">(0${i + 1})</span><span class="serif">${n}</span><span class="line">${l}</span></div></a>`).join('');
 
 // collection
 const state = k => { try { return JSON.parse(localStorage.getItem('aurelle:' + k) || 'null'); } catch { return null; } };
@@ -35,11 +35,12 @@ document.querySelectorAll('.rv, .lines').forEach(el => io.observe(el));
 requestAnimationFrame(() => document.getElementById('heroTitle').classList.add('in'));
 
 // header + hero parallax
-const head = document.getElementById('head'), bg = document.querySelector('.hero-bg');
+const mcta = document.getElementById('mcta'), head = document.getElementById('head'), bg = document.querySelector('.hero-bg');
 let ticking = false;
 const onScroll = () => {
   const y = scrollY;
   head.classList.toggle('solid', y > innerHeight * 0.82);
+  mcta?.classList.toggle('on', y > innerHeight * 0.9 && y < document.body.scrollHeight - innerHeight * 1.6);
   if (!reduce && bg && y < innerHeight * 1.2) bg.style.translate = `0 ${y * 0.18}px`;
   ticking = false;
 };
