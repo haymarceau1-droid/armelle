@@ -1,0 +1,8 @@
+S In a crisis, I naturally take charge. | leader
+S I move fast and quietly. | scout
+S I stay calm around blood and panic. | medic
+S I can fix almost anything with the right tools. | engineer
+S People follow me without being asked. | leader
+S I notice danger before others do. | scout
+S I check on everyone before myself. | medic
+S I love improvising a solution from scraps. | engineer

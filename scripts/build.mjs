@@ -14,14 +14,37 @@ for (const f of files) {
     else if (l.startsWith('@')) { const [k, name, line, full] = l.slice(1).split('|').map(s => s.trim()); quiz.results.push({ key: k, name, line, full }); }
     else if (l.startsWith('Q ')) {
       const [text, ...opts] = l.slice(2).split('|').map(s => s.trim());
-      const q = { q: text, o: opts.map((o, i) => { const m = o.match(/^(.*)::(\w+)$/); return m ? { t: m[1].trim(), k: m[2] } : { t: o, k: quiz.mode === 'type' ? quiz.results[i]?.key : null }; }) };
+      const q = { t: 'choice', q: text, o: opts.map((o, i) => { const m = o.match(/^(.*)::(\w+)$/); return m ? { t: m[1].trim(), k: m[2] } : { t: o, k: quiz.mode === 'type' ? quiz.results[i]?.key : null }; }) };
       quiz.questions.push(q);
+    }
+  }
+  const keys = new Set(quiz.results.map(r => r.key));
+  // mix in scale (S) and image (I) questions from content/mix/NN.txt, replacing choice questions at spread positions
+  const mixFile = `${dir}/mix/${id}.txt`;
+  if (fs.existsSync(mixFile) && quiz.questions.length === 40) {
+    const SCALE_AT = [5, 10, 15, 20, 25, 30, 35, 38], IMAGE_AT = [27, 17, 7];
+    const mix = fs.readFileSync(mixFile, 'utf8').split('\n').map(l => l.trim()).filter(Boolean);
+    let si = 0, ii = 0;
+    for (const l of mix) {
+      const [head, ...rest] = l.slice(2).split('|').map(x => x.trim());
+      if (l.startsWith('S ')) {
+        const [key, img] = rest; const pos = SCALE_AT[si++]; if (pos == null) { err(id, 'too many scale questions'); continue; }
+        const sq = { t: 'scale', q: head };
+        if (quiz.mode === 'type') { if (!keys.has(key)) err(id, `scale: bad key ${key}`); sq.k = key; }
+        else if (key === '+' || key === '-') sq.dir = key; else err(id, `scale: needs + or - (${head})`);
+        if (img) { if (!fs.existsSync(`public/assets/${img}.jpg`)) err(id, `missing image ${img}`); sq.img = img; }
+        quiz.questions[pos - 1] = sq;
+      } else if (l.startsWith('I ')) {
+        const pos = IMAGE_AT[ii++]; if (pos == null) { err(id, 'too many image questions'); continue; }
+        const o = rest.map(r => { const [t, k, img] = r.split('::').map(x => x.trim()); if (!keys.has(k)) err(id, `image: bad key ${k}`); if (!fs.existsSync(`public/assets/${img}.jpg`)) err(id, `missing image ${img}`); return { t, k, img }; });
+        quiz.questions[pos - 1] = { t: 'image', q: head, o };
+      }
     }
   }
   if (quiz.questions.length !== 40) err(id, `${quiz.questions.length} questions (expected 40)`);
   if (quiz.results.length < 3) err(id, 'fewer than 3 results');
-  const keys = new Set(quiz.results.map(r => r.key));
   quiz.questions.forEach((q, n) => {
+    if (q.t === 'scale') return;
     if (q.o.length < 3) err(id, `Q${n + 1}: fewer than 3 options`);
     if (quiz.mode === 'type') q.o.forEach(o => { if (!o.k || !keys.has(o.k)) err(id, `Q${n + 1}: bad key "${o.t}"`); });
   });

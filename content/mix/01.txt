@@ -1,0 +1,11 @@
+S I notice details that everyone else walks past. | muse | muse
+S People naturally look to me when a decision has to be made. | queen | queen
+S I spend more time in my imagination than I would admit. | dreamer | dreamer
+S I know exactly how to hold someone's attention. | enchantress | enchantress
+S I trust my intuition more than logic. | mystic | mystic
+S I would rather understand someone than win the argument. | sage | sage
+S I say yes first and figure out the details later. | wild | wild
+S I love so fully it sometimes leaves me empty. | lover | lover
+I Pick the room you would never want to leave. | the atelier::muse::muse | the library::sage::sage | the velvet salon::enchantress::enchantress | the ballroom::queen::queen
+I Pick the evening that feels like yours. | a moonlit shore::mystic::mystic | wild horses at sunset::wild::wild | roses and old letters::lover::lover | a lake at dusk::dreamer::dreamer
+I Which picture would you hang above your bed? | the moon over the sea::mystic::mystic | the painter at her window::muse::muse | the gilded hall::queen::queen | the riverbank at dusk::dreamer::dreamer

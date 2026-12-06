@@ -1,0 +1,9 @@
+S I know far more about the people around me than they think. | observer
+S I agree on the outside and disagree on the inside. | rebel
+S I keep old messages I will never admit to rereading. | romantic
+S I am always a few moves ahead in my head. | strategist
+S I prefer watching a room to performing in it. | observer
+S I have quietly broken rules I never told anyone about. | rebel
+S I still believe in the grand gesture. | romantic
+S I rarely let people see how much I plan. | strategist
+I Pick the place you would disappear to. | the old library::observer::sage | the wild coast::rebel::wild | the room full of roses::romantic::lover | the grand hall::strategist::queen

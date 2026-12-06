@@ -1,0 +1,9 @@
+S I need a good reason more than a good mood. | analyst
+S I feel what others feel before they say it. | empath
+S I decide fast and adjust later. | driver
+S Routine bores me almost immediately. | explorer
+S I break problems into parts before I act. | analyst
+S Harmony in a group matters a lot to me. | empath
+S I am energised by challenges and deadlines. | driver
+S I learn best by trying things. | explorer
+I Pick the place where your mind works best. | a quiet library::analyst::sage | a bouquet and a letter::empath::lover | a grand hall::driver::queen | the open hills::explorer::wild

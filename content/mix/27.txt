@@ -1,0 +1,9 @@
+S I imagine my future with a full house. | home
+S I want my name to mean something in my field. | career
+S I would trade stability for creative freedom. | studio
+S I can see myself speaking another language every day. | abroad
+S Family dinners are my idea of success. | home
+S I like having goals I can measure. | career
+S I want to make things that are mine. | studio
+S Staying in one place forever scares me. | abroad
+I Pick the picture of your life in ten years. | a garden home::home::garden | a grand office::career::queen | an artist's studio::studio::muse | a faraway coast::abroad::wild

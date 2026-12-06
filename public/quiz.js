@@ -6,6 +6,9 @@ const KEY = 'aurelle:' + id, TOTAL = 40;
 const IMGS = ['muse', 'queen', 'dreamer', 'enchantress', 'sage', 'wild', 'lover', 'mystic'];
 const imgFor = r => IMGS.includes(r.key) ? `assets/${r.key}.jpg` : null;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const W1 = ['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'], W10 = ['','','twenty','thirty','forty'];
+const words = n => n < 20 ? W1[n] : W10[Math.floor(n / 10)] + (n % 10 ? '-' + W1[n % 10] : '');
+const left = n => n === 0 ? '(last question)' : n === 1 ? '(one more question)' : n === 2 ? '(two more questions)' : `(${n} questions left)`;
 const wait = ms => new Promise(r => setTimeout(r, reduce ? 0 : ms));
 const store = { get: () => { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { return null; } }, set: v => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} } };
 // stable option order per question, so "back" shows the same layout
@@ -13,7 +16,8 @@ const seeded = (n, seed) => { const a = [...Array(n).keys()]; let s = seed * 930
 let quiz, answers = [], i = 0, busy = false, seed;
 
 const toast = msg => { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('on'), 2200); };
-const progress = n => { $('#fill').style.transform = `scaleX(${n / TOTAL})`; $('#count').textContent = n < TOTAL ? `(${String(n + 1).padStart(2, '0')}/${TOTAL})` : ''; };
+const segs = () => [...document.querySelectorAll('#bar i')];
+const progress = n => { segs().forEach((s, k) => s.classList.toggle('on', k < n)); $('#count').textContent = n < TOTAL ? `(${String(n + 1).padStart(2, '0')}/${TOTAL})` : ''; };
 async function swap(html) {
   if (stage.children.length && !reduce) { stage.classList.add('out'); await wait(320); }
   stage.classList.remove('out'); stage.innerHTML = html; scrollTo({ top: 0 });
@@ -38,25 +42,37 @@ async function intro(resuming) {
     <div class="intro-facts"><p><span class="mono">(40)</span>questions, one at a time</p><p><span class="mono">(10)</span>minutes, roughly</p><p><span class="mono">(00)</span>emails, sign-ups or ads</p></div>
     <div><button class="btn" id="go"><span>${resuming ? 'Continue' : 'I’m ready'}</span><span class="arr">→</span></button></div>
     ${resuming ? `<p class="resume">(you stopped at ${i}/40) · <button id="restart">start over</button></p>` : ''}
-    <p class="hint">(tip: answer with keys 1 to 4)</p>`);
+    <p class="hint">(tip: answer with the number keys)</p>`);
   $('#go').onclick = ask;
   $('#restart')?.addEventListener('click', () => { answers = []; i = 0; store.set({ answers, seed }); ask(); });
 }
 
 async function ask() {
   if (i >= quiz.questions.length) return finish();
-  busy = false;
-  const q = quiz.questions[i], order = seeded(q.o.length, seed + i);
+  busy = true;
+  const q = quiz.questions[i], label = `<p class="qlabel">(question ${words(i + 1)})</p>`, foot = `<p class="qleft">${left(TOTAL - i - 1)}</p>`;
   progress(i); $('#back').hidden = i === 0;
-  await swap(`<p class="qlabel">(question ${String(i + 1).padStart(2, '0')})</p><h1 class="qtext">${esc(q.q)}</h1>
-    <div class="opts" role="list">${order.map((p, n) => `<button class="opt" role="listitem" data-p="${p}"><span class="k">${n + 1}</span><span>${esc(q.o[p].t)}</span></button>`).join('')}</div>`);
-  stage.querySelectorAll('.opt').forEach(b => b.onclick = () => pick(b));
+  if (q.t === 'scale') {
+    await swap(`${q.img ? `<div class="scale-img"><img src="assets/${q.img}.jpg" alt=""></div>` : ''}${label}<h1 class="qtext quote">“${esc(q.q)}”</h1>
+      <div class="scale" role="radiogroup" aria-label="From not me to so me">${[0, 1, 2, 3, 4].map(v => `<button class="dot d${v}" role="radio" aria-checked="false" data-p="${v}" aria-label="${['Not me at all', 'Not really me', 'Somewhere in between', 'Quite me', 'So me'][v]}"><span></span></button>`).join('')}</div>
+      <div class="scale-ends"><span>(not me)</span><span>(so me)</span></div>${foot}`);
+  } else if (q.t === 'image') {
+    const order = seeded(q.o.length, seed + i);
+    await swap(`${label}<h1 class="qtext">${esc(q.q)}</h1>
+      <div class="pics" role="list">${order.map((p, n) => `<button class="pic" role="listitem" data-p="${p}"><span class="ph"><img src="assets/${q.o[p].img}.jpg" alt=""></span><span class="cap">(${'abcd'[n]}) ${esc(q.o[p].t)}<svg viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M20 0c1.2 10.2 9.8 18.8 20 20-10.2 1.2-18.8 9.8-20 20C18.8 29.8 10.2 21.2 0 20 10.2 18.8 18.8 10.2 20 0z"/></svg></span></button>`).join('')}</div>${foot}`);
+  } else {
+    const order = seeded(q.o.length, seed + i);
+    await swap(`${label}<h1 class="qtext">${esc(q.q)}</h1>
+      <div class="opts" role="list">${order.map((p, n) => `<button class="opt" role="listitem" data-p="${p}"><span class="k">${n + 1}</span><span>${esc(q.o[p].t)}</span></button>`).join('')}</div>${foot}`);
+  }
+  stage.querySelectorAll('[data-p]').forEach(b => b.onclick = () => pick(b));
+  busy = false;
 }
 async function pick(b) {
   if (busy) return; busy = true;
-  b.classList.add('sel'); b.parentElement.classList.add('locked');
+  b.classList.add('sel'); b.setAttribute('aria-checked', 'true'); b.parentElement.classList.add('locked');
   answers[i] = +b.dataset.p; answers.length = i + 1; store.set({ answers, seed });
-  $('#fill').style.transform = `scaleX(${(i + 1) / TOTAL})`;
+  segs()[i]?.classList.add('on');
   await wait(420); i++;
   const ms = { 10: 'a quarter of the way', 20: 'halfway there', 30: 'ten more, the best part', 39: 'last one' }[i];
   if (ms) { const el = $('#ms'); el.textContent = `(${ms})`; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 2000); }
@@ -66,7 +82,7 @@ function back() { if (busy || i === 0 || i >= TOTAL) return; i--; answers.length
 $('#back').onclick = back;
 addEventListener('keydown', e => {
   if (e.metaKey || e.ctrlKey || e.altKey) return;
-  const opts = [...stage.querySelectorAll('.opt')];
+  const opts = [...stage.querySelectorAll('[data-p]')];
   if (opts.length && /^[1-9]$/.test(e.key) && opts[+e.key - 1]) { e.preventDefault(); pick(opts[+e.key - 1]); }
   else if (opts.length && e.key === 'Backspace') { e.preventDefault(); back(); }
 });
@@ -84,13 +100,17 @@ async function finish() {
 
 function compute(ans) {
   if (quiz.mode === 'type') {
-    const s = {}; ans.forEach((p, n) => { const k = quiz.questions[n].o[p].k; s[k] = (s[k] || 0) + 1; });
+    const s = {};
+    ans.forEach((p, n) => { const q = quiz.questions[n]; if (q.t === 'scale') s[q.k] = (s[q.k] || 0) + p / 2; else { const k = q.o[p].k; s[k] = (s[k] || 0) + 1; } });
     const key = Object.entries(s).sort((a, b) => b[1] - a[1])[0][0];
     return { r: quiz.results.find(r => r.key === key), pct: null };
   }
-  let pts = 0, max;
+  let pts = 0, max = 0;
   if (quiz.mode === 'quiz') { pts = ans.filter(p => p === 0).length; max = TOTAL; }
-  else { pts = ans.reduce((a, p) => a + p, 0); max = quiz.questions.reduce((a, q) => a + q.o.length - 1, 0); }
+  else {
+    quiz.questions.forEach((q, n) => { const p = ans[n] ?? 0;
+      if (q.t === 'scale') { pts += q.dir === '-' ? 4 - p : p; max += 4; } else { pts += p; max += q.o.length - 1; } });
+  }
   const pct = Math.round(pts / max * 100);
   return { r: [...quiz.results].reverse().find(r => pct >= +r.key) || quiz.results[0], pct };
 }

@@ -1,0 +1,9 @@
+S I see myself leading something one day. | leader
+S I want my work to carry my own voice. | creator
+S My dream is a big table full of people I love. | nurturer
+S I can imagine living in another country. | explorer
+S I am comfortable making the final call. | leader
+S Flexible days matter more to me than a title. | creator
+S Belonging matters more to me than achievement. | nurturer
+S New places make me feel most alive. | explorer
+I Pick the scene of your future. | the hall you lead::leader::queen | your studio by the window::creator::muse | the garden table::nurturer::garden | the open horizon::explorer::wild

@@ -1,0 +1,9 @@
+S I think in generations, not in seasons. | ruler
+S I listen first and heal second. | healer
+S I keep my word, whatever it costs. | knight
+S I turn rumours into legends. | bard
+S Authority feels natural to me. | ruler
+S Plants and old remedies fascinate me. | healer
+S I ride toward trouble when others hide. | knight
+S Every court needs my wit. | bard
+I Pick your place in the kingdom. | the throne room::ruler::queen | the herb garden::healer::garden | the field at sunset::knight::wild | the banquet hall::bard::hero-banquet

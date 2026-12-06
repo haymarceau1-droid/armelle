@@ -1,0 +1,9 @@
+S My dream mornings smell of salt air. | coastal
+S I would rather have a small flat in a great city. | parisian
+S Baking bread sounds like a perfect Sunday. | cottage
+S I need a city that never sleeps. | urban
+S Linen and open windows are my love language. | coastal
+S A café terrace is my natural habitat. | parisian
+S I want a garden more than a big house. | cottage
+S My dream home is a loft full of projects. | urban
+I Pick the view from your dream window. | wild coast at sunset::coastal::wild | Paris rooftops::parisian::muse | a garden in bloom::cottage::garden | a candlelit dining hall::urban::hero-banquet

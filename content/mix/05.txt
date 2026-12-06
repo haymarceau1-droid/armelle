@@ -1,0 +1,9 @@
+S When something gets hard, I want to face it first. | heroine
+S I am drawn to the morally grey characters. | antiheroine
+S My life is full of awkward moments that turn into great stories. | lead
+S I speak rarely, and people listen when I do. | genius
+S I believe things usually work out if I keep going. | heroine
+S I would rather be interesting than likeable. | antiheroine
+S I fall for people a little too easily. | lead
+S I noticed the plot twist before anyone else. | genius
+I Pick the opening shot of your film. | a ride into the sunset::heroine::wild | candlelight and a mirror::antiheroine::enchantress | roses and a love letter::lead::lover | a quiet library::genius::sage
