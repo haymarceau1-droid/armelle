@@ -22,7 +22,7 @@
 <footer><p class="script" style="font-size:40px">with love, Aurelle</p><p class="mono"><a href="#collection">(quizzes)</a> <a href="#archetypes">(archetypes)</a> <a href="faq.html">(faq)</a> <a href="privacy.html">(privacy)</a> <a href="terms.html">(terms)</a></p><p class="mono" style="opacity:.7">For entertainment and self-reflection. Not a psychological assessment. © 2026</p></footer>
 <script type="module">
 const archetypes=['The Muse','The Queen','The Dreamer','The Enchantress','The Sage','The Wild One','The Lover','The Mystic'];
-document.getElementById('arches').innerHTML=archetypes.map((a,i)=>`<div class="arch"><p class="mono">(0${i+1})</p><p class="serif" style="font-size:22px">${a}</p></div>`).join('');
+document.getElementById('arches').innerHTML=archetypes.map((a,i)=>`<div class="arch" style="background-image:url(assets/${a.toLowerCase().replace('the ','').replace(' one','').replace(/ /g,'')}.jpg)"><p class="mono">(0${i+1})</p><p class="serif" style="font-size:22px">${a}</p></div>`).join('');
 const idx=await (await fetch('data/index.json')).json();const cats={};idx.forEach(q=>(cats[q.category]??=[]).push(q));
 document.getElementById('cats').innerHTML=Object.entries(cats).map(([c,qs])=>`<div><h3 class="serif">${c} <span class="mono">(${qs.length})</span></h3><ul>${qs.map(q=>`<li><span class="mono">(${q.id})</span><a href="quiz.html?q=${q.id}">${q.title}</a></li>`).join('')}</ul></div>`).join('');
 </script></body></html>

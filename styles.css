@@ -32,3 +32,9 @@ footer{background:var(--deep);color:var(--cream);flex-direction:column;gap:12px;
 .opt:hover{background:#EFEAD815}
 .frame{border:1px solid var(--cream);padding:28px;margin:24px 0}
 .blur{filter:blur(14px);user-select:none;pointer-events:none}
+
+/* images (fall back to burgundy when a file is missing) */
+.hero{background:linear-gradient(#4E0B0Eaa,#2B0A0Bcc),url(assets/hero-banquet.jpg) center/cover,var(--ox)}
+.arch{position:relative;overflow:hidden;color:var(--cream);background:var(--ox) center/cover no-repeat;min-height:320px;display:flex;flex-direction:column;justify-content:flex-end}
+.arch::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,#2B0A0Bdd)}
+.arch>*{position:relative}
