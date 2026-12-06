@@ -1,0 +1,46 @@
+title: ¿Qué ciudad va con tu personalidad?
+category: Estilo de vida y futuro
+@ París | Eres refinada, curiosa y te atrae la belleza de las cosas pequeñas. Valoras la conversación, el buen gusto y las noches largas, y llevas tu seguridad con discreción. | París encaja con tu amor por la cultura y tu ojo para el detalle. Pruébala con un cuaderno y sin horario.
+@ Nueva York | Eres ambiciosa, sociable y magnética. Te gusta el impulso, la diversidad y la sensación de que cualquier cosa puede pasar en la siguiente esquina. | Nueva York encaja con tu ambición y tu energía. Lleva zapatos cómodos y tu plan más grande.
+@ Lisboa | Eres cálida, creativa y tranquila. Te encanta el sol, las colinas, la música y la idea de que una buena vida también puede ser lenta. | Lisboa encaja con tu creatividad relajada. Di que sí a los músicos callejeros y a las cenas tardías.
+@ Tokio | Eres precisa, curiosa y un poco futurista. Te encanta descubrir detalles, rituales y el contraste entre la calma y el neón. | Tokio encaja con tu amor por el oficio y el descubrimiento. Pasea un día sin mapa.
+Q ¿Tu mañana ideal? | un cruasán y una librería | un bagel y un plan | un pastel de nata y sol | un café de konbini y un santuario
+Q ¿Tu ritmo? | elegante | rápido | tranquilo | preciso
+Q Te encanta… | el arte | las oportunidades | la música | los detalles
+Q ¿Tus amigos? | cultos | ambiciosos | bohemios | peculiares
+S Las conversaciones largas en la cena son lo que más me gusta.
+Q ¿Tu comida? | de bistró | pizza por porciones | marisco | ramen
+Q ¿Tu noche? | un bar de vinos | una azotea | fado en directo | un izakaya
+Q ¿Tu estilo? | chic | nítido | relajado | inventivo
+Q Quieres que tu ciudad sea… | bonita | enérgica | soleada | fascinante
+S El impulso y la ambición me dan energía.
+Q ¿Tu trabajo soñado? | escritora | fundadora | música | diseñadora
+Q ¿Tu mejor rasgo? | el gusto | el empuje | la calidez | la curiosidad
+Q ¿El fin de semana? | un mercadillo | ir de evento en evento | la playa | una zona de tiendas
+Q Prefieres… | la tradición | lo posible | la comunidad | la novedad
+S Una buena vida también puede ser lenta.
+Q ¿Tu banda sonora? | chanson francesa | hip-hop | fado | city pop
+Q ¿Tu miedo? | el aburrimiento | estancarme | las prisas | el caos
+Q ¿Tu balcón? | rosas | vistas a los rascacielos | azulejos | un jardín diminuto
+Q ¿Tu ritual de la noche? | una cena larga | un espectáculo | el atardecer | recreativos o karaoke
+S Me encanta descubrir pequeños detalles y rituales.
+Q Te encanta la gente… | con estilo | ambiciosa | cercana | única
+Q ¿Tus accesorios? | un pañuelo | zapatillas | gafas de sol | pequeños amuletos
+Q ¿Qué coleccionas? | libros | experiencias | azulejos | aparatos
+Q ¿Tu lema? | «Saborear.» | «A por ello.» | «Respirar.» | «Observar.»
+S Noto la belleza en las cosas pequeñas.
+Q ¿Una cita? | cena con velas | bar en una azotea | vistas al atardecer | café temático
+Q No puedes vivir sin… | cultura | oportunidades | sol | belleza en los detalles
+Q ¿Un viaje? | ruta de galerías | un gran evento | una excursión de un día | un paseo nocturno
+Q Valoras… | la elegancia | la ambición | la tranquilidad | el oficio
+S Me gusta que cualquier cosa pueda pasar en la siguiente esquina.
+Q ¿Tu bolso? | un tote de cuero | una mochila | un tote de lona | un mini bandolero
+Q ¿Tu deporte? | pilates | correr | surf | caminar
+Q ¿La vista desde tu balcón? | tejados | rascacielos | un río | luces
+Q ¿Tus vacaciones? | escapada de museos | escapada urbana | la costa | un festival
+S La luz del sol cambia todo mi ánimo.
+Q ¿Qué dicen tus amigas? | «Tienes tanto gusto.» | «Contigo las cosas se hacen.» | «Qué fácil es estar contigo.» | «Lo notas todo.»
+Q ¿Tus inspiraciones? | artistas | emprendedoras | músicos | artesanos
+S Me encanta el contraste entre la calma y el neón.
+Q Para terminar: quieres una ciudad que se sienta… | romántica | eléctrica | cálida | maravillosa
+Q Otra: ¿tu calle ideal? | empedrada | bulliciosa | en cuesta | de neón

@@ -1,0 +1,46 @@
+title: Quel est ton archétype de style ?
+category: Art de vivre & Avenir
+@ La Classique | Tu choisis la qualité plutôt que la quantité : le trench parfait, la chemise blanche, le jean bien coupé. Les pièces intemporelles sont ta signature. | Ton style est raffiné et sans effort. Ajoute un accessoire ludique et il reste le tien.
+@ La Romantique | Des matières douces, des fleurs, de la dentelle et des formes fluides. Ton style est féminin, nostalgique et chaleureux. | Ton style est tendre et expressif. Ancre-le avec une pièce structurée pour le garder moderne.
+@ La Rock | Du cuir, du noir, des lignes nettes et un peu d'attitude. Tu t'habilles pour affirmer quelque chose sans dire un mot. | Ton style est audacieux et assuré. Ajoute une texture douce pour équilibrer le tranchant.
+@ L'Éclectique | Des trouvailles vintage, des couleurs franches, des associations inattendues. Ta garde-robe est un collage qui raconte ton histoire. | Ton style est original et joyeux. Fais le tri de temps en temps pour que tes plus belles pièces brillent.
+Q Ta tenue fétiche ? | trench et jean | robe à fleurs | veste en cuir | superpositions de friperie
+Q Tes couleurs ? | marine, blanc, camel | les pastels | le noir | toutes
+Q Tes chaussures ? | des mocassins | des ballerines | des bottes | des trouvailles dépareillées
+Q Ton sac ? | en cuir structuré | un cabas tressé | un mini sac noir | vintage
+S Je préfère posséder un trench parfait que dix tendances.
+Q Où fais-tu tes achats ? | des pièces d'investissement | des boutiques | des marques très noires | le vintage et les marchés
+Q Une tenue de soirée ? | la petite robe noire | une robe nuisette en satin | une jupe en cuir | du vintage à sequins
+Q Tes cheveux ? | lisses | en ondulations douces | décoiffés | de la couleur et de la texture
+Q Ton maquillage ? | net et soigné | rosé et lumineux | lèvres ou eye-liner marqués | couleurs ludiques
+S La dentelle et les fleurs me ressemblent.
+Q Tes matières ? | laine, coton | soie, dentelle | cuir, denim | n'importe lesquelles
+Q Ton look du week-end ? | pull et jean | une jupe fluide | jean noir et tee-shirt | quelque chose d'inattendu
+Q Tes lunettes de soleil ? | des aviateurs classiques | rondes vintage | œil-de-chat affûtées | XXL et fun
+Q Ton manteau ? | camel | pastel | en cuir noir | vintage à motifs
+S Le noir est ma couleur préférée.
+Q La taille de ta garde-robe ? | petite et parfaite | grande et douce | resserrée | qui déborde
+Q Une tendance ? | je passe | je l'adapte | je la détourne | je la mélange
+Q Ta règle de style ? | la qualité | la féminité | l'attitude | pas de règles
+Q Ton cadeau ? | un pull en cachemire | un foulard | une ceinture | une trouvaille vintage
+S Mes plus belles pièces viennent de friperies.
+Q Ton dressing de rêve ? | une capsule | un boudoir | des portants de noir | une caverne au trésor
+Q Ton jean ? | droit | taille haute vintage | slim noir | patchwork
+Q Ton look d'hiver ? | manteau ajusté | maille douce et écharpe | cuir et bottes | superpositions colorées
+Q Ton look d'été ? | un ensemble en lin | une robe d'été | une robe nuisette noire | une chemise vintage
+S Une chemise blanche est la chose la plus élégante que je possède.
+Q Tes ongles ? | neutres | roses | foncés | du nail art
+I Choisis la pièce qui ressemble à ta garde-robe. | la salle de bal dorée | des roses et un ruban de soie | le velours et les bougies | l'atelier de la peintre
+Q Tes accessoires ? | une montre | des rubans | des bagues | des broches
+Q Tu préfères une mode… | durable | rêveuse | audacieuse | personnelle
+S Je m'habille plus doux quand je suis le plus heureuse.
+Q Ta tenue de rendez-vous parfaite ? | ajustée | romantique | assurée | surprenante
+Q Ton tableau d'inspiration ? | minimal | bucolique | brut | maximaliste
+Q Ton rapport au miroir ? | efficace | admiratif | assuré | joueur
+Q Ton chapeau ? | un béret | un chapeau de paille | une casquette | n'importe lequel
+S J'aime quand ma tenue affirme quelque chose.
+Q Ton énergie ? | élégante | tendre | farouche | libre
+Q L'histoire de ta tenue ? | simple | douce | frappante | en couches
+S Je mélange les motifs sans y réfléchir à deux fois.
+Q Le toucher de tes matières ? | net | doux | structuré | texturé
+Q Pour finir : ton style en un mot ? | intemporel | romantique | rock | unique

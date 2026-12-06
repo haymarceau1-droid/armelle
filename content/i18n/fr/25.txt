@@ -1,0 +1,46 @@
+title: Quelle ville correspond à ta personnalité ?
+category: Art de vivre & Avenir
+@ Paris | Tu es raffinée, curieuse et attirée par la beauté des petites choses. Tu valorises la conversation, le goût et les longues soirées, et ton assurance est discrète. | Paris correspond à ton amour de la culture et à ton œil pour le détail. Essaie-la avec un carnet et sans programme.
+@ New York | Tu es ambitieuse, sociable et magnétique. Tu aimes l'élan, la diversité et l'idée que tout peut arriver au coin de la rue. | New York correspond à ton ambition et à ton énergie. Prends des chaussures confortables et ton plus grand projet.
+@ Lisbonne | Tu es chaleureuse, créative et facile à vivre. Tu aimes le soleil, les collines, la musique et l'idée qu'une belle vie peut aussi être lente. | Lisbonne correspond à ta créativité détendue. Dis oui aux musiciens de rue et aux dîners tardifs.
+@ Tokyo | Tu es précise, curieuse et un peu futuriste. Tu aimes découvrir les détails, les rituels et le contraste entre le calme et le néon. | Tokyo correspond à ton amour du savoir-faire et de la découverte. Erre sans carte pendant une journée.
+Q Ton matin idéal ? | un croissant et une librairie | un bagel et un plan | un pastel de nata et du soleil | un café de konbini et un sanctuaire
+Q Ton rythme ? | élégant | rapide | tranquille | précis
+Q Tu aimes… | l'art | les opportunités | la musique | les détails
+Q Tes amis ? | cultivés | ambitieux | bohèmes | originaux
+S Les longues conversations au dîner sont ce que je préfère.
+Q Ta cuisine ? | un bistrot | une part de pizza | des fruits de mer | des ramen
+Q Ta soirée ? | un bar à vin | un rooftop | du fado en live | un izakaya
+Q Ton style ? | chic | net | décontracté | inventif
+Q Tu veux une ville… | belle | énergique | ensoleillée | fascinante
+S L'élan et l'ambition me donnent de l'énergie.
+Q Ton métier de rêve ? | écrivaine | fondatrice | musicienne | designer
+Q Ta meilleure qualité ? | le goût | l'ambition | la chaleur | la curiosité
+Q Le week-end ? | une brocante | enchaîner les événements | la plage | un quartier de boutiques
+Q Tu préfères… | la tradition | les possibles | la communauté | la nouveauté
+S Une belle vie peut aussi être une vie lente.
+Q Ta bande-son ? | la chanson française | le hip-hop | le fado | la city pop
+Q Ta peur ? | l'ennui | stagner | courir sans cesse | le chaos
+Q Ton balcon ? | des roses | une vue sur les gratte-ciel | des azulejos | un tout petit jardin
+Q Ton rituel du soir ? | un long dîner | un spectacle | le coucher du soleil | une salle d'arcade ou un karaoké
+S J'adore découvrir de minuscules détails et des rituels.
+Q Tu aimes les gens… | stylés | ambitieux | chaleureux | uniques
+Q Tes accessoires ? | un foulard | des baskets | des lunettes de soleil | de petits porte-bonheur
+Q Que collectionnes-tu ? | des livres | des expériences | des carreaux de faïence | des gadgets
+Q Ta devise ? | « Savourer. » | « Foncer. » | « Respirer. » | « Observer. »
+S Je remarque la beauté dans les petites choses.
+Q Un rendez-vous ? | un dîner aux chandelles | un bar sur un toit | une vue au coucher du soleil | un café à thème
+Q Tu ne peux pas vivre sans… | la culture | les opportunités | le soleil | la beauté du détail
+Q Un voyage ? | une tournée des galeries | un grand événement | une excursion d'une journée | une balade nocturne
+Q Tu valorises… | l'élégance | l'ambition | la légèreté | le savoir-faire
+S J'aime l'idée que tout peut arriver au coin de la rue.
+Q Ton sac ? | un cabas en cuir | un sac à dos | un tote en toile | une mini bandoulière
+Q Ton sport ? | le pilates | la course | le surf | la marche
+Q La vue de ton balcon ? | des toits | des gratte-ciel | un fleuve | des lumières
+Q Tes vacances ? | un séjour musées | un city break | la côte | un festival
+S Le soleil change toute mon humeur.
+Q Tes amies disent ? | « Tu as tellement de goût. » | « Avec toi, ça avance. » | « On est si bien avec toi. » | « Tu remarques tout. »
+Q Tes inspirations ? | les artistes | les entrepreneuses | les musiciens | les artisans
+S J'adore le contraste entre le calme et le néon.
+Q Pour finir : tu veux une ville qui semble… | romantique | électrique | chaleureuse | merveilleuse
+Q Encore une : ta rue idéale ? | pavée | animée | en pente | pleine de néons

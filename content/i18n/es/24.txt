@@ -1,0 +1,46 @@
+title: ¿Cuál es tu arquetipo de estilo?
+category: Estilo de vida y futuro
+@ La Clásica | Eliges calidad antes que cantidad: la gabardina perfecta, la camisa blanca, el vaquero bien cortado. Las piezas atemporales son tu firma. | Tu estilo es refinado y sin esfuerzo. Añade un accesorio divertido y seguirá siendo tuyo.
+@ La Romántica | Tejidos suaves, flores, encaje y formas fluidas. Tu estilo es femenino, nostálgico y cálido. | Tu estilo es tierno y expresivo. Ánclalo con una pieza estructurada para mantenerlo moderno.
+@ La Rockera | Cuero, negro, líneas afiladas y un poco de actitud. Te vistes para decir algo sin pronunciar una palabra. | Tu estilo es atrevido y seguro. Añade una textura suave para equilibrar el filo.
+@ La Ecléctica | Hallazgos vintage, colores intensos, combinaciones inesperadas. Tu armario es un collage que cuenta tu historia. | Tu estilo es original y alegre. Haz limpieza de vez en cuando para que brillen tus mejores piezas.
+Q ¿Tu look de siempre? | gabardina y vaqueros | vestido de flores | chaqueta de cuero | capas de segunda mano
+Q ¿Tus colores? | marino, blanco, camel | pasteles | negro | todos
+Q ¿Tus zapatos? | mocasines | bailarinas | botas | hallazgos desparejados
+Q ¿Tu bolso? | de cuero estructurado | un cesto tejido | un mini negro | vintage
+S Prefiero tener una gabardina perfecta que diez tendencias.
+Q ¿Dónde compras? | piezas de inversión | boutiques | marcas muy negras | vintage y mercadillos
+Q ¿Un look de fiesta? | el vestidito negro | un vestido lencero de satén | una falda de cuero | vintage con lentejuelas
+Q ¿Tu pelo? | liso y pulido | ondas suaves | despeinado | color y textura
+Q ¿Tu maquillaje? | limpio y pulido | rosado y luminoso | labios o delineado intensos | color divertido
+S El encaje y las flores se parecen a mí.
+Q ¿Tus tejidos? | lana, algodón | seda, encaje | cuero, denim | cualquiera
+Q ¿Tu look de fin de semana? | jersey y vaqueros | una falda vaporosa | vaqueros negros y camiseta | algo inesperado
+Q ¿Tus gafas de sol? | aviador clásicas | redondas vintage | cat-eye afiladas | enormes y divertidas
+Q ¿Tu abrigo? | camel | pastel | de cuero negro | vintage estampado
+S El negro es mi color favorito.
+Q ¿El tamaño de tu armario? | pequeño y perfecto | grande y suave | enfocado | desbordado
+Q ¿Una tendencia? | paso | la adapto | la retuerzo | la mezclo
+Q ¿Tu regla de estilo? | calidad | feminidad | actitud | sin reglas
+Q ¿Tu regalo? | un jersey de cachemir | un pañuelo | un cinturón | un hallazgo vintage
+S Mis mejores piezas vienen de tiendas vintage.
+Q ¿Tu armario soñado? | cápsula | tocador | percheros de negro | cueva del tesoro
+Q ¿Tus vaqueros? | rectos | de tiro alto vintage | pitillo negro | patchwork
+Q ¿Tu look de invierno? | abrigo entallado | punto suave y bufanda | cuero y botas | capas de colores
+Q ¿Tu look de verano? | conjunto de lino | vestido veraniego | vestido lencero negro | camisa vintage
+S Una camisa blanca es lo más elegante que tengo.
+Q ¿Tus uñas? | neutras | rosas | oscuras | con arte
+I Elige la sala que se parece a tu armario. | el salón de baile dorado | rosas y lazo de seda | terciopelo y velas | el taller de la pintora
+Q ¿Tus accesorios? | un reloj | lazos | anillos | broches
+Q Prefieres una moda… | duradera | soñadora | atrevida | personal
+S Me visto más suave cuando estoy más feliz.
+Q ¿Tu look de cita perfecto? | entallado | romántico | seguro | sorprendente
+Q ¿Tu tablero de inspiración? | minimalista | bucólico | crudo | maximalista
+Q ¿Tu relación con los espejos? | eficiente | admirativa | segura | juguetona
+Q ¿Tu sombrero? | boina | de paja | gorra | cualquiera
+S Me gusta que mi ropa diga algo.
+Q ¿Tu vibra? | elegante | tierna | feroz | libre
+Q ¿La historia de tu look? | sencilla | suave | impactante | en capas
+S Mezclo estampados sin pensarlo dos veces.
+Q ¿El tacto de tus tejidos? | nítido | suave | estructurado | con textura
+Q Para terminar: ¿tu estilo en una palabra? | atemporal | romántico | rockero | único
