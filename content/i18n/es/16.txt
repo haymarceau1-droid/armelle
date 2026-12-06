@@ -1,0 +1,46 @@
+title: ¿Cuál es tu perfil emocional?
+category: Mente y personalidad
+@ La que Siente Profundo | Sientes en alta definición. La alegría y la tristeza llegan hondo, y tu memoria emocional es larga. Eso te hace tierna, creativa y a veces cansada. | Tu don es la profundidad. Crea rituales que dejen pasar las emociones: escribir, la música, los paseos largos, las conversaciones honestas.
+@ La Estable | Te regulas rápido. Bajo presión te mantienes serena y los demás toman prestada tu calma. Puede que restes importancia a tus propias necesidades. | Tu don es la estabilidad. Permítete tambalearte con las personas en quienes confías.
+@ El Fuego | Tus emociones son rápidas e intensas: entusiasmo, enfado, euforia. Eres apasionada y honesta, y todo se despeja rápido después de la tormenta. | Tu don es la expresividad. Añade una pausa antes de enviar el mensaje y tu fuego se vuelve enfoque.
+@ La Reservada | Procesas en privado y muestras tus emociones con cuidado. La gente puede verte fría; estás protegiendo algo valioso. | Tu don es la discreción. Comparte una emoción en dosis pequeñas y comprueba que estás a salvo.
+Q Después de un día duro, tú… | lo siento del todo | lo dejo pasar | me desahogo en voz alta | me quedo callada
+Q ¿Una película triste? | lloro durante horas | me conmueve | lloro y luego estoy bien | la veo impasible
+Q ¿El enfado? | raro, profundo | breve | rápido y ardiente | interno
+Q ¿La alegría? | desbordante | estable | explosiva | íntima
+S Siento la alegría y la tristeza más hondo que la mayoría.
+Q ¿Cómo demuestras amor? | con intensidad | con constancia | con pasión | con sutileza
+Q Escondes… | nada | la frustración | nada en absoluto | todo
+Q ¿Las lágrimas de una amiga? | lloro también | la consuelo | reacciono con fuerza | me incomoda pero me quedo
+Q ¿Tus cambios de humor? | graduales | raros | rápidos | ocultos
+S Mantengo la calma cuando todos los demás entran en pánico.
+Q Procesas… | escribiendo un diario | pensando | hablando | a solas
+Q Las sorpresas te ponen… | emotiva | tranquila | eufórica | cauta
+Q ¿Las críticas? | escuecen mucho tiempo | las sopeso | reacciono y luego reflexiono | las esquivo
+Q ¿Un cumplido? | me emociona | me agrada | me encanta | me desconcierta
+S Mis emociones son rápidas y ruidosas, y pasan pronto.
+Q Pides perdón… | profundamente | con claridad | rápido | rara vez en voz alta
+Q El silencio es… | lleno de emoción | tranquilo | incómodo | mi casa
+Q ¿Tu música? | emotiva | tranquila | animada | introspectiva
+Q ¿Una ruptura? | devastadora | triste y luego estable | dramática | íntima
+S Solo muestro lo que siento a muy pocas personas.
+Q La gente dice que eres… | sensible | centrada | apasionada | misteriosa
+Q De noche tú… | siento | descanso | escribo mensajes | pienso
+Q Confías en… | mis emociones | mi razón | mi instinto | mi cautela
+Q Tu tristeza es… | oceánica | manejable | breve | guardada dentro
+S Recuerdo durante años cómo se sintieron los momentos.
+Q ¿Tu risa? | profunda | cálida | escandalosa | rara y auténtica
+Q El amor es… | todo | un cimiento | una llama | una caja fuerte
+Q Tus amigas se confían a ti porque… | siento con ellas | estoy tranquila | soy honesta | no juzgo
+Q ¿Un conflicto? | me duele | lo resuelvo | me desahogo y luego me reconcilio | me retiro
+S La gente toma prestada mi calma.
+Q Tus pensamientos son… | emocionales | estructurados | rápidos | en capas
+Q ¿Un cumpleaños? | significativo | agradable | una fiesta | discreto
+Q Los eventos sociales te agotan… | emocionalmente | rara vez | nunca | a menudo
+Q Buscas… | sentido | paz | emoción | seguridad
+S Digo lo que siento en el momento.
+Q ¿Tu hábito emocional? | sentir demasiado | no mostrar | soltarlo todo | esconderme
+Q ¿Un secreto? | revivo las cosas una y otra vez | me canso de ser la tranquila | me arrepiento de lo que digo | quiero que me vean
+S Los demás a menudo creen que soy más fría de lo que soy.
+Q Sanas con… | el arte | la rutina | el movimiento | la soledad
+Q Para terminar: quieres sentirte… | comprendida | apoyada | libre | segura para abrirte

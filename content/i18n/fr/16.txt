@@ -1,0 +1,46 @@
+title: Quel est ton profil émotionnel ?
+category: Esprit & Personnalité
+@ La Grande sensible | Tu ressens en haute définition. La joie comme la peine vont loin, et ta mémoire émotionnelle est longue. Ça te rend tendre, créative et parfois épuisée. | Ton don, c'est la profondeur. Crée des rituels qui laissent passer les émotions : l'écriture, la musique, les longues marches, les discussions honnêtes.
+@ La Stable | Tu te régules vite. Sous pression, tu restes égale et les autres empruntent ton calme. Tu as peut-être tendance à minimiser tes propres besoins. | Ton don, c'est la stabilité. Autorise-toi à vaciller avec les personnes en qui tu as confiance.
+@ Le Feu | Tes émotions sont rapides et vives : l'enthousiasme, la colère, le ravissement. Tu es passionnée et honnête, et tout s'éclaircit vite après l'orage. | Ton don, c'est l'expressivité. Ajoute une pause avant d'envoyer le message et ton feu devient concentration.
+@ La Réservée | Tu digères en privé et tu ne montres tes émotions qu'à quelques-uns. On peut te croire froide ; tu protèges quelque chose de précieux. | Ton don, c'est la discrétion. Partage une émotion à petites doses et constate que tu es en sécurité.
+Q Après une dure journée, tu… | la ressens pleinement | la laisses passer | vides ton sac haut et fort | te tais
+Q Un film triste ? | je pleure pendant des heures | je suis émue | je pleure puis ça va | je le regarde stoïque
+Q La colère ? | rare, profonde | brève | rapide et brûlante | intérieure
+Q La joie ? | débordante | stable | explosive | intime
+S Je ressens la joie et la tristesse plus profondément que la plupart des gens.
+Q Comment montres-tu ton amour ? | intensément | de façon fiable | passionnément | subtilement
+Q Tu caches… | rien | ta frustration | rien du tout | tout
+Q Les larmes d'une amie ? | je pleure aussi | je la console | je réagis fort | je suis gênée mais je reste
+Q Tes changements d'humeur ? | progressifs | rares | rapides | cachés
+S Je reste calme quand tout le monde panique.
+Q Tu digères en… | écrivant un journal | réfléchissant | parlant | étant seule
+Q Les surprises te rendent… | émue | calme | surexcitée | prudente
+Q La critique ? | elle pique longtemps | je la pèse | je réagis puis je réfléchis | je la détourne
+Q Un compliment ? | me touche | me fait plaisir | me transporte | me laisse perplexe
+S Mes émotions sont rapides et fortes, et elles passent vite.
+Q Tu t'excuses… | profondément | clairement | vite | rarement à voix haute
+Q Le silence, c'est… | plein d'émotions | apaisant | inconfortable | ma maison
+Q Ta musique ? | émouvante | calme | entraînante | introspective
+Q Une rupture ? | dévastatrice | triste, puis je me stabilise | dramatique | intime
+S Je ne montre mes émotions qu'à très peu de personnes.
+Q On dit de toi que tu es… | sensible | ancrée | passionnée | mystérieuse
+Q Tard le soir, tu… | ressens | te reposes | envoies des messages | réfléchis
+Q Tu fais confiance à… | mes émotions | ma raison | mon instinct | ma prudence
+Q Ta tristesse est… | océanique | gérable | brève | gardée à l'intérieur
+S Je me souviens pendant des années de ce que je ressentais à un moment.
+Q Ton rire ? | profond | chaleureux | bruyant | rare et vrai
+Q L'amour, c'est… | tout | une fondation | une flamme | un coffre-fort
+Q On se confie à toi parce que… | je ressens avec eux | je suis calme | je suis honnête | je ne juge pas
+Q Un conflit ? | il me blesse | je le résous | j'explose puis je me réconcilie | je me retire
+S Les gens empruntent mon calme.
+Q Tes pensées sont… | émotionnelles | structurées | rapides | en couches
+Q Un anniversaire ? | plein de sens | agréable | une fête | discret
+Q Les sorties te vident… | émotionnellement | rarement | jamais | souvent
+Q Tu cherches… | du sens | la paix | l'excitation | la sécurité
+S Je dis ce que je ressens sur le moment.
+Q Ton habitude émotionnelle ? | trop ressentir | ne pas montrer | lâcher les mots | me cacher
+Q Un secret ? | je revis sans cesse les choses | je suis fatiguée d'être la calme | je regrette ce que je dis | je veux être vue
+S On me croit souvent plus froide que je ne le suis.
+Q Tu guéris par… | l'art | la routine | le mouvement | la solitude
+Q Pour finir : tu veux te sentir… | comprise | soutenue | libre | en sécurité pour t'ouvrir
