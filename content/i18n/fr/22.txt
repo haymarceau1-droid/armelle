@@ -1,0 +1,46 @@
+title: Ferais-tu une bonne détective ?
+category: Esprit & Personnalité
+@ La Témoin curieuse | Tu as un bon instinct et un vrai intérêt pour les gens, mais tu t'appuies plus sur le ressenti que sur la méthode. Aiguise ton sens de l'observation et tu pourrais te surprendre. | Entraîne-toi à remarquer cinq détails dans chaque nouvelle pièce, puis vérifie ce que tu as manqué.
+@ L'Enquêtrice junior | Tu remarques plus de choses que la plupart et tu poses de bonnes questions. Avec plus de patience pour les détails et les preuves, tu résoudrais de vraies affaires. | Tiens un petit carnet d'observations ; les schémas apparaissent quand on les écrit.
+@ La Détective confirmée | Observatrice, logique et calme, tu rassembles les faits et tu testes tes théories avant de t'engager. Tes collègues se fieraient à ton avis. | Garde ton instinct, et cherche toujours la preuve qui pourrait te donner tort.
+@ La Fine limière | Tu allies observation aiguë, raisonnement froid et empathie pour les motivations des gens. Tu trouverais l'indice devant lequel tout le monde est passé. | Utilise ton talent avec bienveillance : les meilleures détectives comprennent les gens, pas seulement les énigmes.
+Q Tu entres dans une pièce inconnue. Tu… | regardes les gens | remarques l'agencement | remarques les objets | remarques les sorties, les objets et qui a l'air nerveux
+Q Quelqu'un raconte une histoire. Tu… | l'apprécies | sens l'ambiance | repères un détail qui cloche | repères les incohérences et poses une question plus tard
+Q Une amie ment sur la raison de son retard. Tu… | ne remarques rien | sens quelque chose | vérifies la chronologie | vérifies la chronologie et la raison
+Q Une énigme se présente. Tu… | passes | essaies un peu | la travailles avec méthode | la travailles avec méthode et testes les alternatives
+S Je remarque les petits changements dans une pièce.
+Q Ton attention aux détails ? | faible | moyenne | élevée | très élevée
+Q Un roman policier. Tu devines le coupable… | jamais | parfois | souvent | avant la moitié
+Q Un bruit étrange la nuit. Tu… | l'ignores | te sens mal à l'aise | vérifies calmement | vérifies, écoutes et réfléchis à la source
+Q Quand tu trouves un indice, tu… | l'oublies | le mentionnes | le notes | le notes et le recoupes
+S Je crois la première explication que j'entends.
+Q Les intuitions ? | je les ignore | je les suis | je les vérifie | je les confronte aux preuves
+Q Les alibis. Tu… | fais confiance | te méfies | vérifies | vérifies et cherches les failles
+Q Tu sais rester calme dans les situations tendues ? | non | parfois | en général | de façon fiable
+Q Ta mémoire des conversations ? | faible | correcte | bonne | excellente
+S Je me souviens exactement de ce que les gens ont dit.
+Q Tu adores les énigmes et les escape games ? | pas vraiment | parfois | oui | énormément
+Q On te confie des secrets ? | rarement | parfois | souvent | toujours
+Q Tes talents pour analyser une écriture ? | aucun | un peu | corrects | je remarque tout
+Q Tu aimes remettre en cause les évidences ? | non | parfois | souvent | toujours
+S Je perds patience avec les détails.
+Q Une scène à la télé. Tu remarques… | l'histoire | le jeu des acteurs | le décor | les faux raccords
+Q Une dispute de groupe. Tu… | prends parti | restes en dehors | observes | repères qui ment à qui
+Q Un message suspect arrive. Tu… | réponds | l'ignores | vérifies | vérifies l'expéditeur, le ton et le moment
+Q Tu doutes de ta première théorie ? | jamais | rarement | parfois | systématiquement
+S Je cherche la preuve qui pourrait me donner tort.
+Q Ta prise de notes ? | aucune | éparpillée | organisée | méticuleuse
+Q La peur ? | elle m'arrête | elle m'affecte | je la gère | elle m'aiguise
+Q Tu es attirée par… | les ragots | les histoires | les questions | les preuves
+Q Preuves ou ressenti ? | le ressenti | les deux, c'est flou | les preuves | les preuves, puis le ressenti
+S J'arrête d'enquêter dès que j'ai une théorie.
+Q Une routine change. Tu… | ne le remarques pas | le remarques plus tard | le remarques vite | le remarques tout de suite et demandes pourquoi
+Q Détecter le mensonge ? | faible | moyen | élevé | très élevé
+Q Ton approche d'un gros problème ? | paniquer | demander aux autres | le découper | cartographier, prioriser, tester
+Q Tu demandes « pourquoi » et « comment » ? | rarement | parfois | souvent | sans arrêt
+Q Ton intuition sur les gens ? | incertaine | moyenne | bonne | très bonne
+Q Ta capacité à garder un secret ? | correcte | bonne | très bonne | excellente
+Q Une affaire classée. Tu… | passerais | la lirais | enquêterais | trouverais de nouveaux angles
+Q Tu remarques les petits changements chez tes amies ? | rarement | parfois | souvent | toujours
+Q Sous pression, ton raisonnement ? | s'effondre | vacille | tient | s'aiguise
+Q Pour finir : ton super-pouvoir serait… | l'enthousiasme | la chaleur | la concentration | l'observation et la logique

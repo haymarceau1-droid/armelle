@@ -1,0 +1,46 @@
+title: Quelle est l'esthétique de ta vie rêvée ?
+category: Art de vivre & Avenir
+@ La Douceur côtière | Le lin, l'air salé, les longs déjeuners et les fenêtres ouvertes. Ta vie rêvée avance au rythme des marées, avec une beauté simple partout. | Ton intérieur serait lumineux, aéré et plein de matières naturelles. Crée des rituels autour de la lumière du matin et des repas partagés.
+@ L'Élégance parisienne | Des basiques bien coupés, un petit appartement plein de livres, des matins au café et des soirées qui finissent tard. Tu préfères le goût à la tendance. | Ta vie serait choisie avec soin et sans chichis. Investis dans quelques pièces parfaites et dans des conversations qui durent.
+@ La Chaleur cottagecore | Des jardins, des gâteaux maison, des choses faites main et une maison qui sent le pain. Ta vie rêvée est douce, rythmée par les saisons et profondément cosy. | Ton intérieur serait chargé d'histoire et vécu. Plante quelque chose ce mois-ci et cuisine pour quelqu'un que tu aimes.
+@ La Créative urbaine | Un loft, un atelier, une ville qui ne dort jamais. Ta vie rêvée est pleine de projets, de galeries et d'amis qui construisent des choses. | Ta vie serait énergique et guidée par le design. Protège un coin calme pour que tes idées aient de la place.
+Q Ton matin de rêve ? | les fenêtres ouvertes sur la mer | un expresso au café du coin | pâtisser la fenêtre entrouverte | un atelier et une playlist
+Q Ta garde-robe ? | du lin et des tons neutres | des basiques bien coupés | des fleurs et de la maille | audacieuse et éclectique
+Q Ta maison de rêve ? | blanche et ensoleillée | un appartement tapissé de livres | un cottage avec jardin | un loft réhabilité
+Q Le week-end ? | la plage | un marché et une galerie | le jardin | un concert et un nouveau quartier
+S Mes matins de rêve sentent l'air salé.
+Q Ta bande-son ? | acoustique | jazz | folk | électro indé
+Q Ta palette de couleurs ? | bleu et sable | noir et crème | sauge et beurre frais | béton et néon
+Q Ton loisir ? | nager | lire en terrasse | jardiner | fabriquer des choses
+Q Ton parfum ? | le sel marin | l'iris | le pain frais | le cuir et la fumée
+S Je préfère un petit appartement dans une grande ville.
+Q Ta ville ? | une ville balnéaire | Paris | un village | Berlin
+Q Le soir ? | une balade au coucher du soleil | un dîner avec du vin | un thé et un livre | un vernissage
+Q Ta fleur ? | la lavande de mer | la tulipe blanche | les fleurs des champs | aucune, je préfère les plantes
+Q Tes voyages ? | des îles | des capitales européennes | la campagne | les grandes villes
+S Faire du pain, ça ressemble à un dimanche parfait.
+Q Une belle journée ? | lente et chaleureuse | belle et précise | calme et cosy | chargée et créative
+Q Ton animal de rêve ? | un chien | un chat | des poules | un chat adopté
+Q Ta cuisine de rêve ? | ouverte et lumineuse | petite et parfaite | de ferme | industrielle
+Q Tes amis ? | détendus | cultivés | proches | créatifs
+S J'ai besoin d'une ville qui ne dort jamais.
+Q Ton travail ? | à distance au bord de la mer | dans une boutique | depuis chez moi | dans un atelier
+Q Ton humeur ? | paisible | raffinée | chaleureuse | inspirée
+Q Tes essentiels de voyage ? | un maillot de bain | un carnet | un thermos | un appareil photo
+Q Ta déco ? | le rotin | les antiquités | la céramique faite main | les affiches d'art
+S Le lin et les fenêtres ouvertes sont mon langage de l'amour.
+Q Tes vacances de rêve ? | les îles grecques | Paris et Lyon | les Cotswolds | Tokyo
+I Choisis la vue depuis ta fenêtre de rêve. | la côte sauvage au coucher du soleil | les toits de Paris | un jardin en fleurs | une salle à manger aux chandelles
+Q La vue de ta fenêtre ? | l'océan | les toits | le jardin | les gratte-ciel
+Q Ton icône de style ? | une muse de plage | une écrivaine française | une héroïne de conte | une artiste
+S Une terrasse de café est mon habitat naturel.
+Q Un geste romantique ? | un pique-nique | une réservation | un dîner fait maison | des places de spectacle
+Q Tes cheveux ? | des ondulations dorées par le soleil | un carré impeccable | des tresses | courts et audacieux
+Q Tes accessoires ? | un panier en paille | un foulard en soie | un ruban | une bague statement
+Q Ton aspiration ? | la paix | le goût | la chaleur | l'impact
+S Je veux un jardin plus qu'une grande maison.
+Q Ton mot d'art de vivre ? | lent | raffiné | nourricier | créatif
+Q Ton dimanche parfait ? | la mer et une sieste | un brunch et un musée | le jardin et la pâtisserie | des projets entre amis
+S La maison de mes rêves est un loft plein de projets.
+Q Encore une : ta vie est… | une marée | un essai | un jardin | un collage
+Q Ta vie rêvée en une odeur ? | la brise marine | la pluie sur les pavés | le foin et le feu de bois | la peinture fraîche

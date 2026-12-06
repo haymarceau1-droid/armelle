@@ -1,0 +1,46 @@
+title: ¿Serías una buena detective?
+category: Mente y personalidad
+@ Testigo Curiosa | Tienes buen instinto y un interés real por las personas, pero te apoyas más en lo que sientes que en el método. Afina tu observación y podrías sorprenderte. | Practica fijarte en cinco detalles en cada sala nueva, y luego comprueba qué se te escapó.
+@ Investigadora Júnior | Notas más que la mayoría y haces buenas preguntas. Con más paciencia para los detalles y las pruebas, resolverías casos reales. | Lleva un cuaderno de observaciones; los patrones aparecen cuando los escribes.
+@ Detective Veterana | Observadora, lógica y serena, reúnes hechos y pruebas tus teorías antes de comprometerte. Tus colegas confiarían en tu lectura. | Conserva tu instinto, y busca siempre la prueba que podría demostrar que te equivocas.
+@ Maestra Detective | Combinas una observación aguda, un razonamiento frío y empatía por los motivos de la gente. Encontrarías la pista junto a la que todos pasaron. | Usa tu talento con amabilidad: las mejores detectives entienden a las personas, no solo los enigmas.
+Q Entras en una sala nueva. Tú… | miro a la gente | me fijo en la distribución | me fijo en los objetos | me fijo en las salidas, los objetos y quién parece nervioso
+Q Alguien cuenta una historia. Tú… | la disfruto | siento el ambiente | detecto un detalle que no encaja | detecto incoherencias y pregunto más tarde
+Q Una amiga miente sobre por qué llegó tarde. Tú… | no lo noto | intuyo algo | reviso la cronología | reviso la cronología y el motivo
+Q Aparece un enigma. Tú… | lo salto | lo intento un poco | lo trabajo con método | lo trabajo con método y pruebo alternativas
+S Noto los pequeños cambios en una sala.
+Q ¿Tu atención al detalle? | baja | media | alta | muy alta
+Q Una novela de misterio. Adivinas al culpable… | nunca | a veces | a menudo | antes de la mitad
+Q Un ruido raro de noche. Tú… | lo ignoro | me inquieto | lo compruebo con calma | lo compruebo, escucho y pienso en el origen
+Q Cuando encuentras una pista, tú… | la olvido | la menciono | la apunto | la apunto y la contrasto
+S Me creo la primera explicación que oigo.
+Q ¿Las corazonadas? | las ignoro | las sigo | las compruebo | las contrasto con pruebas
+Q Las coartadas. Tú… | confío | sospecho | verifico | verifico y busco huecos
+Q ¿Mantienes la calma en situaciones tensas? | no | a veces | normalmente | siempre
+Q ¿Tu memoria para las conversaciones? | mala | regular | buena | excelente
+S Recuerdo exactamente lo que dijo la gente.
+Q ¿Te encantan los acertijos y los escape rooms? | no mucho | a veces | sí | muchísimo
+Q ¿Te confían secretos? | rara vez | a veces | a menudo | siempre
+Q ¿Tu habilidad para analizar la letra? | ninguna | algo | aceptable | me fijo en todo
+Q ¿Te gusta cuestionar lo que se da por hecho? | no | a veces | a menudo | siempre
+S Pierdo la paciencia con los detalles.
+Q Una escena en la tele. Te fijas en… | la historia | la actuación | el decorado | los errores de continuidad
+Q Una discusión en grupo. Tú… | tomo partido | me mantengo al margen | observo | identifico quién miente a quién
+Q Llega un mensaje sospechoso. Tú… | respondo | lo ignoro | lo compruebo | compruebo el remitente, el tono y el momento
+Q ¿Dudas de tu primera teoría? | nunca | rara vez | a veces | siempre
+S Busco la prueba que demostraría que me equivoco.
+Q ¿Tus notas? | ninguna | dispersas | organizadas | meticulosas
+Q ¿El miedo? | me paraliza | me afecta | lo gestiono | me agudiza
+Q Te atraen… | los chismes | las historias | las preguntas | las pruebas
+Q ¿Pruebas o sensaciones? | sensaciones | ambas, no está claro | pruebas | pruebas y luego sensaciones
+S Dejo de investigar en cuanto tengo una teoría.
+Q Cambia una rutina. Tú… | no lo noto | lo noto más tarde | lo noto rápido | lo noto enseguida y pregunto por qué
+Q ¿Detectar engaños? | bajo | medio | alto | muy alto
+Q ¿Cómo abordas un gran problema? | pánico | pregunto a otros | lo divido | lo mapeo, priorizo y pruebo
+Q ¿Preguntas «por qué» y «cómo»? | rara vez | a veces | a menudo | constantemente
+Q ¿Tu intuición sobre la gente? | incierta | moderada | buena | muy buena
+Q ¿Tu capacidad para guardar un secreto? | aceptable | buena | muy buena | excelente
+Q Un caso sin resolver. Tú… | lo saltaría | lo leería | lo investigaría | buscaría ángulos nuevos
+Q ¿Notas pequeños cambios en tus amigas? | rara vez | a veces | a menudo | siempre
+Q Bajo presión, ¿tu razonamiento? | se derrumba | se tambalea | aguanta | se agudiza
+Q Para terminar: dirías que tu superpoder es… | el entusiasmo | la calidez | la concentración | la observación y la lógica

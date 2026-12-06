@@ -1,0 +1,46 @@
+title: ¿Cuál es la estética de tu vida soñada?
+category: Estilo de vida y futuro
+@ Vida Lenta en la Costa | Lino, aire salado, comidas largas y ventanas abiertas. Tu vida soñada avanza al ritmo de las mareas, con belleza sencilla por todas partes. | Tu casa sería luminosa, aireada y llena de texturas naturales. Crea rituales en torno a la luz de la mañana y las comidas compartidas.
+@ Elegancia Parisina | Básicos entallados, un pequeño piso lleno de libros, mañanas de café y noches que terminan tarde. Valoras el gusto por encima de la moda. | Tu vida sería cuidada y sin complicaciones. Invierte en unas pocas piezas perfectas y en conversaciones que duren.
+@ Calidez Cottagecore | Jardines, repostería, cosas hechas a mano y una casa que huele a pan. Tu vida soñada es suave, de temporada y profundamente acogedora. | Tu casa tendría capas e historia. Planta algo este mes y cocina para alguien que quieres.
+@ Creativa Urbana | Un loft, un estudio, una ciudad que nunca duerme. Tu vida soñada está llena de proyectos, galerías y amigos que crean cosas. | Tu vida sería enérgica y guiada por el diseño. Protege un rincón tranquilo para que tus ideas tengan espacio.
+Q ¿Tu mañana soñada? | ventanas abiertas al mar | un espresso en el café de la esquina | hornear con la ventana entreabierta | un estudio y una playlist
+Q ¿Tu armario? | lino y tonos neutros | básicos entallados | flores y punto | atrevido y ecléctico
+Q ¿Tu casa soñada? | blanca y soleada | un piso forrado de libros | una casita con jardín | un loft reformado
+Q ¿El fin de semana? | la playa | un mercado y una galería | el jardín | un concierto y un barrio nuevo
+S Mis mañanas soñadas huelen a aire salado.
+Q ¿Tu banda sonora? | acústica | jazz | folk | electrónica indie
+Q ¿Tu paleta de colores? | azul y arena | negro y crema | salvia y mantequilla | hormigón y neón
+Q ¿Tu afición? | nadar | leer en cafés | la jardinería | hacer cosas con las manos
+Q ¿Tu fragancia? | sal marina | iris | pan recién hecho | cuero y humo
+S Prefiero un piso pequeño en una gran ciudad.
+Q ¿Tu ciudad? | un pueblo costero | París | una aldea | Berlín
+Q ¿La noche? | un paseo al atardecer | una cena con vino | té y un libro | una inauguración en una galería
+Q ¿Tu flor? | la lavanda de mar | el tulipán blanco | las flores silvestres | ninguna, prefiero las plantas
+Q ¿Tus viajes? | islas | capitales europeas | el campo | grandes ciudades
+S Hacer pan suena a domingo perfecto.
+Q ¿Un gran día? | lento y cálido | bonito y preciso | tranquilo y acogedor | ajetreado y creativo
+Q ¿Tu mascota soñada? | un perro | un gato | gallinas | un gato rescatado
+Q ¿Tu cocina soñada? | abierta y luminosa | pequeña y perfecta | de granja | industrial
+Q ¿Tus amigos? | relajados | cultos | cercanos | creativos
+S Necesito una ciudad que nunca duerma.
+Q ¿Tu trabajo? | en remoto junto al mar | en una tienda boutique | desde casa | en un estudio
+Q ¿Tu estado de ánimo? | sereno | refinado | cálido | inspirado
+Q ¿Tus imprescindibles de viaje? | bañador | cuaderno | termo | cámara
+Q ¿Tu decoración? | ratán | antigüedades | cerámica hecha a mano | láminas de arte
+S El lino y las ventanas abiertas son mi lenguaje del amor.
+Q ¿Tus vacaciones soñadas? | las islas griegas | París y Lyon | los Cotswolds | Tokio
+I Elige la vista desde tu ventana soñada. | la costa salvaje al atardecer | los tejados de París | un jardín en flor | un comedor con velas
+Q ¿La vista de tu ventana? | el océano | los tejados | el jardín | los rascacielos
+Q ¿Tu icono de estilo? | una musa de playa | una escritora francesa | una heroína de cuento | una artista
+S La terraza de un café es mi hábitat natural.
+Q ¿Un gesto romántico? | un picnic | una reserva | una cena casera | entradas para un espectáculo
+Q ¿Tu pelo? | ondas tocadas por el sol | un bob impecable | trenzas | corto y atrevido
+Q ¿Tus accesorios? | un bolso de paja | un pañuelo de seda | un lazo | un anillo llamativo
+Q ¿Tu aspiración? | paz | buen gusto | calidez | impacto
+S Quiero un jardín más que una casa grande.
+Q ¿Tu palabra de estilo de vida? | lento | refinado | nutritivo | creativo
+Q ¿Tu domingo perfecto? | mar y siesta | brunch y un museo | jardín y repostería | proyectos con amigos
+S La casa de mis sueños es un loft lleno de proyectos.
+Q Otra: tu vida es… | una marea | un ensayo | un jardín | un collage
+Q ¿Tu vida soñada en un aroma? | brisa marina | lluvia sobre adoquines | heno y leña | pintura fresca
