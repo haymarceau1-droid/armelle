@@ -1,0 +1,46 @@
+title: ¿Qué tipo de mujer eres?
+category: Identidad y arquetipos
+@ La Constructora | Conviertes la ambición en estructura. Te gustan los objetivos, el impulso y las pruebas, y te ven como la que hace que las cosas pasen. | Tu fuerza es el empuje y la concentración. Tu riesgo es medir tu valor por lo que produces. Guarda un espacio sagrado donde no haya nada que lograr.
+@ El Corazón | Eres la persona junto a la que la gente por fin respira. Cálida, perceptiva y generosa, haces que los demás se sientan en casa en sí mismos. | Tu fuerza es la empatía y la lealtad. Tu riesgo es dar de más. Practica decir que no sin dar explicaciones.
+@ El Espíritu Libre | Sigues la curiosidad, no los guiones. Espontánea, original y difícil de definir, la vida contigo nunca es aburrida. | Tu fuerza es el coraje y la adaptabilidad. Tu riesgo es irte antes de que llegue la profundidad. Elige una cosa por la que quedarte.
+@ La Conocedora | Tienes gusto, exigencia y una elegancia tranquila. Notas la calidad en los objetos, las palabras y las personas, y rara vez te conformas con menos. | Tu fuerza es el criterio y el estilo. Tu riesgo es el perfeccionismo. Deja que algo sea suficientemente bueno, a propósito.
+Q ¿Tu lunes ideal? | Un plan claro y una victoria | Una llamada con alguien que quiero | Sin plan, a ver qué pasa | Un comienzo lento con un café excelente
+Q La gente dice que eres… | ambiciosa | amable | original | elegante
+Q Tu dinero va a… | mis objetivos | regalos para otros | experiencias | básicos bonitos
+Q ¿Qué necesitas más? | progreso | conexión | libertad | calidad
+S Me inquieto cuando no estoy trabajando hacia algo.
+Q Odias… | perder el tiempo | los conflictos | la rutina | el mal gusto
+Q ¿Una amiga en apuros? | tomo el mando | aparezco con sopa | la distraigo | encuentro las palabras justas
+Q Eliges un restaurante por… | las reseñas y la eficiencia | lo que quieren mis amigas | lo que parece nuevo | el lugar y la carta
+Q Tu casa es… | ordenada | acogedora | ecléctica | cuidada al detalle
+S La gente me cuenta cosas que nunca le ha contado a nadie.
+Q ¿Tu mejor baza? | la determinación | la empatía | la espontaneidad | el gusto
+Q ¿Un trabajo soñado? | fundadora | consejera | viajera | directora creativa
+Q ¿Qué significa el éxito? | impacto | cercanía | independencia | maestría
+Q ¿Cómo te vistes para una primera reunión? | pulida | cercana | sorprendente | impecable
+S La rutina me hace sentir atrapada.
+Q ¿Tu hábito? | listas en el calendario | recordar cumpleaños | decir que sí | coleccionar cosas bonitas
+Q Admiras… | la tenacidad | la bondad | la audacia | la gracia
+Q ¿Un cumplido que te encanta? | «Eres tan capaz.» | «Eres tan amable.» | «Eres tan única.» | «Eres tan refinada.»
+Q ¿Tu miedo? | estancarme | la soledad | sentirme atrapada | la mediocridad
+S Prefiero tener una cosa bonita que diez normales.
+Q Tus amigas describen tu energía como… | combustible | calidez | chispa | elegancia
+Q ¿Un regalo para ti? | un curso | una cena con amigas | un vuelo | una reliquia
+Q En un proyecto de grupo eres… | la líder | el pegamento | la máquina de ideas | la editora
+Q Te despiertas pensando en… | los objetivos del día | alguien | las posibilidades | cómo hacer bonito el día
+S Mido un buen día por lo que he logrado.
+Q El dinero es… | una herramienta para crecer | una forma de dar | un billete | una forma de elegir bien
+Q Te sientes mejor… | cuando gano | cuando me necesitan | cuando soy libre | cuando todo está en su sitio
+Q ¿Tu ciudad ideal? | Nueva York | un pueblo pequeño | Lisboa | París
+Q A las 3 de la tarde tú… | sigo adelante | escribo a una amiga | paseo | hago una pausa para el té
+S Recuerdo las pequeñas cosas que le gustan a la gente.
+Q ¿Qué frase? | «Lo haré realidad.» | «Estoy aquí para ti.» | «Vamos.» | «Solo lo mejor.»
+Q ¿Tus lecturas? | negocios y biografías | novelas sobre personas | relatos de viaje | ensayos y libros de diseño
+Q ¿Tus vacaciones? | un itinerario perfecto | con mis seres queridos | un billete de ida | un hotel boutique
+Q ¿Tu ritual de la noche? | repasar el día | una llamada | un paseo improvisado | un baño y un buen libro
+S Mis mejores recuerdos empezaron con un sí imprevisto.
+Q Preferirías ser… | respetada | querida | libre | admirada
+Q ¿Qué estás construyendo? | un legado | un círculo | una historia | una firma
+S Noto el mal gusto antes que cualquier otra cosa.
+Q Para terminar: ¿tu poder silencioso? | la perseverancia | la ternura | la curiosidad | el criterio
+Q ¿Qué esperas que la gente sienta a tu lado? | admiración | abrigo | inspiración | encanto

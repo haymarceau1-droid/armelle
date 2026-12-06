@@ -1,0 +1,50 @@
+title: Quel est ton archétype féminin ?
+category: Identité & Archétypes
+@ La Muse | Tu remarques ce que les autres ne voient pas : la lumière sur un mur, une pause dans une phrase. Les gens repartent d'une conversation avec toi un peu plus inspirés qu'en arrivant. | Ton don, c'est l'attention. Tu transformes les petits moments en sens, et les autres empruntent ton regard. Ta part d'ombre : attendre de te sentir prête avant de créer ; commence imparfaite. En amour, il te faut quelqu'un qui voit ce que tu vois.
+@ La Reine | Tu tiens une pièce sans hausser la voix. L'exigence n'est pas un poids pour toi, c'est une forme de soin, et les gens s'organisent naturellement autour de ta clarté. | Ta force, c'est le leadership et le discernement. Tu protèges ce qui compte et tu décides vite. Ta part d'ombre, c'est le contrôle : tout n'a pas besoin de ta main. En amour, il te faut un égal qui sache aussi être doux avec toi.
+@ La Rêveuse | Tu vis un pas en avance sur le présent, et tu bâtis des mondes entiers à partir d'une chanson ou d'une rue au crépuscule. Ton imagination n'est pas une fuite, c'est ta façon de trouver la suite. | Ton don, c'est la vision. Tu rends l'impossible proche. Ta part d'ombre : rester dans l'idée au lieu du premier pas ; réduis ce premier pas jusqu'à ce qu'il soit facile. En amour, il te faut de la patience et un peu de poésie.
+@ L'Enchanteresse | Tu es magnétique sans essayer. Les gens se souviennent de ce que tu leur as fait ressentir bien après les détails, et tu sais exactement quand parler et quand laisser le silence agir. | Ton don, c'est la présence et l'intuition des gens. Ta part d'ombre : garder un peu trop de mystère, même avec ceux qui l'ont mérité. En amour, il te faut quelqu'un que ta profondeur n'intimide pas.
+@ La Sage | Tu écoutes d'abord et tu parles en dernier. Ton calme est mérité, et les gens autour de toi l'empruntent quand leur monde est trop bruyant. Tu préfères comprendre plutôt que gagner. | Ton don, c'est la perspective et la stabilité. Ta part d'ombre : trop réfléchir et taire tes propres besoins. En amour, il te faut quelqu'un qui pose la deuxième question et attend la vraie réponse.
+@ La Sauvage | Les règles sont des suggestions. Tu choisis la route ouverte, la nuit tardive, le oui imprévu, et tu rappelles à tous que la vie a le droit d'être grande. | Ton don, c'est le courage et l'énergie. Ta part d'ombre : partir avant que les choses deviennent profondes. En amour, il te faut une liberté choisie, pas subie, avec quelqu'un qui suit le rythme et qui reste.
+@ L'Amoureuse | Tu ressens tout pleinement. Ta chaleur n'est pas une faiblesse, c'est ta façon de changer les gens autour de toi, et tu transformes les soirées ordinaires en souvenirs. | Ton don, c'est la dévotion et la générosité émotionnelle. Ta part d'ombre : donner jusqu'à te vider. En amour, il te faut quelqu'un qui rend sans qu'on le lui demande.
+@ La Mystique | Tu sens ce qu'il y a sous la surface. Le silence ne te fait pas peur, il te parle, et tu fais confiance à une sensation bien avant de pouvoir l'expliquer. | Ton don, c'est la profondeur et l'intuition. Ta part d'ombre : te retirer quand le monde est trop bruyant. En amour, il te faut de l'espace, de la sincérité et quelqu'un qui ne presse pas tes réponses.
+Q Ton samedi matin idéal ? | Flâner seule dans un musée | Un brunch organisé à la minute | Encore au lit, à rêvasser | Un départ en voiture sur un coup de tête
+Q Tu arrives à une soirée. Tu… | trouves la seule personne fascinante | observes la pièce puis t'installes dans un coin | serres dans tes bras tous ceux que tu connais | observes en silence, puis t'éclipses
+Q Choisis une matière. | La soie | Le lin | Le velours | La pierre brute
+Q Une amie va mal. Tu… | la prends dans tes bras sans rien dire | fais un plan pour arranger ça | lui racontes une histoire qui change son regard | l'emmènes dehors, tout de suite
+S Je remarque des détails que tout le monde ignore.
+Q Ton super-pouvoir discret ? | Voir les schémas | Placer la barre haut | Faire sentir aux gens qu'ils sont vus | Des idées sorties de nulle part
+I Quelle image accrocherais-tu au-dessus de ton lit ? | la lune sur la mer | la peintre à sa fenêtre | la salle dorée | la rivière au crépuscule
+Q Que collectionnes-tu ? | Des citations et des images | Des expériences | Des rituels | De beaux objets
+Q Quelqu'un annule vos plans. Tu ressens… | un peu de soulagement | de la déception, mais tu t'adaptes | de la curiosité pour ce qui pourrait arriver d'autre | de la peine, pour être honnête
+S Les gens se tournent naturellement vers moi quand il faut décider.
+Q Que te demande-t-on ? | des conseils | ton goût | du réconfort | une idée
+Q Une règle que tu adores enfreindre en secret ? | Être à l'heure | Laisser des choses non dites | Rester réaliste | Être conciliante
+Q Choisis une fleur. | La pivoine | La rose noire | Le coquelicot sauvage | Le lys blanc
+Q On t'offre une semaine libre. Tu… | écris, peins ou fabriques quelque chose | prévois un voyage sans plan | te reposes et te recentres | organises un dîner
+S Je passe plus de temps dans mon imagination que je ne l'admettrais.
+Q Tes amies diraient que tu es… | impossible à oublier | impossible à presser | impossible à ennuyer | impossible à ne pas aimer
+I Choisis la soirée qui te ressemble. | un rivage sous la lune | des chevaux sauvages au couchant | des roses et de vieilles lettres | un lac au crépuscule
+Q Quelle saison ? | L'automne | Le printemps | L'hiver | L'été
+Q Tu entres dans une librairie. Tu vas droit vers… | la poésie | les biographies | la fantasy | la philosophie
+S Je sais exactement comment retenir l'attention de quelqu'un.
+Q Que portes-tu pour te sentir puissante ? | Un blazer bien coupé | Quelque chose d'inoubliable | Ce que je veux, sans retenue | Des couches douces qui me ressemblent
+Q Une dispute commence. Tu… | restes calme et précise | te tais et te retires | dis ce que tu ressens, pleinement | trouves le côté drôle
+Q Pour quoi préférerais-tu être connue ? | La beauté | La sagesse | Le courage | La gentillesse
+Q Un après-midi de pluie, tu es… | en train d'écrire dans un carnet | dans un café à regarder les gens | en train d'allumer une bougie, musique en fond | en train d'écrire à quelqu'un qui te manque
+S Je fais plus confiance à mon intuition qu'à la logique.
+Q Ta plus belle qualité ? | La profondeur | La loyauté | Le goût | La présence
+I Choisis la pièce que tu ne voudrais jamais quitter. | l'atelier | la bibliothèque | le salon de velours | la salle de bal
+Q De quoi veux-tu plus ? | De beauté | D'aventure | De paix | De magie
+Q Ton chez-toi ressemble à… | une galerie | un palais | un nid | un lieu de rituels
+S Je préfère comprendre quelqu'un plutôt que gagner la dispute.
+Q Quand quelqu'un te regarde un instant de trop, tu… | soutiens son regard | détournes les yeux en souriant | te demandes ce qu'il voit | connais déjà la réponse
+Q Choisis une phrase pour ta vie. | « Rends-la belle. » | « Fais que ça compte. » | « Rends-la magique. » | « Fais-la tienne. »
+Q Ton idée du luxe ? | Le temps | La présence de quelqu'un | Le silence | Les détails parfaits
+Q Qu'apportes-tu au monde ? | de l'inspiration | une direction | de l'émerveillement | de la chaleur
+S Je dis oui d'abord et je règle les détails ensuite.
+Q Le plus toi de cette liste : | un parfum vintage | un carnet usé | un lit défait et une fenêtre ouverte | un bureau calme et rangé
+Q Dernière : comment veux-tu te sentir demain ? | inspirée | maîtresse de la situation | émerveillée | vivante
+S J'aime si fort que parfois ça me laisse vide.
+Q On décrirait ta voix comme… | chaleureuse | posée | magnétique | rêveuse
+Q Ce dont tu es la plus fière… | ce que j'ai construit | ce que j'ai ressenti | ce que j'ai créé | ce à quoi j'ai survécu

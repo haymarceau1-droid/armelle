@@ -1,0 +1,46 @@
+title: ¿Cuál es tu energía de protagonista?
+category: Identidad y arquetipos
+@ La Heroína | Tu vida tiene un arco claro: te enfrentas a ello, creces, ganas. La gente te apoya porque sigues eligiendo el camino más valiente. | Eres valiente, optimista y resiliente. Tu siguiente paso es dejar que otros te ayuden a mitad de la historia.
+@ La Antiheroína | Eres compleja y magnética. Rompes el guion, tomas la decisión difícil y nadie puede apartar la mirada. | Eres audaz, honesta y no temes los grises. Tu siguiente paso es dejar que la suavidad forme parte de la trama.
+@ La Protagonista de Comedia Romántica | Encantadora, un poco caótica, adorable sin remedio. Tu vida está llena de encuentros inesperados, torpezas divertidas y giros conmovedores. | Eres cálida, divertida y abierta. Tu siguiente paso es confiar en ti sin necesitar una señal.
+@ La Genio Silenciosa | Hablas poco y lo ves todo. Tu brillantez se nota en los detalles, y la historia da un giro cada vez que por fin hablas. | Eres brillante, serena y profunda. Tu siguiente paso es dejarte ver antes del final.
+Q La película de tu vida empieza con… | un desafío | una mala decisión | un encuentro adorable | un largo plano en silencio
+Q ¿Tu entrada? | paso seguro | tarde, con una historia | un tropiezo y luego una sonrisa | silenciosa, luego inolvidable
+Q ¿Tu banda sonora? | orquestal épica | alternativa melancólica | pop que levanta el ánimo | piano ambient
+Q ¿Tu armario? | atrevido y práctico | todo negro | colorido y divertido | minimalista y pensado
+S Cuando algo se pone difícil, quiero enfrentarlo la primera.
+Q Tu mejor amiga es… | leal y valiente | sarcástica y honesta | caótica y divertida | estable y sabia
+Q ¿Tu pedido de café? | fuerte y simple | algo inesperado | frío con extras | solo, sin complicaciones
+Q ¿Tu movimiento característico? | estar a la altura de un reto | romper la regla | hacer reír a alguien | la frase perfecta
+Q Una multitud te mira. Tú… | doy un paso al frente | me encojo de hombros | saludo con torpeza | espero
+S Me atraen los personajes moralmente grises.
+Q ¿Tu defecto? | la terquedad | el orgullo | analizar demasiado lo que siento | encerrarme
+Q Ganas gracias a… | la perseverancia | la astucia | el encanto | la intuición
+Q ¿Tu salón? | recuerdos de viajes | oscuro y misterioso | desordenado y precioso | sobrio y arquitectónico
+Q Llega un giro de guion. Tú… | me adapto | lo aprovecho | entro en pánico y luego me adapto | ya lo veía venir
+S Mi vida está llena de momentos incómodos que se convierten en grandes historias.
+Q ¿Qué cierra tu día? | una sesión de gimnasio | pensamientos nocturnos | un mensaje a una amiga | leer
+Q ¿Dónde brillas? | en un gran escenario | en los márgenes | en una ciudad llena de vida | en una habitación tranquila
+Q Una heroína es… | alguien que lo intenta | alguien que elige | alguien que siente | alguien que entiende
+Q ¿Tu primer pensamiento en una crisis? | «Puedo arreglarlo.» | «¿Cómo lo uso a mi favor?» | «Vale, respira.» | «¿Qué se me escapa?»
+S Hablo poco, y cuando lo hago, me escuchan.
+Q ¿Tu mayor sueño? | cambiar algo | liberarme de las etiquetas | que me quieran a lo grande | dominar algo
+Q ¿Para qué cuentan contigo? | valor | honestidad | alegría | respuestas
+Q ¿Tu escenario de cine? | una carretera de montaña | una ciudad de neón | una azotea a la hora dorada | una biblioteca a medianoche
+Q Odias estar… | estancada | ser predecible | ser invisible | con prisas
+S Creo que las cosas suelen salir bien si sigo adelante.
+Q Vas a una fiesta… | para conocer gente | para observar | para bailar | por una sola conversación
+I Elige el primer plano de tu película. | una cabalgata hacia el atardecer | velas y un espejo | rosas y una carta de amor | una biblioteca tranquila
+Q ¿Tu tipo de grupo de amigas? | un equipo unido | unas pocas aliadas de confianza | todo el mundo | un círculo diminuto
+Q Un buen día termina con… | progreso | una victoria | risas | paz
+S Prefiero ser interesante a caer bien.
+Q Dices que sí a… | los retos | los riesgos | las invitaciones | las ideas
+Q ¿Cómo lloras? | en privado y luego me levanto | casi nunca | abiertamente | casi nunca, pero a fondo
+Q La gente te recuerda por… | tu resiliencia | tu filo | tu calidez | tu profundidad
+Q ¿Tu accesorio? | botas | gafas de sol | un tote lleno de todo | un cuaderno
+S Me enamoro un poco demasiado fácil.
+Q ¿Tu mejor frase? | «Mírame.» | «Oblígame.» | «Espera, ¿qué?» | «Lo sé.»
+Q ¿Tu forma de amar? | construirlo | ponerlo a prueba | lanzarme | observar y luego comprometerme
+S Vi venir el giro de guion antes que nadie.
+Q Para terminar: salen los créditos. La gente se siente… | inspirada | inquieta | encantada | conmovida
+Q ¿Lo último que haces antes de dormir? | apuntar lo de mañana | mirar el móvil con media sonrisa | dar las buenas noches a alguien | mirar al techo pensando

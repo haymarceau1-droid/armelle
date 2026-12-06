@@ -1,0 +1,46 @@
+title: Quelle est ton énergie de personnage principal ?
+category: Identité & Archétypes
+@ L'Héroïne | Ta vie a un arc clair : tu affrontes, tu grandis, tu gagnes. Les gens te soutiennent parce que tu choisis sans cesse le chemin le plus courageux. | Tu es courageuse, optimiste et résiliente. Ton prochain pas : laisser les autres t'aider au milieu de l'histoire.
+@ L'Anti-héroïne | Tu es complexe et magnétique. Tu sors du scénario, tu fais le choix difficile, et personne ne peut détourner le regard. | Tu es audacieuse, honnête et sans peur des zones grises. Ton prochain pas : laisser la douceur entrer dans l'intrigue.
+@ L'Héroïne de comédie romantique | Charmante, un peu chaotique, follement attachante. Ta vie est pleine de rencontres inattendues, de maladresses drôles et de rebondissements touchants. | Tu es chaleureuse, drôle et ouverte. Ton prochain pas : te faire confiance sans attendre un signe.
+@ Le Génie discret | Tu parles peu et tu vois tout. Ton intelligence se lit dans les détails, et l'histoire bascule chaque fois que tu prends enfin la parole. | Tu es brillante, posée et profonde. Ton prochain pas : te laisser voir avant le final.
+Q Le film de ta vie s'ouvre sur… | un défi | une mauvaise décision | une rencontre mignonne | un long plan silencieux
+Q Ton entrée ? | un pas assuré | en retard, avec une histoire | un faux pas, puis un sourire | silencieuse, puis inoubliable
+Q Ta bande-son ? | orchestrale et épique | alternative et sombre | pop qui fait du bien | piano ambient
+Q Ta garde-robe ? | audacieuse et pratique | tout en noir | colorée et ludique | minimaliste et réfléchie
+S Quand quelque chose devient difficile, je veux l'affronter la première.
+Q Ta meilleure amie est… | loyale et courageuse | sarcastique et honnête | chaotique et drôle | stable et sage
+Q Ta commande au café ? | fort et simple | quelque chose d'inattendu | glacé avec des suppléments | noir, sans chichis
+Q Ton geste signature ? | relever un défi | enfreindre la règle | faire rire quelqu'un | la réplique parfaite
+Q Une foule te regarde. Tu… | t'avances | hausses les épaules | fais un signe maladroit | attends
+S Je suis attirée par les personnages moralement ambigus.
+Q Ton défaut ? | l'entêtement | la fierté | trop analyser mes émotions | me renfermer
+Q Tu gagnes grâce à… | la persévérance | la ruse | le charme | la clairvoyance
+Q Ton salon ? | des souvenirs de voyage | sombre et feutré | encombré et adorable | épuré et architectural
+Q Un rebondissement arrive. Tu… | t'adaptes | en profites | paniques puis t'adaptes | l'avais vu venir
+S Ma vie est pleine de moments gênants qui deviennent de super histoires.
+Q Ce qui termine ta journée ? | une séance de sport | des pensées tardives | un message à une amie | la lecture
+Q Où t'épanouis-tu ? | sur une grande scène | dans les marges | dans une ville animée | dans une pièce calme
+Q Une héroïne, c'est… | quelqu'un qui essaie | quelqu'un qui choisit | quelqu'un qui ressent | quelqu'un qui comprend
+Q Ta première pensée en crise ? | « Je peux arranger ça. » | « Comment m'en servir ? » | « OK, on respire. » | « Qu'est-ce qui m'échappe ? »
+S Je parle rarement, et on m'écoute quand je le fais.
+Q Ton plus grand rêve ? | changer quelque chose | être libre des étiquettes | être aimée haut et fort | maîtriser quelque chose
+Q Sur quoi compte-t-on chez toi ? | le courage | l'honnêteté | la joie | les réponses
+Q Ton décor de cinéma ? | une route de montagne | une ville de néons | un toit à l'heure dorée | une bibliothèque à minuit
+Q Tu détestes être… | bloquée | prévisible | invisible | pressée
+S Je crois que les choses finissent par s'arranger si je continue.
+Q Tu vas à une soirée… | pour rencontrer des gens | pour observer | pour danser | pour une seule conversation
+I Choisis le premier plan de ton film. | une chevauchée vers le couchant | des bougies et un miroir | des roses et une lettre d'amour | une bibliothèque tranquille
+Q Ton genre de bande d'amies ? | une équipe soudée | quelques alliées de confiance | tout le monde | un tout petit cercle
+Q Une bonne journée se termine par… | des progrès | une victoire | des rires | la paix
+S Je préfère être intéressante qu'appréciée.
+Q Tu dis oui… | aux défis | aux risques | aux invitations | aux idées
+Q Ta façon de pleurer ? | en privé, puis je me relève | rarement | ouvertement | rarement, mais profondément
+Q On se souvient de toi pour… | ta résilience | ton tranchant | ta chaleur | ta profondeur
+Q Ton accessoire ? | des bottes | des lunettes de soleil | un tote bag plein de tout | un carnet
+S Je tombe amoureuse un peu trop facilement.
+Q Ta meilleure réplique ? | « Regarde-moi faire. » | « Oblige-moi. » | « Attends, quoi ? » | « Je sais. »
+Q Ton approche de l'amour ? | le construire | le tester | plonger | observer, puis m'engager
+S J'avais vu le rebondissement avant tout le monde.
+Q Pour finir : le générique défile. Les gens se sentent… | inspirés | hantés | ravis | émus
+Q La dernière chose que tu fais avant de dormir ? | noter demain | scroller en souriant en coin | souhaiter bonne nuit à quelqu'un | fixer le plafond en réfléchissant

@@ -1,0 +1,46 @@
+title: Quel genre de femme es-tu ?
+category: Identité & Archétypes
+@ La Bâtisseuse | Tu transformes l'ambition en structure. Tu aimes les objectifs, l'élan et les preuves, et on te voit comme celle qui fait avancer les choses. | Ta force, c'est l'énergie et la concentration. Ton risque : mesurer ta valeur à ce que tu produis. Garde un espace sacré où rien n'a besoin d'être accompli.
+@ Le Cœur | Tu es la personne près de qui on respire enfin. Chaleureuse, perspicace et généreuse, tu aides les autres à se sentir chez eux en eux-mêmes. | Ta force, c'est l'empathie et la loyauté. Ton risque : trop donner. Entraîne-toi à dire non sans te justifier.
+@ L'Esprit libre | Tu suis la curiosité, pas les scénarios. Spontanée, originale et difficile à définir, la vie avec toi n'est jamais ennuyeuse. | Ta force, c'est le courage et l'adaptabilité. Ton risque : partir avant que la profondeur n'arrive. Choisis une chose pour laquelle rester.
+@ La Connaisseuse | Tu as du goût, de l'exigence et une élégance discrète. Tu remarques la qualité dans les objets, les mots et les gens, et tu te contentes rarement de moins. | Ta force, c'est le discernement et le style. Ton risque, c'est le perfectionnisme. Laisse exprès quelque chose être juste assez bien.
+Q Ton lundi idéal ? | Un plan clair et une victoire | Un appel avec quelqu'un que j'aime | Pas de plan, on verra | Un départ en douceur avec un excellent café
+Q On dit de toi que tu es… | motivée | gentille | originale | élégante
+Q Ton argent va à… | mes objectifs | des cadeaux pour les autres | des expériences | de beaux essentiels
+Q De quoi as-tu le plus besoin ? | de progrès | de lien | de liberté | de qualité
+S Je me sens agitée quand je ne travaille pas vers un but.
+Q Tu détestes… | perdre du temps | les conflits | la routine | le mauvais goût
+Q Une amie en difficulté ? | je prends les choses en main | j'arrive avec de la soupe | je lui change les idées | je trouve les bons mots
+Q Tu choisis un restaurant selon… | les avis et l'efficacité | l'envie de mes amis | ce qui a l'air nouveau | le lieu et la carte
+Q Ton intérieur est… | organisé | cosy | éclectique | choisi avec soin
+S Les gens me racontent des choses qu'ils n'ont jamais dites à personne.
+Q Ton meilleur atout ? | la détermination | l'empathie | la spontanéité | le goût
+Q Un métier de rêve ? | fondatrice | conseillère | voyageuse | directrice artistique
+Q Que signifie réussir ? | avoir un impact | être proche | être indépendante | maîtriser son art
+Q Comment t'habilles-tu pour un premier rendez-vous pro ? | soignée | accessible | surprenante | impeccable
+S La routine me donne l'impression d'être piégée.
+Q Ton habitude ? | des listes dans l'agenda | retenir les anniversaires | dire oui | collectionner les belles choses
+Q Tu admires… | la ténacité | la gentillesse | l'audace | la grâce
+Q Un compliment que tu adores ? | « Tu es tellement capable. » | « Tu es tellement gentille. » | « Tu es tellement unique. » | « Tu es tellement raffinée. »
+Q Ta peur ? | stagner | la solitude | être piégée | la médiocrité
+S Je préfère posséder une belle chose que dix choses moyennes.
+Q Tes amies décrivent ton énergie comme… | un carburant | de la chaleur | une étincelle | de l'élégance
+Q Un cadeau à toi-même ? | une formation | un dîner entre amies | un billet d'avion | un objet de famille
+Q Dans un projet de groupe, tu es… | la cheffe | le ciment | la machine à idées | la relectrice
+Q Tu te réveilles en pensant à… | les objectifs du jour | quelqu'un | les possibles | comment rendre la journée belle
+S Je mesure une bonne journée à ce que j'ai accompli.
+Q L'argent, c'est… | un outil pour grandir | une façon de donner | un billet de départ | une façon de bien choisir
+Q Tu te sens au mieux… | quand je gagne | quand on a besoin de moi | quand je suis libre | quand tout est juste
+Q Ta ville idéale ? | New York | une petite ville | Lisbonne | Paris
+Q À 15 h, tu… | continues | prends des nouvelles d'une amie | flânes | fais une pause thé
+S Je me souviens des petites choses que les gens aiment.
+Q Quelle phrase ? | « Je vais y arriver. » | « Je suis là pour toi. » | « On y va. » | « Seulement le meilleur. »
+Q Tes lectures ? | business et biographies | romans sur les gens | récits de voyage | essais et livres de design
+Q Tes vacances ? | un itinéraire parfait | avec ceux que j'aime | un aller simple | un hôtel de charme
+Q Ton rituel du soir ? | faire le bilan de la journée | un appel | une balade imprévue | un bain et un bon livre
+S Mes plus beaux souvenirs ont commencé par un oui imprévu.
+Q Tu préférerais être… | respectée | aimée | libre | admirée
+Q Que construis-tu ? | un héritage | un cercle | une histoire | une signature
+S Je remarque le mauvais goût avant tout le reste.
+Q Pour finir : ton pouvoir discret ? | la persévérance | la tendresse | la curiosité | le discernement
+Q Que veux-tu que les gens ressentent près de toi ? | de l'admiration | du réconfort | de l'inspiration | du charme
